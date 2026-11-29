@@ -15,20 +15,21 @@
       }
     },
     {
-      "name": "windows-x64",
-      "displayName": "Windows x64 (BGFX, MSVC, VS2026)",
+      "name": "windows-msvc",
+      "displayName": "Windows MSVC (BGFX, VS2026, standalone x64)",
       "generator": "Visual Studio 18 2026",
       "architecture": "x64",
       "binaryDir": "${sourceDir}/build/msvc",
       "cacheVariables": {
         "PLATFORM": "windows",
         "ARCH": "x64",
+        "BUILD_STANDALONE": "ON",
         "CMAKE_VS_GLOBALS": "UseMultiToolTask=true;EnforceProcessCountAcrossBuilds=true"
       }
     }
   ],
   "buildPresets": [
     { "name": "windows-mingw", "configurePreset": "windows-mingw" },
-    { "name": "windows-x64", "configurePreset": "windows-x64", "configuration": "Release", "jobs": 0 }
+    { "name": "windows-msvc", "configurePreset": "windows-msvc", "configuration": "Release", "jobs": 0 }
   ]
 }
