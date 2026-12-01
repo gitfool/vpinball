@@ -304,12 +304,26 @@ private:
    uint16_t m_vrScreenshotHeight = 0;
    std::filesystem::path m_vrScreenshotFilename;
    #endif
+   void ProcessReadbacks(uint32_t frameIdx);
+   void ReleaseReadbacks();
+   struct PendingReadback
+   {
+      bgfx::TextureHandle tex = BGFX_INVALID_HANDLE;
+      vector<uint8_t> data;
+      uint32_t readyFrame = 0;
+      uint16_t width = 0, height = 0;
+      std::function<void(vector<uint8_t>&& rgba, int width, int height)> onReady;
+   };
+   PendingReadback m_readback;
    #endif
 
    std::atomic<uint64_t> m_presentTimestampReference = 0; // Also written by the asynchronous WaitForVSync thread
 
 #if defined(ENABLE_BGFX)
 public:
+   // Render thread only. rt must be a non MSAA RGBA8 render target. onReady is called on the render thread once the GPU copy is
+   // available (rows top first). A new request replaces a pending one, which is then never reported.
+   void ReadbackRenderTarget(RenderTarget* rt, std::function<void(vector<uint8_t>&& rgba, int width, int height)> onReady);
    void NextView();
    void ResetActiveView();
 

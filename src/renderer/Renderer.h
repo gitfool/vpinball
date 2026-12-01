@@ -197,6 +197,20 @@ public:
    // Area drawn by the window's renderer on the last frame, normalized to the output (left, top, right, bottom), empty (right <= left) if none
    const vec4& GetAncillaryContentBounds(VPXWindowId window) const { return m_ancillaryContentBounds[window]; }
    void ResetAncillaryContentBounds(VPXWindowId window) { m_ancillaryContentBounds[window] = vec4(0.f, 0.f, 0.f, 0.f); }
+   // Image of the table alone (no background image, backdrop parts, embedded windows, postprocess or UI), captured from the next frame of
+   // the primary view and read back asynchronously. Pixels are black where there is no table. Request and poll from the logic thread.
+   struct TableSilhouette
+   {
+      vector<uint8_t> rgba; // RGBA8, playfield window pixels, top row first
+      int width = 0, height = 0;
+   };
+   bool IsTableSilhouetteSupported() const;
+   void RequestTableSilhouette();
+   void CancelTableSilhouette(); // Drops a pending request or result
+   std::optional<TableSilhouette> PollTableSilhouette(); // Returns a ready result once
+   bool BeginTableSilhouetteCapture(); // Called by the primary view when recording a frame: whether to capture it
+   void RecordTableSilhouetteCopy(RenderTarget* src);
+   RenderTarget* GetTableSilhouetteRT() const { return m_silhouetteRT; }
 
    // 'unmirror' flips the display content back in mirror mode so that it stays readable. Only for displays that are scene objects of their
    // own (e.g. flashers): ancillary renderer content is flipped as a whole (see Flasher::Render) and backdrop displays are not mirrored
@@ -451,6 +465,18 @@ private:
    RenderTarget* m_ancillaryWndLastRT[VPXWindowId::VPXWINDOW_Topper + 1] = {}; // Backbuffer of the last OM_WINDOW render pass; a change (swapchain recreation) forces a render
    int m_ancillaryWndRotation[VPXWindowId::VPXWINDOW_Topper + 1] = {}; // Live rotation of the window content, in clockwise degrees
    vec4 m_ancillaryContentBounds[VPXWindowId::VPXWINDOW_Topper + 1] = {}; // See GetAncillaryContentBounds
+   enum class SilhouetteState
+   {
+      Idle,
+      Requested,
+      Capturing,
+      Ready
+   };
+   std::mutex m_silhouetteMutex; // The readback result is delivered on the render thread
+   SilhouetteState m_silhouetteState = SilhouetteState::Idle;
+   TableSilhouette m_silhouette;
+   RenderTarget* m_silhouetteRT = nullptr;
+   void ReleaseTableSilhouetteRT();
    struct AncillaryRenderSetup
    {
       bool isOutputLinear;

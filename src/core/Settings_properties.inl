@@ -96,6 +96,10 @@ PropIntDyn(Topper, TopperFSHeight, "Fullscreen Height"s, "Fullscreen display mod
 PropFloatDyn(Topper, TopperRefreshRate, "Fullscreen Refresh Rate"s, "Fullscreen display mode refresh rate (0 = any)"s, 0.f, 1000.f, 0.f);
 PropIntDyn(Topper, TopperColorDepth, "Fullscreen Color Depth"s, "Fullscreen display mode color depth (0 = any)"s, 0, 64, 32);
 PropEnumDyn(Topper, TopperRotation, "Rotation"s, "Rotate the rendered content clockwise inside the output, e.g. for screens that are physically mounted rotated without the OS being told about it. Outputs embedded in the playfield window also turn with the playfield"s, int, 0, "0"s, "90"s, "180"s, "270"s);
+// Fit beside table (embedded Backglass and ScoreView)
+PropInt(Player, EmbeddedFitMargin, "Fit Margin"s, "Space kept around a display fitted beside the table, from the playfield window edges and from the table rails, in playfield window units"s, 0, 200, 0);
+PropEnum(Backglass, BackglassFitCorner, "Fit Corner"s, "Playfield window corner, as seen by the player, the display is anchored to when fitted beside the table"s, int, 0, "Top Left"s, "Top Right"s);
+PropEnum(ScoreView, ScoreViewFitCorner, "Fit Corner"s, "Playfield window corner, as seen by the player, the display is anchored to when fitted beside the table"s, int, 1, "Top Left"s, "Top Right"s);
 // Array access (using VPXWindowId)
 PropArray(Window, Mode, int, Enum, Int, m_propInvalid, m_propBackglass_BackglassOutput, m_propScoreView_ScoreViewOutput, m_propTopper_TopperOutput, m_propInvalid);
 PropArray(Window, Display, string, String, String, m_propPlayer_PlayfieldDisplay, m_propBackglass_BackglassDisplay, m_propScoreView_ScoreViewDisplay, m_propTopper_TopperDisplay,

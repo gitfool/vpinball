@@ -1023,6 +1023,7 @@
     <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/DeviceLayouts.cpp" />
     <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/DisplayProfileSettingsPage.cpp" />
     <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/DisplaySettingsPage.cpp" />
+    <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/EmbeddedFit.cpp" />
     <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/FrontendHomePage.cpp" />
     <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/FrontendMediaManagerPage.cpp" />
     <ClCompile Include="$(SolutionDir)/../../src/ui/live/ingameui/FrontendNavigationPage.cpp" />
@@ -2035,6 +2036,7 @@
     <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/DeviceLayouts.h" />
     <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/DisplayProfileSettingsPage.h" />
     <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/DisplaySettingsPage.h" />
+    <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/EmbeddedFit.h" />
     <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/FrontendHomePage.h" />
     <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/FrontendMediaManagerPage.h" />
     <ClInclude Include="$(SolutionDir)/../../src/ui/live/ingameui/FrontendNavigationPage.h" />

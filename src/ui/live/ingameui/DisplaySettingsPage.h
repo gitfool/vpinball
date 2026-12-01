@@ -51,6 +51,15 @@ private:
    int m_arLock = 0;
    bool m_fitToContent = false; // Output just enabled: fit it to the content once its renderer has drawn
    unsigned int m_delayApplyNotifId = 0;
+
+   // Fit beside table (embedded Backglass and ScoreView)
+   void BuildFitBesideTableSection();
+   void StartFitBesideTable();
+   void FitBesideTable(vector<uint8_t>& rgba, int width, int height);
+   int m_fitCorner = 0;
+   int m_fitMargin = 0;
+   bool m_fitPending = false; // Waiting for the table silhouette
+   unsigned int m_fitNotifId = 0;
 };
 
 }

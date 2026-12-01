@@ -1,0 +1,40 @@
+// license:GPLv3+
+
+#pragma once
+
+// Pure geometry of the "Fit beside table" action of the embedded Backglass and ScoreView display settings: find the table rails
+// in an image of the table alone, then fit a corner anchored window of a given aspect ratio in the free area beside them.
+// Player space is the playfield window as seen by the player (the table may be turned in the window by quarter turns).
+namespace VPX::InGameUI::EmbeddedFit
+{
+
+enum class Corner
+{
+   TopLeft = 0,
+   TopRight = 1
+}; // As seen by the player
+
+struct Line
+{
+   float slope = 0.f, offset = 0.f;
+}; // x = slope * y + offset, in player space, in logical units
+
+struct Rails
+{
+   Line left, right;
+};
+
+struct Rect
+{
+   int x = 0, y = 0, w = 0, h = 0;
+};
+
+// rgba: RGBA8 rows, top row first, pixelW x pixelH being the playfield window in pixels; a pixel is part of the table when max(r,g,b) > 6.
+// containerW/H: playfield window logical size; rotation: clockwise degrees (0/90/180/270) of the table in the window.
+std::optional<Rails> FindRails(const uint8_t* rgba, int pixelW, int pixelH, int containerW, int containerH, int rotation);
+
+// aspect: width / height as seen by the player; margin: kept from the window edges and from the rail, in logical units.
+// Returns the rect in playfield window logical units, or nullopt when there is no room beside the rail.
+std::optional<Rect> FitBesideRail(const Rails& rails, Corner corner, float aspect, int margin, int containerW, int containerH, int rotation);
+
+}

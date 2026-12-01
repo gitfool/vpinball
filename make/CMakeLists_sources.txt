@@ -455,6 +455,8 @@ set(VPX_SOURCES
    src/ui/live/ingameui/DisplayProfileSettingsPage.cpp
    src/ui/live/ingameui/DisplaySettingsPage.h
    src/ui/live/ingameui/DisplaySettingsPage.cpp
+   src/ui/live/ingameui/EmbeddedFit.h
+   src/ui/live/ingameui/EmbeddedFit.cpp
    src/ui/live/ingameui/FrontendHomePage.h
    src/ui/live/ingameui/FrontendHomePage.cpp
    src/ui/live/ingameui/FrontendMediaManagerPage.h

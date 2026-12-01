@@ -256,6 +256,7 @@ private:
    // Per-frame derived state (see Render)
    unsigned int m_visibilityMask = 0xFFFF;
    bool m_noBackdrop = false;
+   bool m_captureSilhouette = false; // This frame renders the table alone for Renderer::RequestTableSilhouette
 
    ShadeMode m_shadeMode = ShadeMode::Default;
 

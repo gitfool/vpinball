@@ -833,7 +833,7 @@ void RenderView::RenderStatics()
    m_isStaticPrepassDirty |= useStaticPrepass && !m_wasUsingStaticPrepass;
    m_wasUsingStaticPrepass = useStaticPrepass;
 
-   if (!useStaticPrepass)
+   if (!useStaticPrepass || m_captureSilhouette) // The static prepass bakes the background in
    {
       rd->SetRenderTarget("Render Background"s, GetMSAABackBufferTexture());
       DrawBackground();
@@ -1053,7 +1053,7 @@ void RenderView::RenderDynamics()
    // In the live editor's desktop backdrop mode, only render backdrop parts (and skip the playfield bulb light buffer)
    const bool isBackdropEdit = m_editorBackdropEdit;
 
-   r->m_render_mask = IsUsingStaticPrepass() ? Renderer::DYNAMIC_ONLY : Renderer::DEFAULT;
+   r->m_render_mask = (IsUsingStaticPrepass() && !m_captureSilhouette) ? Renderer::DYNAMIC_ONLY : Renderer::DEFAULT;
    if (!isBackdropEdit)
       DrawBulbLightBuffer();
    for (auto renderable : g_pplayer->m_ptable->GetParts())
@@ -1073,6 +1073,11 @@ void RenderView::DrawBackground()
 {
    Renderer* const r = m_renderer;
    RenderDevice* const rd = r->m_renderDevice;
+   if (m_captureSilhouette)
+   {
+      rd->Clear(clearType::TARGET | clearType::ZBUFFER, 0x00000000);
+      return;
+   }
    if (m_editorView)
    {
       rd->Clear(clearType::TARGET | clearType::ZBUFFER, 0x000D0D0D);
@@ -2120,6 +2125,10 @@ void RenderView::Render()
          m_visibilityMask = PartGroupData::PlayerModeVisibilityMask::PMVM_DESKTOP;
    }
 
+   // The table silhouette is measured without the background image and the backdrop parts
+   m_captureSilhouette = this == r->GetPrimaryView() && m_kind == Kind::Player && !m_editorView && r->BeginTableSilhouetteCapture();
+   if (m_captureSilhouette)
+      m_noBackdrop = true;
    // We don't need to set the dependency on the previous frame render as this would be a cross frame dependency which does not have any meaning since dependencies are resolved per frame
    // m_renderDevice->AddRenderTargetDependency(m_renderDevice->GetPreviousBackBufferTexture());
    rd->m_ballShader->SetTexture(ShaderUniform::tex_ball_playfield, GetPreviousBackBufferTexture()->GetColorSampler());
@@ -2205,6 +2214,8 @@ void RenderView::Render()
 
    // Starts from the output of the render passes
    RenderTarget* renderedRT = GetBackBufferTexture();
+   if (m_captureSilhouette) // Before postprocess and UI are added (embedded windows may still land in it, see DisplaySettingsPage::FitBesideTable)
+      r->RecordTableSilhouetteCopy(renderedRT);
 
    // Add screen space reflections
    renderedRT = ApplyAdditiveScreenSpaceReflection(renderedRT);
@@ -2246,6 +2257,8 @@ void RenderView::Render()
 
    // Perform color grade LUT / dither / tonemapping, also applying bloom and AO
    RenderTarget* const tonemapRT = ApplyTonemapping(renderedRT, (hasAntialiasPass || hasSharpenPass || hasStereoPass || hasUpscalerPass) ? GetPostProcessRenderTarget1() : GetOutput());
+   if (m_captureSilhouette) // Keep the copy pass from being dropped as unused
+      rd->AddRenderTargetDependency(r->GetTableSilhouetteRT());
 
    // Postprocess tail: ball motion blur, AA, sharpening, upscaling (skipped by views without postprocess, e.g. the VR desktop display scene render)
    if (m_applyPostFX)
@@ -2317,4 +2330,5 @@ void RenderView::Render()
    // The last rendered render target must be the output back buffer
    assert(renderedRT == GetOutput());
    rd->m_singleLayerRendering = -1;
+   m_captureSilhouette = false;
 }

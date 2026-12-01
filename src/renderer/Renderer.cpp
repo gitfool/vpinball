@@ -390,6 +390,7 @@ Renderer::~Renderer()
    m_ballEnvSampler = nullptr;
    m_envSampler = nullptr;
    m_aoDitherSampler = nullptr;
+   delete m_silhouetteRT;
    // Views own render targets: they must be released while the render device is still alive
    m_vrMirrorView = nullptr;
    m_primaryView = nullptr;
@@ -1756,6 +1757,112 @@ int Renderer::GetEmbeddedOutputRotation() const
    // As the scene (see ViewSetup::ComputeMVP); camera mode allows any angle: use the nearest quarter turn
    const float rotation = m_table->GetViewSetup().GetRotation(wnd->GetWidth(), wnd->GetHeight());
    return 90 * (static_cast<int>((rotation + 45.f) / 90.f) % 4);
+}
+
+bool Renderer::IsTableSilhouetteSupported() const
+{
+#if defined(ENABLE_BGFX)
+   // Stereo does not render embedded outputs, VR composites them into the desktop mirror view
+   return !g_pplayer->IsVR() && m_stereo3D == STEREO_OFF;
+#else
+   return false;
+#endif
+}
+
+void Renderer::RequestTableSilhouette()
+{
+   PLOGI << "Table silhouette requested";
+   std::lock_guard lock(m_silhouetteMutex);
+   m_silhouetteState = SilhouetteState::Requested;
+   m_silhouette = TableSilhouette();
+}
+
+void Renderer::CancelTableSilhouette()
+{
+   {
+      std::lock_guard lock(m_silhouetteMutex);
+      m_silhouetteState = SilhouetteState::Idle;
+      m_silhouette = TableSilhouette();
+   }
+   ReleaseTableSilhouetteRT();
+}
+
+std::optional<Renderer::TableSilhouette> Renderer::PollTableSilhouette()
+{
+   std::optional<TableSilhouette> result;
+   {
+      std::lock_guard lock(m_silhouetteMutex);
+      if (m_silhouetteState != SilhouetteState::Ready)
+         return std::nullopt;
+      m_silhouetteState = SilhouetteState::Idle;
+      result = std::move(m_silhouette);
+      m_silhouette = TableSilhouette();
+   }
+   ReleaseTableSilhouetteRT();
+   return result;
+}
+
+void Renderer::ReleaseTableSilhouetteRT()
+{
+   // Deferred to the render thread end of frame, as already submitted frames may still copy into it
+   if (m_silhouetteRT)
+      m_renderDevice->AddEndOfFrameCmd([rt = m_silhouetteRT]() { delete rt; });
+   m_silhouetteRT = nullptr;
+}
+
+bool Renderer::BeginTableSilhouetteCapture()
+{
+   std::lock_guard lock(m_silhouetteMutex);
+   if (m_silhouetteState != SilhouetteState::Requested)
+      return false;
+   m_silhouetteState = SilhouetteState::Capturing;
+   PLOGI << "Table silhouette capture started";
+   return true;
+}
+
+void Renderer::RecordTableSilhouetteCopy(RenderTarget* src)
+{
+   RenderDevice* const rd = m_renderDevice;
+   const int pw = g_pplayer->m_playfieldWnd->GetPixelWidth();
+   const int ph = g_pplayer->m_playfieldWnd->GetPixelHeight();
+   if (m_silhouetteRT == nullptr || m_silhouetteRT->GetWidth() != pw || m_silhouetteRT->GetHeight() != ph)
+   {
+      ReleaseTableSilhouetteRT();
+      m_silhouetteRT = new RenderTarget(rd, SurfaceType::RT_DEFAULT, "TableSilhouette"s, pw, ph, colorFormat::RGBA8, false, 1, "Failed to create table silhouette target");
+   }
+   RenderPass* const initial = rd->GetCurrentPass();
+   rd->SetRenderTarget("Table Silhouette"s, m_silhouetteRT, false);
+   rd->AddRenderTargetDependency(src);
+   rd->ResetRenderState();
+   rd->SetRenderState(RenderState::ALPHABLENDENABLE, RenderState::RS_FALSE);
+   rd->SetRenderState(RenderState::ZENABLE, RenderState::RS_FALSE);
+   rd->SetRenderState(RenderState::ZWRITEENABLE, RenderState::RS_FALSE);
+   rd->SetRenderState(RenderState::CULLMODE, RenderState::CULL_NONE);
+   // Scale up the linear render so that the 8 bit table threshold sits near the same level in the sRGB output (x16: 6/255 is about 5/255 in sRGB),
+   // keeping the barely lit cabinet outside the rails out of the silhouette
+   rd->m_FBShader->SetTechnique(ShaderTechnique::fb_mirror);
+   rd->m_FBShader->SetVector(ShaderUniform::w_h_height, (float)(1.0 / (double)src->GetWidth()), (float)(1.0 / (double)src->GetHeight()), 1.f / 16.f, 0.f);
+   rd->m_FBShader->SetTexture(ShaderUniform::tex_fb_unfiltered, src->GetColorSampler());
+   rd->DrawFullscreenTexturedQuad(rd->m_FBShader);
+   rd->m_FBShader->SetTextureNull(ShaderUniform::tex_fb_unfiltered);
+   rd->SetRenderTarget(initial->m_name, initial->m_rt);
+   initial->m_name += '-';
+#if defined(ENABLE_BGFX)
+   rd->AddEndOfFrameCmd([this, rt = m_silhouetteRT]()
+      {
+         m_renderDevice->ReadbackRenderTarget(rt,
+            [this](vector<uint8_t>&& rgba, int width, int height)
+            {
+               PLOGI << std::format("Table silhouette read back: {}x{}", width, height);
+               std::lock_guard lock(m_silhouetteMutex);
+               if (m_silhouetteState == SilhouetteState::Capturing)
+               {
+                  m_silhouette = TableSilhouette { std::move(rgba), width, height };
+                  m_silhouetteState = SilhouetteState::Ready;
+               }
+            });
+      });
+#endif
 }
 
 RenderTarget* Renderer::SetupAncillaryRenderTarget(

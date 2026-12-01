@@ -698,6 +698,7 @@ void RenderDevice::BGFXOpenXRRenderLoop(const bgfx::Init& init)
          });
    }
    g_pplayer->m_vrDevice->ReleaseSession();
+   ReleaseReadbacks();
    if (bgfx::isValid(m_vrScreenshotTex))
    {
       bgfx::destroy(m_vrScreenshotTex);
@@ -748,6 +749,57 @@ void RenderDevice::ProcessVRScreenshot()
       static_cast<uint32_t>(m_vrScreenshotData.size()), false);
 }
 #endif
+void RenderDevice::ReadbackRenderTarget(RenderTarget* rt, std::function<void(vector<uint8_t>&& rgba, int width, int height)> onReady)
+{
+   ReleaseReadbacks();
+   const uint16_t width = static_cast<uint16_t>(rt->GetWidth());
+   const uint16_t height = static_cast<uint16_t>(rt->GetHeight());
+   m_readback.tex = bgfx::createTexture2D(width, height, false, 1, bgfx::TextureFormat::RGBA8, BGFX_TEXTURE_BLIT_DST | BGFX_TEXTURE_READ_BACK);
+   m_readback.width = width;
+   m_readback.height = height;
+   m_readback.data.resize(static_cast<size_t>(width) * height * 4);
+   m_readback.onReady = std::move(onReady);
+   NextView();
+   bgfx::TextureRegion src;
+   src.init(rt->GetColorSampler()->GetCoreTexture(false), 0, 0, width, height);
+   src.mip = 0;
+   src.z = 0;
+   src.depth = 1;
+   bgfx::TextureRegion dst;
+   dst.init(m_readback.tex, 0, 0, width, height);
+   dst.mip = 0;
+   dst.z = 0;
+   dst.depth = 1;
+   bgfx::blit(m_activeViewId, dst, src);
+   m_readback.readyFrame = bgfx::read(dst, m_readback.data.data());
+}
+void RenderDevice::ProcessReadbacks(uint32_t frameIdx)
+{
+   if (!bgfx::isValid(m_readback.tex) || frameIdx < m_readback.readyFrame)
+      return;
+   bgfx::destroy(m_readback.tex);
+   m_readback.tex = BGFX_INVALID_HANDLE;
+   if (bgfx::getCaps()->originBottomLeft)
+   {
+      const size_t pitch = static_cast<size_t>(m_readback.width) * 4;
+      vector<uint8_t> row(pitch);
+      for (size_t top = 0, bottom = m_readback.height - 1; top < bottom; top++, bottom--)
+      {
+         memcpy(row.data(), &m_readback.data[top * pitch], pitch);
+         memcpy(&m_readback.data[top * pitch], &m_readback.data[bottom * pitch], pitch);
+         memcpy(&m_readback.data[bottom * pitch], row.data(), pitch);
+      }
+   }
+   const auto onReady = std::move(m_readback.onReady);
+   onReady(std::move(m_readback.data), m_readback.width, m_readback.height);
+   m_readback = PendingReadback();
+}
+void RenderDevice::ReleaseReadbacks()
+{
+   if (bgfx::isValid(m_readback.tex))
+      bgfx::destroy(m_readback.tex);
+   m_readback = PendingReadback();
+}
 
 void RenderDevice::BGFXDesktopRenderLoop(const bgfx::Init& init)
 {
@@ -1115,6 +1167,7 @@ void RenderDevice::BGFXDesktopRenderLoop(const bgfx::Init& init)
          }
       }
    }
+   ReleaseReadbacks();
 
 #if BX_PLATFORM_WINDOWS
    if (m_presentMonProvider)
@@ -2581,6 +2634,7 @@ void RenderDevice::SubmitAndFlipFrame(bool present)
       m_pendingTextureUploads.insert(m_pendingTextureUploads.end(), pendingUploads.begin(), pendingUploads.end());
    }
    const uint32_t frameIdx = bgfx::frame(present ? BGFX_FRAME_NONE : BGFX_FRAME_FLUSH);
+   ProcessReadbacks(frameIdx);
    InvalidateUniformCache();
    m_texMan.OnFrameStats(bgfx::getStats());
    if (present)

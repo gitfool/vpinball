@@ -2,6 +2,7 @@
 
 #include "core/stdafx.h"
 #include "DisplaySettingsPage.h"
+#include "EmbeddedFit.h"
 #include "renderer/Renderer.h"
 #include "ui/live/LiveUI.h"
 
@@ -76,6 +77,9 @@ DisplaySettingsPage::DisplaySettingsPage(VPXWindowId wndId)
    for (const auto& display : m_displays)
       m_displayNames.push_back(std::format("{}{}x{} [{}]", display.isPrimary ? '*' : ' ', display.videomode.GetPixelWidth(), display.videomode.GetPixelHeight(), display.displayName.c_str()));
    ResetARLock();
+   const Settings& settings = g_settingsService.GetActiveSettings();
+   m_fitCorner = wndId == VPXWindowId::VPXWINDOW_ScoreView ? settings.GetScoreView_ScoreViewFitCorner() : settings.GetBackglass_BackglassFitCorner();
+   m_fitMargin = settings.GetPlayer_EmbeddedFitMargin();
 }
 
 bool DisplaySettingsPage::IsSeenRotated()
@@ -197,10 +201,75 @@ void DisplaySettingsPage::FitToContent()
    RequestRebuild();
 }
 
+void DisplaySettingsPage::StartFitBesideTable()
+{
+   if (m_fitPending)
+      return;
+   m_player->m_renderer->RequestTableSilhouette();
+   m_fitPending = true;
+   m_fitNotifId = m_player->m_liveUI->PushNotification("Fitting beside the table..."s, 5000, m_fitNotifId);
+}
+
+void DisplaySettingsPage::FitBesideTable(vector<uint8_t>& rgba, int width, int height)
+{
+   const int containerW = m_player->m_playfieldWnd->GetWidth();
+   const int containerH = m_player->m_playfieldWnd->GetHeight();
+   const int rotation = m_player->m_renderer->GetEmbeddedOutputRotation();
+   // The render pass sorter does not order the embedded window writes after the capture read, so the capture may hold them: blank them out
+   const float scale = static_cast<float>(width) / static_cast<float>(containerW);
+   for (const VPXWindowId wnd : { VPXWINDOW_Backglass, VPXWINDOW_ScoreView, VPXWINDOW_Topper })
+   {
+      VPX::RenderOutput& output = GetOutput(wnd);
+      if (output.GetMode() != VPX::RenderOutput::OM_EMBEDDED)
+         continue;
+      int x, y;
+      output.GetPos(x, y);
+      const int x0 = max(0, static_cast<int>(floorf(static_cast<float>(x) * scale)) - 1);
+      const int y0 = max(0, static_cast<int>(floorf(static_cast<float>(y) * scale)) - 1);
+      const int x1 = min(width, static_cast<int>(ceilf(static_cast<float>(x + output.GetWidth()) * scale)) + 1);
+      const int y1 = min(height, static_cast<int>(ceilf(static_cast<float>(y + output.GetHeight()) * scale)) + 1);
+      for (int py = y0; py < y1; py++)
+         if (x1 > x0)
+            memset(&rgba[(static_cast<size_t>(py) * width + x0) * 4], 0, static_cast<size_t>(x1 - x0) * 4);
+   }
+   const std::optional<EmbeddedFit::Rails> rails = EmbeddedFit::FindRails(rgba.data(), width, height, containerW, containerH, rotation);
+   if (!rails)
+   {
+      PLOGI << std::format("Fit beside table: no table edge found in {}x{} capture", width, height);
+      m_fitNotifId = m_player->m_liveUI->PushNotification("Fit beside table: no table edge found"s, 5000, m_fitNotifId);
+      return;
+   }
+   // The lock is chosen as seen by the player, which is the space the fit works in
+   const int2& ar = aspectRatios[m_arLock];
+   if (ar.y == 0) // Unlocked while the silhouette was captured
+      return;
+   const std::optional<EmbeddedFit::Rect> rect = EmbeddedFit::FitBesideRail(*rails, static_cast<EmbeddedFit::Corner>(m_fitCorner),
+      static_cast<float>(ar.x) / static_cast<float>(ar.y), m_fitMargin, containerW, containerH, rotation);
+   PLOGI << std::format("Fit beside table: window {} rails x = {:.3f} y + {:.1f} / x = {:.3f} y + {:.1f}, aspect {}:{}, margin {} -> {}", static_cast<int>(m_wndId),
+      rails->left.slope, rails->left.offset, rails->right.slope, rails->right.offset, ar.x, ar.y, m_fitMargin,
+      rect ? std::format("{},{} {}x{}", rect->x, rect->y, rect->w, rect->h) : "no room"s);
+   if (!rect)
+   {
+      m_fitNotifId = m_player->m_liveUI->PushNotification("Fit beside table: no room beside the table"s, 5000, m_fitNotifId);
+      return;
+   }
+   VPX::RenderOutput& output = GetOutput(m_wndId);
+   output.SetWidth(rect->w);
+   output.SetHeight(rect->h);
+   output.SetPos(rect->x, rect->y);
+   m_fitNotifId = m_player->m_liveUI->PushNotification(std::format("Fitted at {},{} size {}x{}", rect->x, rect->y, rect->w, rect->h), 5000, m_fitNotifId);
+   RequestRebuild();
+}
+
 void DisplaySettingsPage::Close(bool isBackwardAnimation)
 {
    InGameUIPage::Close(isBackwardAnimation);
    m_fitToContent = false;
+   if (m_fitPending)
+   {
+      m_player->m_renderer->CancelTableSilhouette();
+      m_fitPending = false;
+   }
 
    if (m_staticPrepassDisabled)
       m_player->m_renderer->DisableStaticPrePass(false);
@@ -330,6 +399,8 @@ void DisplaySettingsPage::BuildPage()
             m_player->m_renderer->SetAncillaryWindowRotation(m_wndId, 90 * v);
             OnStaticRenderDirty();
          }));
+
+   BuildFitBesideTableSection();
 
    // When multiple renderers are available, a priority defined by the user is used
    AddItem(std::make_unique<InGameUIItem>(InGameUIItem::LabelType::Header, "Renderer priority"s));
@@ -816,11 +887,42 @@ void DisplaySettingsPage::BuildEmbeddedPage()
    AddItem(std::make_unique<InGameUIItem>(InGameUIItem::LabelType::Info, "You may also drag the window (outside of the settings list) to adjust its position"s));
 }
 
+void DisplaySettingsPage::BuildFitBesideTableSection()
+{
+   if ((m_wndId == VPXWINDOW_Backglass || m_wndId == VPXWINDOW_ScoreView) && GetOutput(m_wndId).GetMode() == VPX::RenderOutput::OM_EMBEDDED
+      && m_player->m_renderer->IsTableSilhouetteSupported())
+   {
+      AddItem(std::make_unique<InGameUIItem>(InGameUIItem::LabelType::Header, "Fit beside table"s));
+      AddItem(std::make_unique<InGameUIItem>(
+                 m_wndId == VPXWINDOW_ScoreView ? Settings::m_propScoreView_ScoreViewFitCorner : Settings::m_propBackglass_BackglassFitCorner, //
+                 [this]() { return m_fitCorner; }, //
+                 [this](int, int v) { m_fitCorner = v; }));
+      AddItem(std::make_unique<InGameUIItem>(
+                 Settings::m_propPlayer_EmbeddedFitMargin, "%d"s, //
+                 [this]() { return m_fitMargin; }, //
+                 [this](int, int v) { m_fitMargin = v; }));
+      if (m_arLock == 0)
+         AddItem(std::make_unique<InGameUIItem>(InGameUIItem::LabelType::Info, "Select a locked aspect ratio to fit this display beside the table"s));
+      else
+         AddItem(std::make_unique<InGameUIItem>("Apply fit"s,
+            "Size and place this display in the free area beside the table rails, at the selected corner, with the selected aspect ratio and margin"s,
+            [this]() { StartFitBesideTable(); }));
+   }
+}
+
 void DisplaySettingsPage::Update(float elapsedS)
 {
    InGameUIPage::Update(elapsedS);
    if (m_fitToContent)
       FitToContent();
+   if (m_fitPending)
+   {
+      if (std::optional<Renderer::TableSilhouette> silhouette = m_player->m_renderer->PollTableSilhouette(); silhouette)
+      {
+         m_fitPending = false;
+         FitBesideTable(silhouette->rgba, silhouette->width, silhouette->height);
+      }
+   }
    if (!IsWindowHovered() // Don't drag when mouse is hovering the InGameUI (previous frame's window state)
       && (SDL_GetMouseFocus() == (m_isMainWindow ? GetWindow() : m_player->m_playfieldWnd)->GetCore()) // Only apply for main window (and its embedded windows)
       && ImGui::IsMouseDragging(ImGuiMouseButton_Left)) // Only drag with left mouse button
