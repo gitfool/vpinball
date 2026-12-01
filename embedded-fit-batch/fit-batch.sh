@@ -3,7 +3,7 @@
 #
 # Plays each table folder under the tables dir, one VPX instance at a time, fits the
 # embedded Backglass and ScoreView, and records one result per table. Resumable: a table
-# with a result file for the run id is skipped. Backs up and checksums every table ini.
+# with a result file for the run id is skipped. Backs up every table ini and checksums it ignoring line endings.
 #
 # Usage:
 #   fit-batch.sh (--dry-run | --apply) [options] [TABLE_FOLDER_NAME ...]
@@ -34,7 +34,6 @@
 
 eval "$(/opt/homebrew/bin/brew shellenv)"
 set -u -o pipefail
-set -m
 
 SCRIPT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)
 TABLES_DIR=/Volumes/Emulators/Pinball/Tables
@@ -204,6 +203,9 @@ trap cleanup EXIT
 
 # ---- per-table helpers ----------------------------------------------------------------
 
+# sha256 of a file's content with CRs removed, so CRLF and LF copies compare equal
+sum_of() { tr -d '\r' < "$1" | gsha256sum | gsed 's/ .*//'; }
+
 # "<file>\t<sha256|ABSENT>" for the table ini and its profile inis beside the vpx
 snapshot() {
   local dir=$1 name=$2 f
@@ -211,13 +213,13 @@ snapshot() {
     printf '%s\n' "$dir/$name.ini" "$dir/$name.ini-arkham.ini"
     ls -1 "$dir" 2>/dev/null | gsed -n "/^$(printf '%s' "$name" | gsed 's/[][\.*^$/]/\\&/g')\.ini-.*\.ini\$/p" | gsed "s:^:$dir/:"
   } | LC_ALL=C sort -u | while IFS= read -r f; do
-    if [ -e "$f" ]; then printf '%s\t%s\n' "$(basename "$f")" "$(gsha256sum < "$f" | gsed 's/ .*//')"
+    if [ -e "$f" ]; then printf '%s\t%s\n' "$(basename "$f")" "$(sum_of "$f")"
     else printf '%s\tABSENT\n' "$(basename "$f")"; fi
   done
 }
 snapshot_json() { jq -Rn '[inputs | split("\t") | {(.[0]): .[1]}] | add // {}'; }
 
-# first run of this id only: copy the inis aside, verify the copies against the snapshot
+# first run of this id only: copy the inis aside, verify the copies byte for byte
 backup_inis() {
   local dir=$1 name=$2 snap=$3 dest=$BACKUPS/$2 f sum
   [ -d "$dest" ] && return 0
@@ -225,7 +227,7 @@ backup_inis() {
   while IFS=$'\t' read -r f sum; do
     [ "$sum" = ABSENT ] && continue
     cp -p "$dir/$f" "$dest.tmp/$f" || return 1
-    [ "$(gsha256sum < "$dest.tmp/$f" | gsed 's/ .*//')" = "$sum" ] || return 1
+    cmp -s "$dir/$f" "$dest.tmp/$f" || return 1
   done <<< "$snap"
   printf '%s\n' "$snap" > "$dest.tmp/.sums.tsv"
   mv "$dest.tmp" "$dest"
@@ -237,7 +239,7 @@ synth_result() { # status reason
 
 run_table() {
   local name=$1 dir=$TABLES_DIR/$1 vpx log result_json="" before after before_json after_json
-  local started t0 el rc=0 timed_out=0 int_sent=0 int_at=0 int_count=0 result_at="" secs
+  local started t0 el rc=0 timed_out=0 int_sent=0 int_at=0 int_count=0 result_at="" secs script_err=""
   vpx=$dir/$name.vpx
   log=$LOGS/$name.log
   started=$(gdate -Is)
@@ -260,7 +262,10 @@ run_table() {
       return 3
     fi
 
-    "$VPX_BIN" "$FLAG" "$vpx" </dev/null >"$log" 2>&1 &
+    # own session (no job control, no setpgid warning); a background job inherits SIGINT
+    # ignored, so reset it. exec keeps the pid, so CHILD is the VPX pid that SIGINT targets.
+    perl -MPOSIX -e 'POSIX::setsid(); $SIG{INT} = "DEFAULT"; exec @ARGV or die "exec: $!\n"' \
+      "$VPX_BIN" "$FLAG" "$vpx" </dev/null >"$log" 2>&1 &
     CHILD=$!
     t0=$SECONDS
     while kill -0 "$CHILD" 2>/dev/null; do
@@ -287,12 +292,15 @@ run_table() {
 
     result_json=$(gsed -n 's/.*FITEMBEDDED_RESULT //p' "$log" | tail -n 1)
     if [ -n "$result_json" ] && ! jq -e . >/dev/null 2>&1 <<< "$result_json"; then result_json=""; fi
+    # Texture and PUP log errors are ignored. A script error is noted only when the table
+    # never produced a result, i.e. it did not run.
+    script_err=$(gsed -n 's/.*OnScriptError@[0-9]*\] //p' "$log" | head -n 1)
     if [ "$timed_out" = 1 ]; then
-      [ -n "$result_json" ] || result_json=$(synth_result timeout "driver timeout after ${TIMEOUT}s")
+      [ -n "$result_json" ] || result_json=$(synth_result timeout "driver timeout after ${TIMEOUT}s${script_err:+; script error: $script_err}")
       result_json=$(jq -c --arg r "driver timeout after ${TIMEOUT}s" \
         '.windows |= map_values(if .status == "error" then .status = "timeout" | .reason = $r else . end)' <<< "$result_json")
     elif [ -z "$result_json" ]; then
-      result_json=$(synth_result error "no result line, exit code $rc")
+      result_json=$(synth_result error "no result line, exit code $rc${script_err:+; script error: $script_err}")
     fi
 
     after=$(snapshot "$dir" "$name")
