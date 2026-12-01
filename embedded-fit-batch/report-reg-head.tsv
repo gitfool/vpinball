@@ -1,0 +1,6 @@
+name	year	aspect	bg_current	bg_proposed	bg_status	sv_current	sv_proposed	sv_status	notes	saved_to	ini_unchanged	seconds
+1-2-3 (Automaticos 1973)	1973	4:3	0,0 450x337	0,0 440x330	fitted	1288,8 432x279	-	skipped-no-content		-	true	24
+Atlantis (Bally 1989)	1989	16:9	0,0 503x283	0,0 504x283	fitted	1223,0 505x284	1223,0 505x284	fitted		-	true	11
+Atlantis (Gottlieb 1975)	1975	4:3	0,0 472x354	0,0 472x354	fitted	1232,0 496x279	1232,0 496x279	fitted		-	true	8
+Big Guns (Williams 1987)	1987	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	7
+Zodiac (Williams 1971)	1971	4:3	0,0 422x316	0,0 422x316	fitted	1288,8 432x279	-	skipped-no-content		-	true	27
