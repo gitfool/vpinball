@@ -22,6 +22,10 @@
 #   --report-only      rebuild the report for the run id and exit
 #   --tables-dir DIR   default /Volumes/Emulators/Pinball/Tables
 #   --work-dir DIR     default <script dir>/work (results/, logs/, backups/; gitignored)
+#   --expect-container WxH  playfield window size the fits are valid for (default 1728x1084). macOS menu bar
+#                      and Dock state change the window height, which changes every fit; a table that
+#                      ran in another size is reported as error "window size", not as a fit (with --apply
+#                      VPX has already saved that fit, so restore the table from work/backups and rerun it)
 #   --bin PATH         VPinballX_BGFX binary (default: the tool-embedded-fit-batch worktree build)
 #
 # Output (run id ID):
@@ -49,6 +53,7 @@ REDO=0
 LIST_ONLY=0
 REPORT_ONLY=0
 NAMES_FILE=
+EXPECT_CONTAINER=1728x1084
 NAMES=()
 
 usage() { gsed -n '2,/^$/{/^#/s/^# \{0,1\}//p}' "${BASH_SOURCE[0]}"; }
@@ -69,6 +74,7 @@ while [ $# -gt 0 ]; do
     --report-only) REPORT_ONLY=1 ;;
     --tables-dir) TABLES_DIR=${2:?}; shift ;;
     --work-dir) WORK_DIR=${2:?}; shift ;;
+    --expect-container) EXPECT_CONTAINER=${2:?}; shift ;;
     --bin) VPX_BIN=${2:?}; shift ;;
     -h|--help) usage; exit 0 ;;
     --) shift; while [ $# -gt 0 ]; do NAMES+=("$1"); shift; done; break ;;
@@ -303,6 +309,11 @@ run_table() {
       result_json=$(synth_result error "no result line, exit code $rc${script_err:+; script error: $script_err}")
     fi
 
+    result_json=$(jq -c --arg want "$EXPECT_CONTAINER" \
+      '(.container | if . then "\(.w)x\(.h)" else null end) as $got
+       | if $got != null and $got != $want
+         then .windows |= map_values(.status = "error" | .reason = "window size \($got), expected \($want)" | del(.proposed))
+         else . end' <<< "$result_json")
     after=$(snapshot "$dir" "$name")
     after_json=$(snapshot_json <<< "$after")
   fi
