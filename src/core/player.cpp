@@ -2551,6 +2551,8 @@ bool Player::CallbackSteppedGameLoop()
 
    // Continuously process input, synchronize with emulation and step physics to keep latency low
    UpdateGameLogic();
+   if (m_onLogicStep)
+      m_onLogicStep();
 
    // If rendering thread is ready, push a new frame as soon as possible
    if (m_renderer->m_renderDevice->m_frameRequested && !m_renderer->m_renderDevice->m_framePending && m_renderer->m_renderDevice->m_frameMutex.try_lock())

@@ -459,6 +459,8 @@ public:
 
    bool m_disablePauseMenu = false; // Pause menu (in-game UI) and debugger opening disabled; set by the legacy -Minimized command line option
 
+   std::function<void()> m_onLogicStep; // Called after each game logic step of the BGFX game loop (used by the -FitEmbedded batch command)
+
    bool m_debugBalls = false;    // Draw balls in the foreground via 'O' key
 
    bool m_noTimeCorrect = false; // Used so the frame after debugging does not do normal time correction

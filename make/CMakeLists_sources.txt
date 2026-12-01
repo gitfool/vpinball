@@ -26,6 +26,7 @@ set(VPX_SOURCES
 
    src/core/AppCommands.cpp
    src/core/AppCommands.h
+   src/core/FitEmbeddedCommand.cpp
    src/core/def.h
    src/core/def.cpp
    src/core/dispid.h

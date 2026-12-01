@@ -508,6 +508,8 @@ enum option_names
    OPTION_AUDIT,
    OPTION_CONVERT,
    OPTION_CAPTURE_ATTRACT,
+   OPTION_FIT_EMBEDDED,
+   OPTION_FIT_EMBEDDED_DRY,
    OPTION_CUSTOM1,
    OPTION_CUSTOM2,
    OPTION_CUSTOM3,
@@ -557,6 +559,8 @@ static const CommandLineOption options[] = {
    { OPTION_AUDIT, "Audit"s, "[table filename] Audit the table"s },
    { OPTION_CONVERT, "Convert"s, "[source path] [target path]  Convert a table between the .vpx and VPZ pack formats (a folder path selects folder pack mode)"s },
    { OPTION_CAPTURE_ATTRACT, "CaptureAttract"s, "Capture an attract mode video"s },
+   { OPTION_FIT_EMBEDDED, "FitEmbedded"s, "[filename]  Play the table, fit its embedded Backglass and ScoreView beside the table, save them as table overrides, log the result and exit"s },
+   { OPTION_FIT_EMBEDDED_DRY, "FitEmbeddedDry"s, "[filename]  Same as FitEmbedded, without saving anything"s },
    { OPTION_CUSTOM1, "c1"s, "Custom value 1"s },
    { OPTION_CUSTOM2, "c2"s, "Custom value 2"s },
    { OPTION_CUSTOM3, "c3"s, "Custom value 3"s },
@@ -795,6 +799,8 @@ void CommandLineProcessor::ProcessCommandLine(int nArgs, const char* szArglist[]
       case OPTION_AUDIT:
       case OPTION_POV:
       case OPTION_EXTRACTVBS:
+      case OPTION_FIT_EMBEDDED:
+      case OPTION_FIT_EMBEDDED_DRY:
       {
          if (i + 1 >= nArgs)
          {
@@ -823,6 +829,8 @@ void CommandLineProcessor::ProcessCommandLine(int nArgs, const char* szArglist[]
             case OPTION_AUDIT: commands.push_back(std::make_unique<AuditTableCommand>(tableFileName)); break;
             case OPTION_POV: commands.push_back(std::make_unique<ExportPOVCommand>(tableFileName)); break;
             case OPTION_EXTRACTVBS: commands.push_back(std::make_unique<ExportVBSCommand>(tableFileName)); break;
+            case OPTION_FIT_EMBEDDED: commands.push_back(std::make_unique<FitEmbeddedCommand>(tableFileName, false)); break;
+            case OPTION_FIT_EMBEDDED_DRY: commands.push_back(std::make_unique<FitEmbeddedCommand>(tableFileName, true)); break;
             default: break;
             }
          }

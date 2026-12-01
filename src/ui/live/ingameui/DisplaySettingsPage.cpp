@@ -210,16 +210,16 @@ void DisplaySettingsPage::StartFitBesideTable()
    m_fitNotifId = m_player->m_liveUI->PushNotification("Fitting beside the table..."s, 5000, m_fitNotifId);
 }
 
-void DisplaySettingsPage::FitBesideTable(vector<uint8_t>& rgba, int width, int height)
+std::optional<EmbeddedFit::Rails> DisplaySettingsPage::FindRailsBesideTable(Player& player, vector<uint8_t>& rgba, int width, int height)
 {
-   const int containerW = m_player->m_playfieldWnd->GetWidth();
-   const int containerH = m_player->m_playfieldWnd->GetHeight();
-   const int rotation = m_player->m_renderer->GetEmbeddedOutputRotation();
+   const int containerW = player.m_playfieldWnd->GetWidth();
+   const int containerH = player.m_playfieldWnd->GetHeight();
+   const int rotation = player.m_renderer->GetEmbeddedOutputRotation();
    // The render pass sorter does not order the embedded window writes after the capture read, so the capture may hold them: blank them out
    const float scale = static_cast<float>(width) / static_cast<float>(containerW);
-   for (const VPXWindowId wnd : { VPXWINDOW_Backglass, VPXWINDOW_ScoreView, VPXWINDOW_Topper })
+   for (const VPX::RenderOutput* const outputPtr : { &player.m_backglassOutput, &player.m_scoreViewOutput, &player.m_topperOutput })
    {
-      VPX::RenderOutput& output = GetOutput(wnd);
+      const VPX::RenderOutput& output = *outputPtr;
       if (output.GetMode() != VPX::RenderOutput::OM_EMBEDDED)
          continue;
       int x, y;
@@ -232,7 +232,15 @@ void DisplaySettingsPage::FitBesideTable(vector<uint8_t>& rgba, int width, int h
          if (x1 > x0)
             memset(&rgba[(static_cast<size_t>(py) * width + x0) * 4], 0, static_cast<size_t>(x1 - x0) * 4);
    }
-   const std::optional<EmbeddedFit::Rails> rails = EmbeddedFit::FindRails(rgba.data(), width, height, containerW, containerH, rotation);
+   return EmbeddedFit::FindRails(rgba.data(), width, height, containerW, containerH, rotation);
+}
+
+void DisplaySettingsPage::FitBesideTable(vector<uint8_t>& rgba, int width, int height)
+{
+   const int containerW = m_player->m_playfieldWnd->GetWidth();
+   const int containerH = m_player->m_playfieldWnd->GetHeight();
+   const int rotation = m_player->m_renderer->GetEmbeddedOutputRotation();
+   const std::optional<EmbeddedFit::Rails> rails = FindRailsBesideTable(*m_player, rgba, width, height);
    if (!rails)
    {
       PLOGI << std::format("Fit beside table: no table edge found in {}x{} capture", width, height);

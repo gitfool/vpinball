@@ -2,6 +2,7 @@
 
 #pragma once
 
+#include "EmbeddedFit.h"
 #include "InGameUIPage.h"
 
 #include "plugins/VPXPlugin.h"
@@ -28,6 +29,8 @@ public:
 
    void ResetToStoredValues() override;
    void ResetToDefaults() override;
+   // Rails of the table in a table silhouette, once the embedded outputs (which the capture may hold) are blanked out
+   static std::optional<EmbeddedFit::Rails> FindRailsBesideTable(Player& player, vector<uint8_t>& rgba, int width, int height);
 
 private:
    void ResetARLock();

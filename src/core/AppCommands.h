@@ -122,6 +122,18 @@ private:
    bool m_cutToLoop = true;
 };
 
+// Personal batch tool: plays the table, fits its embedded Backglass and ScoreView beside the table, logs one 'FITEMBEDDED_RESULT' line and exits
+class FitEmbeddedCommand : public TableBasedCommand
+{
+public:
+   FitEmbeddedCommand(const std::filesystem::path& tableFilename, bool dryRun);
+   ~FitEmbeddedCommand() override = default;
+   void Execute() override;
+
+private:
+   const bool m_dryRun;
+};
+
 class ValidateTournamentCommand : public TableBasedCommand
 {
 public:
