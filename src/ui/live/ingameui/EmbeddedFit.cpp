@@ -8,6 +8,9 @@ namespace VPX::InGameUI::EmbeddedFit
 
 static constexpr int backgroundLevel = 6;
 static constexpr float footprintMargin = 0.75f;
+static constexpr float maxInwardSlope = 0.25f; // Rails closing in faster than this going down are not the sides of a table seen in perspective
+static constexpr float railEdgeTolerance = 16.f; // A rail this close to the window side means the table edge was not found on that side
+static constexpr float minFitHeight = 100.f; // Smaller windows are of no use, they come from rails with almost no room beside them
 
 // Least squares fit of x = a * y + b over the kept samples, dropping the ones lying inward of the line (dark areas inside the
 // playfield stop the edge walk early, so bad samples are biased inward, never outward) until the kept set is stable
@@ -128,10 +131,27 @@ std::optional<Rails> FindRails(const uint8_t* rgba, int pixelW, int pixelH, int 
       return std::nullopt;
    left->offset /= s;
    right->offset /= s;
-   const float midY = 0.5f * static_cast<float>(quarter ? containerW : containerH);
-   if (left->slope * midY + left->offset >= right->slope * midY + right->offset)
+   const Rails rails { *left, *right };
+   if (!AreRailsUsable(rails, containerW, containerH, rotation))
       return std::nullopt;
-   return Rails { *left, *right };
+   return rails;
+}
+
+bool AreRailsUsable(const Rails& rails, int containerW, int containerH, int rotation)
+{
+   const bool quarter = (rotation % 180) != 0;
+   const float playerW = static_cast<float>(quarter ? containerH : containerW);
+   const float playerH = static_cast<float>(quarter ? containerW : containerH);
+   if (rails.left.slope > maxInwardSlope || rails.right.slope < -maxInwardSlope)
+      return false;
+   // FindRails samples the upper half of the window
+   for (const float y : { 0.f, 0.5f * playerH })
+   {
+      const float l = rails.left.slope * y + rails.left.offset, r = rails.right.slope * y + rails.right.offset;
+      if (l <= railEdgeTolerance || r >= playerW - railEdgeTolerance || l >= r)
+         return false;
+   }
+   return true;
 }
 
 std::optional<Rect> FitBesideRail(const Rails& rails, Corner corner, float aspect, int margin, int containerW, int containerH, int rotation)
@@ -160,7 +180,7 @@ std::optional<Rect> FitBesideRail(const Rails& rails, Corner corner, float aspec
    h = min(h, (playerW - 2.f * m) / aspect);
    const float w = floorf(aspect * h);
    h = floorf(h);
-   if (w < 1.f || h < 1.f)
+   if (w < 1.f || h < minFitHeight)
       return std::nullopt;
    const float x = corner == Corner::TopLeft ? m : playerW - m - w;
    const float y = m;

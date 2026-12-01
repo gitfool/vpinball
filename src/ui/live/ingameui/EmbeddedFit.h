@@ -35,8 +35,12 @@ struct Rect
 // containerW/H: playfield window logical size; rotation: clockwise degrees (0/90/180/270) of the table in the window.
 std::optional<Rails> FindRails(const uint8_t* rgba, int pixelW, int pixelH, int containerW, int containerH, int rotation);
 
+// Whether rails found in an image can be the sides of the table: they must stay clear of the window sides (a rail on the window edge
+// means the table edge was not found, for instance extra models around the table reaching the edge), not cross, and not close in
+// steeply going down. FindRails returns no rails when this is false.
+bool AreRailsUsable(const Rails& rails, int containerW, int containerH, int rotation);
 // aspect: width / height as seen by the player; margin: kept from the window edges and from the rail, in logical units.
-// Returns the rect in playfield window logical units, or nullopt when there is no room beside the rail.
+// Returns the rect in playfield window logical units, or nullopt when there is no room beside the rail (or only for a window under 100 units high).
 std::optional<Rect> FitBesideRail(const Rails& rails, Corner corner, float aspect, int margin, int containerW, int containerH, int rotation);
 
 // Whether a part belongs to the table image the rails are found in: its box, transformed to playfield space by toPlayfield and seen

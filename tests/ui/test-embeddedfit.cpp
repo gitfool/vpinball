@@ -22,9 +22,9 @@ void CheckRect(const std::optional<Rect>& r, int x, int y, int w, int h, int tol
    CHECK(abs(r->h - h) <= tolerance);
 }
 
-// RGBA8 image of the table between the rails above, at s pixels per logical unit: a 20 unit empty band at the top and a few
-// 20 x 20 unit dark holes inside the playfield
-vector<uint8_t> MakeMask(int s)
+// RGBA8 image of the table between the given rails (the ones above by default), at s pixels per logical unit: a 20 unit empty
+// band at the top and a few 20 x 20 unit dark holes inside the playfield
+vector<uint8_t> MakeMask(int s, const Rails& r = rails)
 {
    const int w = 1728 * s, h = 1084 * s;
    vector<uint8_t> rgba(static_cast<size_t>(w) * h * 4, 0);
@@ -39,8 +39,8 @@ vector<uint8_t> MakeMask(int s)
    for (int y = 20 * s; y < h; y++)
    {
       const float yl = static_cast<float>(y) / static_cast<float>(s);
-      const float xl = (rails.left.slope * yl + rails.left.offset) * static_cast<float>(s);
-      const float xr = (rails.right.slope * yl + rails.right.offset) * static_cast<float>(s);
+      const float xl = (r.left.slope * yl + r.left.offset) * static_cast<float>(s);
+      const float xr = (r.right.slope * yl + r.right.offset) * static_cast<float>(s);
       for (int x = 0; x < w; x++)
          if (static_cast<float>(x) >= xl && static_cast<float>(x) <= xr && !isHole(x, y))
          {
@@ -91,6 +91,21 @@ TEST_CASE("Embedded fit beside rail")
       CHECK_FALSE(FitBesideRail(edge, Corner::TopRight, ar169, 8, 1728, 1084, 0).has_value());
    }
 
+   SUBCASE("window under the minimum size")
+   {
+      const Rails justEnough { { 0.f, 177.8f }, { 0.f, 1550.f } };
+      const Rails tooSmall { { 0.f, 175.f }, { 0.f, 1553.f } };
+      CheckRect(FitBesideRail(justEnough, Corner::TopLeft, ar169, 0, 1728, 1084, 0), 0, 0, 177, 100);
+      CHECK_FALSE(FitBesideRail(tooSmall, Corner::TopLeft, ar169, 0, 1728, 1084, 0).has_value());
+      CHECK_FALSE(FitBesideRail(tooSmall, Corner::TopRight, ar169, 0, 1728, 1084, 0).has_value());
+   }
+   SUBCASE("rail on the window edge leaves a window too small to keep")
+   {
+      // Big Guns right rail: the table edge was not found, the rail runs along the window edge
+      const Rails edge { { 0.506f, -150.f }, { 0.024f, 1719.7f } };
+      CHECK_FALSE(FitBesideRail(edge, Corner::TopRight, ar169, 0, 1728, 1084, 0).has_value());
+      CHECK_FALSE(FitBesideRail(edge, Corner::TopLeft, ar169, 0, 1728, 1084, 0).has_value());
+   }
    SUBCASE("clamped to the window height and width")
    {
       const Rails wide { { 0.f, 1000.f }, { 0.f, 1100.f } };
@@ -127,6 +142,56 @@ TEST_CASE("Embedded fit find rails")
    {
       const vector<uint8_t> black(static_cast<size_t>(1728) * 1084 * 4, 0);
       CHECK_FALSE(FindRails(black.data(), 1728, 1084, 1728, 1084, 0).has_value());
+   }
+   SUBCASE("extra models reaching the window sides")
+   {
+      // Big Guns: castle walls beside the cabinet fill the image out to the window edges
+      const Rails walls { { 0.506f, -150.f }, { 0.024f, 1720.f } };
+      const vector<uint8_t> mask = MakeMask(1, walls);
+      CHECK_FALSE(FindRails(mask.data(), 1728, 1084, 1728, 1084, 0).has_value());
+   }
+}
+TEST_CASE("Embedded fit usable rails")
+{
+   SUBCASE("table seen in perspective")
+   {
+      CHECK(AreRailsUsable(rails, 1728, 1084, 0));
+      CHECK(AreRailsUsable({ { -0.5f, 487.f }, { 0.5f, 1060.f } }, 1728, 1084, 0));
+      CHECK(AreRailsUsable({ { 0.f, 400.f }, { 0.f, 1300.f } }, 1728, 1084, 0)); // Straight sides
+   }
+   SUBCASE("slightly inward slanting rails are kept")
+   {
+      CHECK(AreRailsUsable({ { 0.1f, 500.f }, { -0.1f, 1228.f } }, 1728, 1084, 0));
+      CHECK(AreRailsUsable({ { -0.372f, 486.f }, { -0.236f, 1326.f } }, 1728, 1084, 0)); // Alive (Brunswick 1978)
+   }
+   SUBCASE("steeply inward slanting rails")
+   {
+      CHECK_FALSE(AreRailsUsable({ { 0.3f, 300.f }, { -0.1f, 1300.f } }, 1728, 1084, 0));
+      CHECK_FALSE(AreRailsUsable({ { -0.1f, 500.f }, { -0.3f, 1400.f } }, 1728, 1084, 0));
+   }
+   SUBCASE("rails on the window edges")
+   {
+      CHECK_FALSE(AreRailsUsable({ { 0.f, 16.f }, { 0.f, 1200.f } }, 1728, 1084, 0)); // Left
+      CHECK_FALSE(AreRailsUsable({ { 0.f, 500.f }, { 0.f, 1712.f } }, 1728, 1084, 0)); // Right
+      CHECK_FALSE(AreRailsUsable({ { 0.2f, -150.f }, { 0.024f, 1719.7f } }, 1728, 1084, 0)); // Big Guns, left outside at the top
+      CHECK(AreRailsUsable({ { 0.f, 17.f }, { 0.f, 1710.f } }, 1728, 1084, 0));
+   }
+   SUBCASE("rails reaching the window edge only below the top")
+   {
+      CHECK_FALSE(AreRailsUsable({ { 0.f, 300.f }, { 0.8f, 1300.f } }, 1728, 1084, 0)); // 1733 at mid height
+      CHECK(AreRailsUsable({ { 0.f, 300.f }, { 0.3f, 1300.f } }, 1728, 1084, 0));
+   }
+   SUBCASE("crossing rails")
+   {
+      CHECK_FALSE(AreRailsUsable({ { 0.f, 900.f }, { 0.f, 800.f } }, 1728, 1084, 0));
+      CHECK_FALSE(AreRailsUsable({ { 0.25f, 530.f }, { 0.f, 650.f } }, 1728, 1084, 0)); // Left passes the right rail at mid height only
+   }
+   SUBCASE("quarter turned window")
+   {
+      // A 1084 x 1728 window turned 90 degrees is 1728 x 1084 in player space, the right rail below is at 1571 at mid height (542)
+      const Rails turned { { -0.2f, 300.f }, { 0.5f, 1300.f } };
+      CHECK(AreRailsUsable(turned, 1084, 1728, 90));
+      CHECK_FALSE(AreRailsUsable(turned, 1084, 1728, 0));
    }
 }
 
