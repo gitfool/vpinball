@@ -1061,6 +1061,19 @@ void Flasher::Render(const unsigned int renderMask)
       m_meshBuffer->m_vb->Unlock();
    }
 
+   // The table silhouette frame skips flashers outside the table footprint
+   if (!m_desktopBackdrop && m_renderer->IsCapturingTableSilhouette())
+   {
+      Vertex3Ds boxMin(FLT_MAX, FLT_MAX, FLT_MAX), boxMax(-FLT_MAX, -FLT_MAX, -FLT_MAX);
+      for (const Vertex3D_NoTex2& v : m_transformedVertices)
+      {
+         boxMin = Vertex3Ds(min(boxMin.x, v.x), min(boxMin.y, v.y), min(boxMin.z, v.z));
+         boxMax = Vertex3Ds(max(boxMax.x, v.x), max(boxMax.y, v.y), max(boxMax.z, v.z));
+      }
+      if (!m_renderer->IsInTableFootprint(GetReferenceSpace(), Matrix3D::MatrixIdentity(), boxMin, boxMax))
+         return;
+   }
+
    const Vertex3Ds pos(center.x, center.y, m_d.m_height);
 
    if (m_desktopBackdrop)

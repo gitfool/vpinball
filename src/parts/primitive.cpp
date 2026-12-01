@@ -970,11 +970,13 @@ void Primitive::Render(const unsigned int renderMask)
    m_renderer->UpdateBasicShaderMatrix(m_fullMatrix);
 
    // Skip parts entirely outside the view (like VR room parts behind the player). Animated meshes (frames may leave the static mesh
-   // bounds) and grouped parts (drawn from a merged buffer) are always drawn
+   // bounds) and grouped parts (drawn from a merged buffer) are always drawn. The table silhouette frame also skips parts outside the
+   // table footprint
    if (!isUIPass && !m_groupdRendering && m_mesh.m_animationFrames.empty())
    {
       m_mesh.UpdateBounds(); // Cached: only computed after the mesh changed
-      if (!m_renderer->GetMVP().IsBoxVisible(m_mesh.m_minAABound, m_mesh.m_maxAABound))
+      if (!m_renderer->GetMVP().IsBoxVisible(m_mesh.m_minAABound, m_mesh.m_maxAABound)
+         || (m_renderer->IsCapturingTableSilhouette() && !m_renderer->IsInTableFootprint(GetReferenceSpace(), m_fullMatrix, m_mesh.m_minAABound, m_mesh.m_maxAABound)))
       {
          m_renderer->UpdateBasicShaderMatrix();
          return;

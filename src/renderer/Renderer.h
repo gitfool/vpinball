@@ -211,6 +211,9 @@ public:
    bool BeginTableSilhouetteCapture(); // Called by the primary view when recording a frame: whether to capture it
    void RecordTableSilhouetteCopy(RenderTarget* src);
    RenderTarget* GetTableSilhouetteRT() const { return m_silhouetteRT; }
+   // The silhouette frame also leaves out the parts outside the table footprint, like the VR room (see EmbeddedFit::IsInTableFootprint)
+   bool IsCapturingTableSilhouette() const { return m_activeView != nullptr && m_activeView->IsCapturingSilhouette(); }
+   bool IsInTableFootprint(PartGroupData::SpaceReference space, const Matrix3D& model, const Vertex3Ds& boxMin, const Vertex3Ds& boxMax) const;
 
    // 'unmirror' flips the display content back in mirror mode so that it stays readable. Only for displays that are scene objects of their
    // own (e.g. flashers): ancillary renderer content is flipped as a whole (see Flasher::Render) and backdrop displays are not mirrored

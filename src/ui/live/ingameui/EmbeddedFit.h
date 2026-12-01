@@ -2,6 +2,8 @@
 
 #pragma once
 
+#include "math/matrix.h"
+
 // Pure geometry of the "Fit beside table" action of the embedded Backglass and ScoreView display settings: find the table rails
 // in an image of the table alone, then fit a corner anchored window of a given aspect ratio in the free area beside them.
 // Player space is the playfield window as seen by the player (the table may be turned in the window by quarter turns).
@@ -36,5 +38,11 @@ std::optional<Rails> FindRails(const uint8_t* rgba, int pixelW, int pixelH, int 
 // aspect: width / height as seen by the player; margin: kept from the window edges and from the rail, in logical units.
 // Returns the rect in playfield window logical units, or nullopt when there is no room beside the rail.
 std::optional<Rect> FitBesideRail(const Rails& rails, Corner corner, float aspect, int margin, int containerW, int containerH, int rotation);
+
+// Whether a part belongs to the table image the rails are found in: its box, transformed to playfield space by toPlayfield and seen
+// from above (height ignored), fits in the playfield rect (left, top, right, bottom) grown by 0.75 of the table width and length.
+// Cabinet parts (head, legs, backglass reels) measured within 0.63 of the table size, room parts (walls, floor, posters) from
+// about 1.05. An empty box is kept.
+bool IsInTableFootprint(const Matrix3D& toPlayfield, const Vertex3Ds& boxMin, const Vertex3Ds& boxMax, float left, float top, float right, float bottom);
 
 }

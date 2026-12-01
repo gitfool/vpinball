@@ -21,6 +21,7 @@
 #include "renderer/VRDevice.h"
 #include "renderer/trace.h"
 #include "ui/live/LiveUI.h"
+#include "ui/live/ingameui/EmbeddedFit.h"
 #include "utils/color.h"
 
 #include "ThreadPool.h"
@@ -1863,6 +1864,14 @@ void Renderer::RecordTableSilhouetteCopy(RenderTarget* src)
             });
       });
 #endif
+}
+
+bool Renderer::IsInTableFootprint(PartGroupData::SpaceReference space, const Matrix3D& model, const Vertex3Ds& boxMin, const Vertex3Ds& boxMax) const
+{
+   Matrix3D toPlayfield = model;
+   if (space != PartGroupData::SpaceReference::Playfield)
+      toPlayfield = toPlayfield * m_table->GetSceneLayout().GetSpaceToPlayfieldTransform(space).m_transform;
+   return VPX::InGameUI::EmbeddedFit::IsInTableFootprint(toPlayfield, boxMin, boxMax, m_table->m_left, m_table->m_top, m_table->m_right, m_table->m_bottom);
 }
 
 RenderTarget* Renderer::SetupAncillaryRenderTarget(

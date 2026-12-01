@@ -110,6 +110,7 @@ public:
 
    // Per-frame derived state, recomputed by each Render from the flags above and the table's view mode
    bool HasNoBackdrop() const { return m_noBackdrop; }
+   bool IsCapturingSilhouette() const { return m_captureSilhouette; }
    unsigned int GetVisibilityMask() const { return m_visibilityMask; }
 
    // Camera state

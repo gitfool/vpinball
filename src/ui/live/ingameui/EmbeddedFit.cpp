@@ -7,6 +7,7 @@ namespace VPX::InGameUI::EmbeddedFit
 {
 
 static constexpr int backgroundLevel = 6;
+static constexpr float footprintMargin = 0.75f;
 
 // Least squares fit of x = a * y + b over the kept samples, dropping the ones lying inward of the line (dark areas inside the
 // playfield stop the edge walk early, so bad samples are biased inward, never outward) until the kept set is stable
@@ -180,6 +181,21 @@ std::optional<Rect> FitBesideRail(const Rails& rails, Corner corner, float aspec
    const int x0 = static_cast<int>(lroundf(min(a.x, b.x))), y0 = static_cast<int>(lroundf(min(a.y, b.y)));
    const int x1 = static_cast<int>(lroundf(max(a.x, b.x))), y1 = static_cast<int>(lroundf(max(a.y, b.y)));
    return Rect { x0, y0, x1 - x0, y1 - y0 };
+}
+
+bool IsInTableFootprint(const Matrix3D& toPlayfield, const Vertex3Ds& boxMin, const Vertex3Ds& boxMax, float left, float top, float right, float bottom)
+{
+   if (!(boxMin.x <= boxMax.x && boxMin.y <= boxMax.y && boxMin.z <= boxMax.z))
+      return true;
+   const float mx = footprintMargin * (right - left), my = footprintMargin * (bottom - top);
+   for (int i = 0; i < 8; i++)
+   {
+      const Vertex3Ds corner((i & 1) ? boxMax.x : boxMin.x, (i & 2) ? boxMax.y : boxMin.y, (i & 4) ? boxMax.z : boxMin.z);
+      const Vertex3Ds p = toPlayfield.MultiplyVectorNoPerspective(corner);
+      if (p.x < left - mx || p.x > right + mx || p.y < top - my || p.y > bottom + my)
+         return false;
+   }
+   return true;
 }
 
 }

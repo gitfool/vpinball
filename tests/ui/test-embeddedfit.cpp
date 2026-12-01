@@ -129,3 +129,40 @@ TEST_CASE("Embedded fit find rails")
       CHECK_FALSE(FindRails(black.data(), 1728, 1084, 1728, 1084, 0).has_value());
    }
 }
+
+TEST_CASE("Embedded fit table footprint")
+{
+   // Zodiac (Williams 1971) table rect and part boxes
+   const auto inFootprint = [](const Matrix3D& m, const Vertex3Ds& boxMin, const Vertex3Ds& boxMax)
+   { return IsInTableFootprint(m, boxMin, boxMax, 0.f, 0.f, 945.f, 1598.f); };
+   const Matrix3D identity = Matrix3D::MatrixIdentity();
+
+   SUBCASE("cabinet parts are kept")
+   {
+      CHECK(inFootprint(identity, Vertex3Ds(-191.f, -360.f, 267.f), Vertex3Ds(1132.f, 202.f, 1473.f))); // head
+      CHECK(inFootprint(identity, Vertex3Ds(231.f, -1013.f, 1174.f), Vertex3Ds(256.f, -872.f, 1315.f))); // backglass reel
+   }
+
+   SUBCASE("room parts are left out")
+   {
+      CHECK_FALSE(inFootprint(identity, Vertex3Ds(-4403.f, -2234.f, -1977.f), Vertex3Ds(5347.f, 6587.f, -1426.f))); // floor
+      CHECK_FALSE(inFootprint(identity, Vertex3Ds(2457.f, 725.f, 207.f), Vertex3Ds(3073.f, 1437.f, 1449.f))); // wall poster
+   }
+
+   SUBCASE("height is ignored")
+   {
+      CHECK(inFootprint(identity, Vertex3Ds(0.f, 0.f, -5000.f), Vertex3Ds(945.f, 1598.f, 5000.f)));
+   }
+
+   SUBCASE("box is transformed to playfield space")
+   {
+      const Vertex3Ds boxMin(0.f, 0.f, 0.f), boxMax(2500.f, 20.f, 10.f);
+      CHECK_FALSE(inFootprint(Matrix3D::MatrixTranslate(472.f, 0.f, 0.f), boxMin, boxMax));
+      CHECK(inFootprint(Matrix3D::MatrixRotateZ(ANGTORAD(90.f)) * Matrix3D::MatrixTranslate(472.f, 0.f, 0.f), boxMin, boxMax));
+   }
+
+   SUBCASE("empty box is kept")
+   {
+      CHECK(inFootprint(identity, Vertex3Ds(FLT_MAX, FLT_MAX, FLT_MAX), Vertex3Ds(-FLT_MAX, -FLT_MAX, -FLT_MAX)));
+   }
+}
