@@ -1,7 +1,17 @@
-# apply-all tracking
+# apply-all tracking (updated)
 
-Run id `apply-all` (--apply, 705 tables, started 2026-12-01 ~20:40, ran ~3.3 h). Expected window 1728x1084.
+## Status: all 705 tables settled at 1728x1084. Needs manual re-run: none.
 
+- apply-all: 383 settled on attempt 1; 322 hit window 1728x1053 (macOS quirk) from table 312 on.
+- apply-retry1 (run-until-mismatch.sh, stops at first mismatch): all 322 settled at 1728x1084 on attempt 2. No mismatch, no restore needed (earlier restore of the 322 inis from backups happened before the rule change).
+- Final attempt counts: 383 tables x1, 322 tables x2 (listed in apply-all-mismatch.txt).
+- Timeouts: 0. Errors: 0.
+- no-edge (left unfitted): Big Guns (Williams 1987), Centaur (Bally 1981), Firepower (Williams 1980), Grease (Original 2020), Laser Cue (Williams 1984), Lost in Space (Sega 1998), Mars God of War (Gottlieb 1981) from apply-all; in the retry set: Nags (Williams 1960), Nightmare Before Christmas (Original 2024), Pat Hand (Williams 1975).
+- ini changes: only Backglass*/ScoreView* fit keys (plus the [ScoreView] section header where newly added).
+- Per-table final status: report-apply-all.tsv (383 tables) and report-apply-retry1.tsv (the other 322).
+- Restore from backups: work/backups/apply-all/<name>/ via restore-mismatch.sh apply-all <names-file>.
+
+## Previous tracking (superseded)
 ## NEEDS MANUAL RE-RUN: 322 tables (window size 1728x1053, not settled)
 
 From table 312 (Johnny Mnemonic) on, nearly every table opened at 1728x1053 (31 px shorter, likely the macOS menu bar/Dock state). The guard rejected them; VPX had already saved the 1053 fit, so each ini was restored from `work/backups/apply-all/` (content verified equal to the backup ignoring CR, LF kept). A probe re-run of 2 tables afterwards still gave 1053, so the retry is paused until the window state is back to 1084. Attempts: 1 each (2 for Johnny Mnemonic and Joker Poker (SS), the probe, also restored).
