@@ -1,0 +1,706 @@
+name	year	aspect	bg_current	bg_proposed	bg_status	sv_current	sv_proposed	sv_status	notes	saved_to	ini_unchanged	seconds
+1-2-3 (Automaticos 1973)	1973	4:3	0,0 450x337	0,0 450x337	fitted	1288,8 432x279	-	skipped-no-content		1-2-3 (Automaticos 1973).ini-arkham.ini	true	24
+2 in 1 (Bally 1964)	1964	4:3	0,0 455x341	0,0 455x341	fitted	1288,8 432x279	-	skipped-no-content		2 in 1 (Bally 1964).ini-arkham.ini	true	24
+24 (Stern 2009)	2009	16:9	0,0 536x301	0,0 536x301	fitted	1194,0 534x300	1194,0 534x300	fitted		24 (Stern 2009).ini-arkham.ini	true	14
+301 Bullseye (Grand Products 1986)	1986	16:9	0,0 412x232	0,0 464x261	fitted	1288,8 432x279	1217,0 511x287	fitted		301 Bullseye (Grand Products 1986).ini-arkham.ini	false	7
+4 Aces (Williams 1970)	1970	4:3	0,0 412x232	0,0 441x331	fitted	1288,8 432x279	-	skipped-no-content		4 Aces (Williams 1970).ini-arkham.ini	false	24
+4 Queens (Bally 1970)	1970	4:3	0,0 412x232	0,0 520x390	fitted	1316,0 412x232	1193,0 535x301	fitted		4 Queens (Bally 1970).ini-arkham.ini	false	9
+4 Roses (Williams 1962)	1962	4:3	0,0 412x232	0,0 526x394	fitted	1288,8 432x279	-	skipped-no-content		4 Roses (Williams 1962).ini-arkham.ini	false	24
+8 Ball (Williams 1966)	1966	4:3	0,0 412x232	0,0 455x341	fitted	1316,0 412x232	1250,0 478x269	fitted		8 Ball (Williams 1966).ini-arkham.ini	false	7
+A-Go-Go (Williams 1966)	1966	4:3	0,0 412x232	0,0 409x306	fitted	1288,8 432x279	1297,0 431x242	fitted		A-Go-Go (Williams 1966).ini-arkham.ini	false	7
+Abra Ca Dabra (Gottlieb 1975)	1975	4:3	0,0 412x412	0,0 455x341	fitted	1288,8 432x279	-	skipped-no-content		Abra Ca Dabra (Gottlieb 1975).ini-arkham.ini	false	25
+AC DC (LUCI Premium) (Stern 2013)	2013	16:9	0,0 516x290	0,0 526x296	fitted	1212,0 516x290	1201,0 527x296	fitted		AC DC (LUCI Premium) (Stern 2013).ini-arkham.ini	false	14
+Aces & Kings (Williams 1970)	1970	4:3	0,0 412x232	0,0 465x349	fitted	1288,8 432x279	-	skipped-no-content		Aces & Kings (Williams 1970).ini-arkham.ini	false	25
+Aces High (Bally 1965)	1965	4:3	0,0 412x232	0,0 440x330	fitted	1288,8 432x279	-	skipped-no-content		Aces High (Bally 1965).ini-arkham.ini	false	24
+Adventures of Rocky and Bullwinkle and Friends (Data East 1993)	1993	16:9	0,0 412x232	0,0 498x280	fitted	1316,0 412x232	1229,0 499x281	fitted		Adventures of Rocky and Bullwinkle and Friends (Data East 1993).ini-arkham.ini	false	9
+Aerosmith (Pro) (Stern 2017)	2017	16:9	0,0 412x232	0,0 546x307	fitted	1316,0 412x232	1176,0 552x310	fitted		Aerosmith (Pro) (Stern 2017).ini-arkham.ini	false	17
+Air Aces (Bally 1975)	1975	4:3	0,0 412x232	0,0 535x401	fitted	1316,0 412x232	1175,0 553x311	fitted		Air Aces (Bally 1975).ini-arkham.ini	false	13
+Airborne (Capcom 1996)	1996	16:9	0,0 412x232	0,0 487x274	fitted	1316,0 412x232	1211,0 517x291	fitted		Airborne (Capcom 1996).ini-arkham.ini	false	15
+Airborne Avenger (Atari 1977)	1977	4:3	0,0 412x232	0,0 459x344	fitted	1316,0 412x232	1249,0 479x269	fitted		Airborne Avenger (Atari 1977).ini-arkham.ini	false	9
+Al's Garage Band Goes on a World Tour (Alvin G. 1992)	1992	16:9	0,0 412x232	0,0 504x284	fitted	1316,0 412x232	1222,0 506x284	fitted		Al's Garage Band Goes on a World Tour (Alvin G. 1992).ini-arkham.ini	false	15
+Aladdin's Castle (Bally 1976)	1976	4:3	0,0 412x232	0,0 502x377	fitted	1316,0 412x232	1169,0 559x314	fitted		Aladdin's Castle (Bally 1976).ini-arkham.ini	false	14
+Algar (Williams 1980)	1980	16:9	0,0 412x232	0,0 462x260	fitted	1288,8 432x279	1265,0 463x260	fitted		Algar (Williams 1980).ini-arkham.ini	false	7
+Ali (Stern 1980)	1980	16:9	0,0 412x232	0,0 445x250	fitted	1316,0 412x232	1282,0 446x251	fitted		Ali (Stern 1980).ini-arkham.ini	false	8
+Alice Through the Looking Glass (Original 2026)	2026	16:9	0,0 412x232	0,0 496x279	fitted	1316,0 412x232	1231,0 497x279	fitted		Alice Through the Looking Glass (Original 2026).ini-arkham.ini	false	10
+Alien Poker (Williams 1980)	1980	16:9	0,0 412x232	0,0 450x253	fitted	1316,0 412x232	1274,0 454x255	fitted		Alien Poker (Williams 1980).ini-arkham.ini	false	6
+Alien Star (Gottlieb 1984)	1984	16:9	0,0 460x258	0,0 470x264	fitted	1268,0 460x258	1257,0 471x265	fitted		Alien Star (Gottlieb 1984).ini-arkham.ini	false	10
+Aliens (Original 2020)	2020	16:9	0,0 412x232	0,0 455x256	fitted	1288,8 432x279	1272,0 456x256	fitted		Aliens (Original 2020).ini-arkham.ini	false	12
+Alive (Brunswick 1978)	1978	4:3	0,0 412x232	0,0 379x284	fitted	1288,8 432x279	-	skipped-no-content		Alive (Brunswick 1978).ini-arkham.ini	false	24
+Amazon Hunt (Gottlieb 1983)	1983	16:9	0,0 412x232	0,0 474x266	fitted	1316,0 412x232	1249,0 479x269	fitted		Amazon Hunt (Gottlieb 1983).ini-arkham.ini	false	6
+America's Most Haunted (Spooky Pinball 2014)	2014	16:9	0,0 482x271	0,0 491x276	fitted	1246,0 482x271	1236,0 492x276	fitted		America's Most Haunted (Spooky Pinball 2014).ini-arkham.ini	false	13
+American Graffiti (Original 2024)	2024	16:9	0,0 412x232	0,0 457x257	fitted	1316,0 412x232	1242,0 486x273	fitted		American Graffiti (Original 2024).ini-arkham.ini	false	11
+Amigo (Bally 1974)	1974	4:3	0,0 412x232	0,0 476x357	fitted	1288,8 432x279	-	skipped-no-content		Amigo (Bally 1974).ini-arkham.ini	false	24
+Andromeda (Game Plan 1985)	1985	16:9	0,0 412x232	0,0 501x282	fitted	1316,0 412x232	1213,0 515x289	fitted		Andromeda (Game Plan 1985).ini-arkham.ini	false	10
+Apache (Playmatic 1975)	1975	4:3	0,0 412x232	0,0 432x324	fitted	1316,0 412x232	1268,0 460x259	fitted		Apache (Playmatic 1975).ini-arkham.ini	false	9
+Apollo (Williams 1967)	1967	4:3	0,0 412x232	0,0 441x330	fitted	1316,0 412x232	1264,0 464x261	fitted		Apollo (Williams 1967).ini-arkham.ini	false	5
+Apollo 13 (Sega 1995)	1995	16:9	0,0 412x232	0,0 569x320	fitted	1316,0 412x232	1161,0 567x319	fitted		Apollo 13 (Sega 1995).ini-arkham.ini	false	9
+Arena (Gottlieb 1987)	1987	16:9	0,0 412x232	0,0 485x273	fitted	1316,0 412x232	1243,0 485x273	fitted		Arena (Gottlieb 1987).ini-arkham.ini	false	7
+Argosy (Williams 1977)	1977	4:3	0,0 412x232	0,0 441x330	fitted	1288,8 432x279	-	skipped-no-content		Argosy (Williams 1977).ini-arkham.ini	false	24
+Aspen (Brunswick 1979)	1979	4:3	0,0 412x232	0,0 425x319	fitted	1288,8 432x279	-	skipped-no-content		Aspen (Brunswick 1979).ini-arkham.ini	false	23
+Asteroid Annie and the Aliens (Gottlieb 1980)	1980	16:9	0,0 412x232	0,0 531x298	fitted	1316,0 412x232	1192,0 536x301	fitted		Asteroid Annie and the Aliens (Gottlieb 1980).ini-arkham.ini	false	6
+Atlantis (Bally 1989)	1989	16:9	0,0 503x283	0,0 504x283	fitted	1223,0 505x284	1223,0 505x284	fitted		Atlantis (Bally 1989).ini-arkham.ini	false	9
+Atlantis (Gottlieb 1975)	1975	4:3	0,0 472x354	0,0 472x354	fitted	1232,0 496x279	1232,0 496x279	fitted		Atlantis (Gottlieb 1975).ini-arkham.ini	true	7
+Attack from Mars (Bally 1995)	1995	16:9	0,0 412x232	0,0 499x280	fitted	1316,0 412x232	1229,0 499x281	fitted		Attack from Mars (Bally 1995).ini-arkham.ini	false	6
+Austin Powers (Stern 2001)	2001	16:9	0,0 412x232	0,0 473x266	fitted	1316,0 412x232	1228,0 500x281	fitted		Austin Powers (Stern 2001).ini-arkham.ini	false	10
+Aztec (Williams 1976)	1976	4:3	0,0 412x232	0,0 462x347	fitted	1316,0 412x232	1242,0 486x273	fitted		Aztec (Williams 1976).ini-arkham.ini	false	5
+Baby Leland (Stoner 1933)	1933	4:3	0,0 412x232	0,0 528x396	fitted	1316,0 412x232	1180,0 548x308	fitted		Baby Leland (Stoner 1933).ini-arkham.ini	false	7
+Baby Pac-Man (Bally 1982)	1982	16:9	0,0 412x232	0,0 524x294	fitted	1316,0 412x232	1209,0 519x292	fitted		Baby Pac-Man (Bally 1982).ini-arkham.ini	false	7
+Back to the Future (Data East 1990)	1990	16:9	0,0 412x232	0,0 499x280	fitted	1316,0 412x232	1229,0 499x281	fitted		Back to the Future (Data East 1990).ini-arkham.ini	false	13
+Bad Cats (Williams 1989)	1989	16:9	0,0 560x315	0,0 470x264	fitted	1168,0 560x315	1252,0 476x268	fitted		Bad Cats (Williams 1989).ini-arkham.ini	false	14
+Bad Girls (Gottlieb 1988)	1988	16:9	0,0 412x232	0,0 480x270	fitted	1316,0 412x232	1248,0 480x270	fitted		Bad Girls (Gottlieb 1988).ini-arkham.ini	false	9
+Balls-A-Poppin (Bally 1956)	1956	4:3	0,0 412x232	0,0 450x338	fitted	1316,0 412x232	1257,0 471x265	fitted		Balls-A-Poppin (Bally 1956).ini-arkham.ini	false	6
+Bally Hoo (Bally 1969)	1969	4:3	0,0 412x232	0,0 460x345	fitted	1288,8 432x279	-	skipped-no-content		Bally Hoo (Bally 1969).ini-arkham.ini	false	23
+Ballyhoo (Bally 1932)	1932	4:3	0,0 412x232	0,0 514x386	fitted	1288,8 432x279	-	skipped-no-content		Ballyhoo (Bally 1932).ini-arkham.ini	false	23
+Band Wagon (Bally 1965)	1965	4:3	0,0 412x232	0,0 460x345	fitted	1288,8 432x279	-	skipped-no-content		Band Wagon (Bally 1965).ini-arkham.ini	false	23
+Banzai Run (Williams 1988)	1988	16:9	0,0 412x232	0,0 523x294	fitted	1288,8 432x279	1205,0 523x294	fitted		Banzai Run (Williams 1988).ini-arkham.ini	false	8
+Barb Wire (Gottlieb 1996)	1996	16:9	0,0 412x232	0,0 556x313	fitted	1316,0 412x232	1209,0 519x292	fitted		Barb Wire (Gottlieb 1996).ini-arkham.ini	false	9
+Barbarella (Automaticos 1972)	1972	4:3	0,0 412x232	0,0 480x360	fitted	1316,0 412x232	1222,0 506x285	fitted		Barbarella (Automaticos 1972).ini-arkham.ini	false	6
+Barracora (Williams 1981)	1981	16:9	0,0 478x269	0,0 488x274	fitted	1250,0 478x269	1238,0 490x275	fitted		Barracora (Williams 1981).ini-arkham.ini	false	11
+Batman (Data East 1991)	1991	16:9	0,0 558x313	0,0 526x296	fitted	1170,0 558x313	1184,0 544x306	fitted		Batman (Data East 1991).ini-arkham.ini	false	11
+Batman (Stern 2008)	2008	16:9	0,0 412x232	0,0 519x292	fitted	1316,0 412x232	1209,0 519x292	fitted		Batman (Stern 2008).ini-arkham.ini	false	18
+Batman 66 Premium (Stern 2016)	2016	16:9	0,0 574x323	0,0 582x327	fitted	1154,0 574x323	1218,0 510x287	fitted		Batman 66 Premium (Stern 2016).ini-arkham.ini	false	20
+Batman Forever (Sega 1995)	1995	16:9	0,0 460x258	0,0 468x263	fitted	1268,0 460x258	1258,0 470x264	fitted		Batman Forever (Sega 1995).ini-arkham.ini	false	9
+Baywatch (Sega 1995)	1995	16:9	0,0 434x244	0,0 445x250	fitted	1294,0 434x244	1283,0 445x250	fitted		Baywatch (Sega 1995).ini-arkham.ini	false	12
+Beat the Clock (Bally 1985)	1985	16:9	0,0 412x232	0,0 507x285	fitted	1316,0 412x232	1220,0 508x285	fitted		Beat the Clock (Bally 1985).ini-arkham.ini	false	10
+Beat Time (Williams 1967)	1967	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Beat Time (Williams 1967).ini-arkham.ini	false	25
+Beetlejuice Beetlejuice (Original 2026)	2026	16:9	0,0 412x232	0,0 489x275	fitted	1316,0 412x232	1239,0 489x275	fitted		Beetlejuice Beetlejuice (Original 2026).ini-arkham.ini	false	13
+Big Bang Bar (Capcom 1996)	1996	16:9	0,0 540x304	0,0 550x309	fitted	1188,0 540x304	1174,0 554x311	fitted		Big Bang Bar (Capcom 1996).ini-arkham.ini	false	17
+Big Ben (Williams 1975)	1975	4:3	0,0 412x232	0,0 430x322	fitted	1288,8 432x279	-	skipped-no-content		Big Ben (Williams 1975).ini-arkham.ini	false	23
+Big Brave (Gottlieb 1974)	1974	4:3	0,0 412x232	0,0 475x356	fitted	1316,0 412x232	1239,0 489x275	fitted		Big Brave (Gottlieb 1974).ini-arkham.ini	false	8
+Big Buck Hunter Pro (Stern 2010)	2010	16:9	0,0 412x232	0,0 531x298	fitted	1316,0 412x232	1197,0 531x299	fitted		Big Buck Hunter Pro (Stern 2010).ini-arkham.ini	false	11
+Big Chief (Williams 1965)	1965	4:3	0,0 412x232	0,0 433x325	fitted	1288,8 432x279	-	skipped-no-content		Big Chief (Williams 1965).ini-arkham.ini	false	24
+Big Deal (Williams 1963)	1963	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Big Deal (Williams 1963).ini-arkham.ini	false	24
+Big Deal (Williams 1977)	1977	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Big Deal (Williams 1977).ini-arkham.ini	false	24
+Big Game (Stern 1980)	1980	16:9	0,0 412x232	0,0 442x249	fitted	1316,0 412x232	1284,0 444x249	fitted		Big Game (Stern 1980).ini-arkham.ini	false	8
+Big Guns (Williams 1987)	1987	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	8
+Big House (Gottlieb 1989)	1989	16:9	0,0 412x232	0,0 488x274	fitted	1316,0 412x232	1239,0 489x275	fitted		Big House (Gottlieb 1989).ini-arkham.ini	false	7
+Big Shot (Gottlieb 1974)	1974	4:3	0,0 412x232	0,0 533x400	fitted	1316,0 412x232	1176,0 552x310	fitted		Big Shot (Gottlieb 1974).ini-arkham.ini	false	10
+Big Trouble in Little China (Original 2026)	2026	16:9	0,0 412x232	0,0 542x305	fitted	1316,0 412x232	1185,0 543x305	fitted		Big Trouble in Little China (Original 2026).ini-arkham.ini	false	15
+Big Valley (Bally 1970)	1970	4:3	0,0 412x232	0,0 417x312	fitted	1288,8 432x279	-	skipped-no-content		Big Valley (Bally 1970).ini-arkham.ini	false	24
+Black Belt (Bally 1986)	1986	16:9	0,0 412x232	0,0 486x273	fitted	1316,0 412x232	1241,0 487x274	fitted		Black Belt (Bally 1986).ini-arkham.ini	false	6
+Black Gold (Williams 1975)	1975	4:3	0,0 412x232	0,0 417x313	fitted	1316,0 412x232	1291,0 437x246	fitted		Black Gold (Williams 1975).ini-arkham.ini	false	5
+Black Hole (Gottlieb 1981)	1981	16:9	0,0 412x232	0,0 471x265	fitted	1316,0 412x232	1256,0 472x265	fitted		Black Hole (Gottlieb 1981).ini-arkham.ini	false	8
+Black Jack (SS) (Bally 1978)	1978	4:3	0,0 412x232	0,0 448x336	fitted	1288,8 432x279	1264,0 464x261	fitted		Black Jack (SS) (Bally 1978).ini-arkham.ini	false	6
+Black Knight (Williams 1980)	1980	16:9	0,0 412x232	0,0 452x254	fitted	1316,0 412x232	1276,0 452x254	fitted		Black Knight (Williams 1980).ini-arkham.ini	false	6
+Black Knight 2000 (Williams 1989)	1989	16:9	0,0 412x232	0,0 482x271	fitted	1316,0 412x232	1243,0 485x272	fitted		Black Knight 2000 (Williams 1989).ini-arkham.ini	false	9
+Black Knight Sword of Rage (Stern 2019)	2019	16:9	0,0 412x232	0,0 510x286	fitted	1316,0 412x232	1230,0 498x280	fitted		Black Knight Sword of Rage (Stern 2019).ini-arkham.ini	false	21
+Black Pyramid (Bally 1984)	1984	16:9	0,0 412x232	0,0 490x276	fitted	1316,0 412x232	1236,0 492x276	fitted		Black Pyramid (Bally 1984).ini-arkham.ini	false	10
+Black Rose (Bally 1992)	1992	16:9	0,0 412x232	0,0 545x306	fitted	1316,0 412x232	1173,0 555x312	fitted		Black Rose (Bally 1992).ini-arkham.ini	false	10
+Black Sheep Squadron (Astro Games 1979)	1979	4:3	0,0 412x232	0,0 451x338	fitted	1288,8 432x279	1251,0 477x268	fitted		Black Sheep Squadron (Astro Games 1979).ini-arkham.ini	false	6
+Blackout (Williams 1980)	1980	16:9	0,0 412x232	0,0 524x295	fitted	1316,0 412x232	1203,0 525x295	fitted		Blackout (Williams 1980).ini-arkham.ini	false	8
+Blackwater 100 (Bally 1988)	1988	16:9	0,0 412x232	0,0 485x273	fitted	1316,0 412x232	1237,0 491x276	fitted		Blackwater 100 (Bally 1988).ini-arkham.ini	false	7
+Blade Runner 2049 (Original 2020)	2020	16:9	0,0 412x232	0,0 506x284	fitted	-	-	skipped-not-embedded		Blade Runner 2049 (Original 2020).ini-arkham.ini	false	14
+Blood Machines (Original 2022)	2022	16:9	0,0 544x306	0,0 553x311	fitted	1184,0 544x306	1174,0 554x311	fitted		Blood Machines (Original 2022).ini-arkham.ini	false	16
+Blue Chip (Williams 1976)	1976	4:3	0,0 412x232	0,0 417x312	fitted	1288,8 432x279	-	skipped-no-content		Blue Chip (Williams 1976).ini-arkham.ini	false	24
+Blue Ribbon (Bally 1965)	1965	4:3	0,0 412x232	0,0 465x349	fitted	1288,8 432x279	-	skipped-no-content		Blue Ribbon (Bally 1965).ini-arkham.ini	false	23
+BMX (Bally 1983)	1983	16:9	0,0 412x232	0,0 519x291	fitted	1316,0 412x232	1213,0 515x289	fitted		BMX (Bally 1983).ini-arkham.ini	false	7
+Bobby Orr Power Play (Bally 1978)	1978	4:3	0,0 412x232	0,0 550x412	fitted	1316,0 412x232	1167,0 561x316	fitted		Bobby Orr Power Play (Bally 1978).ini-arkham.ini	false	8
+Bon Voyage (Bally 1974)	1974	4:3	0,0 412x232	0,0 461x346	fitted	1288,8 432x279	-	skipped-no-content		Bon Voyage (Bally 1974).ini-arkham.ini	false	25
+Bone Busters Inc. (Gottlieb 1989)	1989	16:9	0,0 412x232	0,0 482x271	fitted	1316,0 412x232	1246,0 482x271	fitted		Bone Busters Inc. (Gottlieb 1989).ini-arkham.ini	false	7
+Boomerang (Bally 1974)	1974	4:3	0,0 412x232	0,0 497x372	fitted	1316,0 412x232	1210,0 518x291	fitted		Boomerang (Bally 1974).ini-arkham.ini	false	8
+Bounty Hunter (Gottlieb 1985)	1985	16:9	0,0 412x232	0,0 573x322	fitted	1316,0 412x232	1174,0 554x311	fitted		Bounty Hunter (Gottlieb 1985).ini-arkham.ini	false	10
+Bow and Arrow (EM) (Bally 1975)	1975	4:3	0,0 412x232	0,0 468x351	fitted	1288,8 432x279	-	skipped-no-content		Bow and Arrow (EM) (Bally 1975).ini-arkham.ini	false	26
+Bram Stoker's Dracula (Williams 1993)	1993	16:9	0,0 412x232	0,0 518x291	fitted	1316,0 412x232	1212,0 516x290	fitted		Bram Stoker's Dracula (Williams 1993).ini-arkham.ini	false	22
+Breakshot (Capcom 1996)	1996	16:9	0,0 412x232	0,0 517x291	fitted	1316,0 412x232	1210,0 518x291	fitted		Breakshot (Capcom 1996).ini-arkham.ini	false	21
+Buck Rogers (Gottlieb 1980)	1980	16:9	0,0 412x232	0,0 488x274	fitted	1316,0 412x232	1238,0 490x275	fitted		Buck Rogers (Gottlieb 1980).ini-arkham.ini	false	24
+Bugs Bunny's Birthday Ball (Bally 1990)	1990	16:9	0,0 412x232	0,0 517x290	fitted	1316,0 412x232	1212,0 516x290	fitted		Bugs Bunny's Birthday Ball (Bally 1990).ini-arkham.ini	false	17
+Bumper (Bill Port 1977)	1977	4:3	0,0 412x232	0,0 450x337	fitted	1316,0 412x232	1255,0 473x266	fitted		Bumper (Bill Port 1977).ini-arkham.ini	false	7
+C.O.D. (Williams 1953)	1953	4:3	0,0 412x232	0,0 425x319	fitted	1288,8 432x279	-	skipped-no-content		C.O.D. (Williams 1953).ini-arkham.ini	false	33
+Cabaret (Williams 1968)	1968	4:3	0,0 412x232	0,0 457x343	fitted	1288,8 432x279	-	skipped-no-content		Cabaret (Williams 1968).ini-arkham.ini	false	27
+Cactus Canyon (Bally 1998)	1998	16:9	0,0 412x232	0,0 475x267	fitted	1316,0 412x232	1253,0 475x267	fitted		Cactus Canyon (Bally 1998).ini-arkham.ini	false	14
+Cactus Jack's (Gottlieb 1991)	1991	16:9	0,0 412x232	0,0 537x302	fitted	1316,0 412x232	1197,0 531x299	fitted		Cactus Jack's (Gottlieb 1991).ini-arkham.ini	false	17
+Camelot (Bally 1970)	1970	4:3	0,0 412x232	0,0 476x357	fitted	1288,8 432x279	1227,0 501x282	fitted		Camelot (Bally 1970).ini-arkham.ini	false	8
+Canasta 86 (Inder 1986)	1986	16:9	0,0 412x232	0,0 479x269	fitted	1316,0 412x232	1248,0 480x270	fitted		Canasta 86 (Inder 1986).ini-arkham.ini	false	26
+Capersville (Bally 1966)	1966	4:3	0,0 412x232	0,0 514x385	fitted	1316,0 412x232	1210,0 518x291	fitted		Capersville (Bally 1966).ini-arkham.ini	false	13
+Capt. Fantastic and the Brown Dirt Cowboy (Bally 1976)	1976	4:3	0,0 412x232	0,0 463x347	fitted	1288,8 432x279	-	skipped-no-content		Capt. Fantastic and the Brown Dirt Cowboy (Bally 1976).ini-arkham.ini	false	33
+Captain Spaulding's Museum of Monsters and Madmen (Original 2025)	2025	16:9	0,0 488x275	0,0 497x279	fitted	1240,0 488x274	1231,0 497x279	fitted		Captain Spaulding's Museum of Monsters and Madmen (Original 2025).ini-arkham.ini	false	20
+Car Hop (Gottlieb 1991)	1991	16:9	0,0 412x232	0,0 473x266	fitted	1316,0 412x232	1255,0 473x266	fitted		Car Hop (Gottlieb 1991).ini-arkham.ini	false	12
+Casino (Williams 1958)	1958	4:3	0,0 412x232	0,0 448x336	fitted	1288,8 432x279	-	skipped-no-content		Casino (Williams 1958).ini-arkham.ini	false	25
+Catacomb (Stern 1981)	1981	16:9	0,0 412x232	0,0 559x314	fitted	1316,0 412x232	1170,0 558x314	fitted		Catacomb (Stern 1981).ini-arkham.ini	false	24
+Caveman (Gottlieb 1982)	1982	16:9	0,0 412x232	0,0 450x253	fitted	1316,0 412x232	1279,0 449x253	fitted		Caveman (Gottlieb 1982).ini-arkham.ini	false	10
+Centaur (Bally 1981)	1981	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	28
+Centigrade 37 (Gottlieb 1977)	1977	4:3	0,0 412x232	0,0 541x406	fitted	1316,0 412x232	1170,0 558x313	fitted		Centigrade 37 (Gottlieb 1977).ini-arkham.ini	false	16
+Champ (Bally 1974)	1974	4:3	0,0 412x232	0,0 481x361	fitted	1316,0 412x232	1226,0 502x282	fitted		Champ (Bally 1974).ini-arkham.ini	false	8
+Charlie's Angels (Gottlieb 1978)	1978	4:3	0,0 412x232	0,0 433x325	fitted	1316,0 412x232	1271,0 457x257	fitted		Charlie's Angels (Gottlieb 1978).ini-arkham.ini	false	7
+Checkpoint (Data East 1991)	1991	16:9	0,0 530x298	0,0 524x295	fitted	1198,0 530x298	1204,0 524x294	fitted		Checkpoint (Data East 1991).ini-arkham.ini	false	16
+Cheech & Chong - Road-Trip'pin (Original 2021)	2021	16:9	0,0 412x232	0,0 491x276	fitted	1316,0 412x232	1237,0 491x276	fitted		Cheech & Chong - Road-Trip'pin (Original 2021).ini-arkham.ini	false	25
+Cheetah (Stern 1980)	1980	16:9	0,0 412x232	0,0 435x244	fitted	1316,0 412x232	1293,0 435x245	fitted		Cheetah (Stern 1980).ini-arkham.ini	false	18
+Chicago Cubs 'Triple Play' (Gottlieb 1985)	1985	16:9	0,0 412x232	0,0 444x250	fitted	1316,0 412x232	1283,0 445x250	fitted		Chicago Cubs 'Triple Play' (Gottlieb 1985).ini-arkham.ini	false	8
+Circus (Bally 1973)	1973	4:3	0,0 412x232	0,0 458x343	fitted	1316,0 412x232	1242,0 486x273	fitted		Circus (Bally 1973).ini-arkham.ini	false	8
+Circus (Brunswick 1980)	1980	16:9	0,0 412x232	0,0 473x266	fitted	1288,8 432x279	-	skipped-no-content		Circus (Brunswick 1980).ini-arkham.ini	false	25
+Circus (Gottlieb 1980)	1980	16:9	0,0 412x232	0,0 438x246	fitted	1316,0 412x232	1290,0 438x246	fitted		Circus (Gottlieb 1980).ini-arkham.ini	false	19
+Circus (Zaccaria 1977)	1977	4:3	0,0 412x232	0,0 486x365	fitted	1288,8 432x279	-	skipped-no-content		Circus (Zaccaria 1977).ini-arkham.ini	false	28
+Cirqus Voltaire (Bally 1997)	1997	16:9	0,0 412x232	0,0 496x279	fitted	1316,0 412x232	1232,0 496x279	fitted		Cirqus Voltaire (Bally 1997).ini-arkham.ini	false	18
+City Slicker (Bally 1987)	1987	16:9	0,0 412x232	0,0 456x256	fitted	1316,0 412x232	1275,0 453x255	fitted		City Slicker (Bally 1987).ini-arkham.ini	false	12
+Class of 1812 (Gottlieb 1991)	1991	16:9	0,0 412x232	0,0 506x284	fitted	1316,0 412x232	1222,0 506x284	fitted		Class of 1812 (Gottlieb 1991).ini-arkham.ini	false	26
+Cleopatra (SS) (Gottlieb 1977)	1977	4:3	0,0 412x232	0,0 469x352	fitted	1316,0 412x232	1237,0 491x276	fitted		Cleopatra (SS) (Gottlieb 1977).ini-arkham.ini	false	9
+Close Encounters of the Third Kind (Gottlieb 1978)	1978	4:3	0,0 412x232	0,0 472x354	fitted	1316,0 412x232	1236,0 492x276	fitted		Close Encounters of the Third Kind (Gottlieb 1978).ini-arkham.ini	false	27
+Comet (Williams 1985)	1985	16:9	0,0 412x232	0,0 550x309	fitted	1316,0 412x232	1178,0 550x309	fitted		Comet (Williams 1985).ini-arkham.ini	false	22
+Congo (Williams 1995)	1995	16:9	0,0 412x232	0,0 486x273	fitted	1316,0 412x232	1206,0 522x293	fitted		Congo (Williams 1995).ini-arkham.ini	false	11
+Contact (Williams 1978)	1978	4:3	0,0 412x232	0,0 376x282	fitted	1316,0 412x232	1330,0 398x224	fitted		Contact (Williams 1978).ini-arkham.ini	false	8
+Contact Master (PAMCO 1934)	1934	4:3	0,0 412x232	0,0 550x413	fitted	1316,0 412x232	1158,0 570x321	fitted		Contact Master (PAMCO 1934).ini-arkham.ini	false	9
+Corvette (Bally 1994)	1994	16:9	0,0 412x232	0,0 541x304	fitted	1316,0 412x232	1187,0 541x304	fitted		Corvette (Bally 1994).ini-arkham.ini	false	15
+Cosmic Gunfight (Williams 1982)	1982	16:9	0,0 412x232	0,0 531x299	fitted	1316,0 412x232	1198,0 530x298	fitted		Cosmic Gunfight (Williams 1982).ini-arkham.ini	false	15
+Cosmic Princess (Stern 1979)	1979	4:3	0,0 412x232	0,0 446x334	fitted	1316,0 412x232	1249,0 479x269	fitted		Cosmic Princess (Stern 1979).ini-arkham.ini	false	9
+Count-Down (Gottlieb 1979)	1979	4:3	0,0 412x232	0,0 422x316	fitted	1316,0 412x232	1286,0 442x249	fitted		Count-Down (Gottlieb 1979).ini-arkham.ini	false	19
+Counterforce (Gottlieb 1980)	1980	16:9	0,0 412x232	0,0 438x246	fitted	1316,0 412x232	1283,0 445x250	fitted		Counterforce (Gottlieb 1980).ini-arkham.ini	false	14
+Creature from the Black Lagoon (Bally 1992)	1992	16:9	0,0 412x232	0,0 462x260	fitted	1316,0 412x232	1266,0 462x260	fitted		Creature from the Black Lagoon (Bally 1992).ini-arkham.ini	false	25
+Crystal Palace Hotel (Original 2026)	2026	16:9	0,0 412x232	0,0 529x297	fitted	1316,0 412x232	1198,0 530x298	fitted		Crystal Palace Hotel (Original 2026).ini-arkham.ini	false	23
+Crystal-Ball (Automaticos 1970)	1970	4:3	0,0 412x232	0,0 435x326	fitted	1316,0 412x232	1270,0 458x257	fitted		Crystal-Ball (Automaticos 1970).ini-arkham.ini	false	7
+CSI (Stern 2008)	2008	16:9	0,0 412x232	0,0 510x286	fitted	1316,0 412x232	1217,0 511x287	fitted		CSI (Stern 2008).ini-arkham.ini	false	10
+Cue (Stern 1982)	1982	16:9	0,0 412x232	0,0 488x274	fitted	1288,8 432x279	-	skipped-no-content		Cue (Stern 1982).ini-arkham.ini	false	26
+Cue Ball Wizard (Gottlieb 1992)	1992	16:9	0,0 412x232	0,0 471x265	fitted	1316,0 412x232	1253,0 475x267	fitted		Cue Ball Wizard (Gottlieb 1992).ini-arkham.ini	false	17
+Cyber Race (Original 2023)	2023	16:9	0,0 412x232	0,0 536x302	fitted	1316,0 412x232	1170,0 558x314	fitted		Cyber Race (Original 2023).ini-arkham.ini	false	22
+Cybernaut (Bally 1985)	1985	16:9	0,0 412x232	0,0 523x294	fitted	1316,0 412x232	1210,0 518x291	fitted		Cybernaut (Bally 1985).ini-arkham.ini	false	15
+Cyclone (Williams 1988)	1988	16:9	0,0 412x232	0,0 512x288	fitted	1316,0 412x232	1221,0 507x285	fitted		Cyclone (Williams 1988).ini-arkham.ini	false	30
+Dark Chaos (Original 2025)	2025	16:9	0,0 412x232	0,0 611x343	fitted	-	-	skipped-not-embedded		Dark Chaos (Original 2025).ini-arkham.ini	false	28
+Darkest Dungeon (Original 2023)	2023	16:9	0,0 412x232	0,0 515x289	fitted	1316,0 412x232	1213,0 515x289	fitted		Darkest Dungeon (Original 2023).ini-arkham.ini	false	31
+Deadly Weapon (Gottlieb 1990)	1990	16:9	0,0 412x232	0,0 451x253	fitted	1316,0 412x232	1277,0 451x254	fitted		Deadly Weapon (Gottlieb 1990).ini-arkham.ini	false	22
+Dealer's Choice (Williams 1973)	1973	4:3	0,0 412x232	0,0 417x312	fitted	1316,0 412x232	1291,0 437x245	fitted		Dealer's Choice (Williams 1973).ini-arkham.ini	false	7
+Defender (Williams 1982)	1982	16:9	0,0 412x232	0,0 502x282	fitted	1316,0 412x232	1225,0 503x283	fitted		Defender (Williams 1982).ini-arkham.ini	false	15
+Delta Queen (Bally 1974)	1974	4:3	0,0 412x232	0,0 428x321	fitted	1316,0 412x232	1270,0 458x257	fitted		Delta Queen (Bally 1974).ini-arkham.ini	false	8
+Demolition Man (Williams 1994)	1994	16:9	0,0 412x232	0,0 434x244	fitted	1316,0 412x232	1289,0 439x247	fitted		Demolition Man (Williams 1994).ini-arkham.ini	false	13
+Devil Riders (Zaccaria 1984)	1984	16:9	0,0 412x232	0,0 488x274	fitted	1316,0 412x232	1240,0 488x274	fitted		Devil Riders (Zaccaria 1984).ini-arkham.ini	false	11
+Devil's Dare (Gottlieb 1982)	1982	16:9	0,0 412x232	0,0 470x264	fitted	1316,0 412x232	1259,0 469x264	fitted		Devil's Dare (Gottlieb 1982).ini-arkham.ini	false	11
+Diamond Jack (Gottlieb 1967)	1967	4:3	0,0 412x232	0,0 413x309	fitted	1288,8 432x279	-	skipped-no-content		Diamond Jack (Gottlieb 1967).ini-arkham.ini	false	27
+Diamond Lady (Gottlieb 1988)	1988	16:9	0,0 412x232	0,0 462x260	fitted	1316,0 412x232	1265,0 463x260	fitted		Diamond Lady (Gottlieb 1988).ini-arkham.ini	false	7
+Die Hard Trilogy (Original 2023)	2023	16:9	0,0 550x309	0,0 564x317	fitted	1288,8 432x279	-	skipped-no-content		Die Hard Trilogy (Original 2023).ini-arkham.ini	false	35
+Diner (Williams 1990)	1990	16:9	0,0 484x272	0,0 508x286	fitted	1244,0 484x272	1249,0 479x269	fitted		Diner (Williams 1990).ini-arkham.ini	false	20
+Dipsy Doodle (Williams 1970)	1970	4:3	0,0 412x232	0,0 417x312	fitted	1288,8 432x279	-	skipped-no-content		Dipsy Doodle (Williams 1970).ini-arkham.ini	false	28
+Dirty Harry (Williams 1995)	1995	16:9	0,0 412x232	0,0 522x293	fitted	1316,0 412x232	1206,0 522x293	fitted		Dirty Harry (Williams 1995).ini-arkham.ini	false	19
+Disco (Stern 1977)	1977	4:3	0,0 412x232	0,0 459x344	fitted	1288,8 432x279	-	skipped-no-content		Disco (Stern 1977).ini-arkham.ini	false	26
+Disco Fever (Williams 1978)	1978	4:3	0,0 412x232	0,0 529x397	fitted	1316,0 412x232	1193,0 535x301	fitted		Disco Fever (Williams 1978).ini-arkham.ini	false	12
+Discotek (Bally 1965)	1965	4:3	0,0 412x232	0,0 465x349	fitted	1316,0 412x232	1243,0 485x273	fitted		Discotek (Bally 1965).ini-arkham.ini	false	7
+Disney TRON Legacy (Limited Edition) (Stern 2011)	2011	16:9	0,0 412x232	0,0 507x285	fitted	1316,0 412x232	1205,0 523x294	fitted		Disney TRON Legacy (Limited Edition) (Stern 2011).ini-arkham.ini	false	24
+Doctor Who (Bally 1992)	1992	16:9	0,0 412x232	0,0 516x290	fitted	1316,0 412x232	1210,0 518x291	fitted		Doctor Who (Bally 1992).ini-arkham.ini	false	75
+Dogies (Bally 1968)	1968	4:3	0,0 412x232	0,0 432x324	fitted	1288,8 432x279	-	skipped-no-content		Dogies (Bally 1968).ini-arkham.ini	false	24
+Dolly Parton (Bally 1979)	1979	4:3	0,0 412x232	0,0 475x356	fitted	1316,0 412x232	1234,0 494x277	fitted		Dolly Parton (Bally 1979).ini-arkham.ini	false	11
+Doozie (Williams 1968)	1968	4:3	0,0 412x232	0,0 444x333	fitted	1316,0 412x232	1257,0 471x265	fitted		Doozie (Williams 1968).ini-arkham.ini	false	7
+Double Barrel (Williams 1961)	1961	4:3	0,0 412x232	0,0 517x388	fitted	1316,0 412x232	1193,0 535x301	fitted		Double Barrel (Williams 1961).ini-arkham.ini	false	10
+Double-Up (Bally 1970)	1970	4:3	0,0 412x232	0,0 474x356	fitted	1316,0 412x232	1235,0 493x277	fitted		Double-Up (Bally 1970).ini-arkham.ini	false	10
+Dr. Dude and His Excellent Ray (Bally 1990)	1990	16:9	0,0 412x232	0,0 536x301	fitted	1316,0 412x232	1201,0 527x296	fitted		Dr. Dude and His Excellent Ray (Bally 1990).ini-arkham.ini	false	16
+Dracula (Stern 1979)	1979	4:3	0,0 412x232	0,0 551x413	fitted	1316,0 412x232	1161,0 567x319	fitted		Dracula (Stern 1979).ini-arkham.ini	false	9
+Dragon (SS) (Gottlieb 1978)	1978	4:3	0,0 412x232	0,0 500x375	fitted	1316,0 412x232	1212,0 516x290	fitted		Dragon (SS) (Gottlieb 1978).ini-arkham.ini	false	17
+Dragonfist (Stern 1981)	1981	16:9	0,0 412x232	0,0 486x273	fitted	1316,0 412x232	1241,0 487x274	fitted		Dragonfist (Stern 1981).ini-arkham.ini	false	22
+Dune (Original 2024)	2024	16:9	0,0 412x232	0,0 508x286	fitted	1316,0 412x232	1219,0 509x286	fitted		Dune (Original 2024).ini-arkham.ini	false	18
+Dungeons & Dragons (Bally 1987)	1987	16:9	0,0 412x232	0,0 531x299	fitted	1316,0 412x232	1200,0 528x297	fitted		Dungeons & Dragons (Bally 1987).ini-arkham.ini	false	16
+Eager Beaver (Williams 1965)	1965	4:3	0,0 412x232	0,0 452x339	fitted	1288,8 432x279	-	skipped-no-content		Eager Beaver (Williams 1965).ini-arkham.ini	false	25
+Earth Wind Fire (Zaccaria 1981)	1981	16:9	0,0 412x232	0,0 491x276	fitted	1316,0 412x232	1236,0 492x276	fitted		Earth Wind Fire (Zaccaria 1981).ini-arkham.ini	false	16
+Earthshaker (Williams 1989)	1989	16:9	0,0 412x232	0,0 519x292	fitted	1316,0 412x232	1209,0 519x292	fitted		Earthshaker (Williams 1989).ini-arkham.ini	false	29
+Eclipse (Gottlieb 1982)	1982	16:9	0,0 412x232	0,0 491x276	fitted	1316,0 412x232	1238,0 490x276	fitted		Eclipse (Gottlieb 1982).ini-arkham.ini	false	15
+Egg Head (Gottlieb 1961)	1961	4:3	0,0 412x232	0,0 479x359	fitted	1316,0 412x232	1226,0 502x282	fitted		Egg Head (Gottlieb 1961).ini-arkham.ini	false	14
+Eight Ball (Bally 1977)	1977	4:3	0,0 412x232	0,0 469x352	fitted	1316,0 412x232	1238,0 490x275	fitted		Eight Ball (Bally 1977).ini-arkham.ini	false	23
+Eight Ball Champ (Bally 1985)	1985	16:9	0,0 412x232	0,0 440x247	fitted	1316,0 412x232	1289,0 439x247	fitted		Eight Ball Champ (Bally 1985).ini-arkham.ini	false	8
+Eight Ball Deluxe (Bally 1981)	1981	16:9	0,0 492x277	0,0 519x292	fitted	1236,0 492x276	1226,0 502x282	fitted		Eight Ball Deluxe (Bally 1981).ini-arkham.ini	false	25
+El Dorado (Gottlieb 1975)	1975	4:3	0,0 412x232	0,0 488x366	fitted	1316,0 412x232	1215,0 513x288	fitted		El Dorado (Gottlieb 1975).ini-arkham.ini	false	14
+El Dorado City of Gold (Gottlieb 1984)	1984	16:9	0,0 412x232	0,0 498x280	fitted	1316,0 412x232	1226,0 502x282	fitted		El Dorado City of Gold (Gottlieb 1984).ini-arkham.ini	false	14
+El Toro (Bally 1972)	1972	4:3	0,0 412x232	0,0 478x358	fitted	1288,8 432x279	-	skipped-no-content		El Toro (Bally 1972).ini-arkham.ini	false	25
+Elektra (Bally 1981)	1981	16:9	0,0 412x232	0,0 496x279	fitted	1316,0 412x232	1231,0 497x279	fitted		Elektra (Bally 1981).ini-arkham.ini	false	14
+Elvira and the Party Monsters (Bally 1989)	1989	16:9	0,0 412x232	0,0 464x261	fitted	1316,0 412x232	1263,0 465x261	fitted		Elvira and the Party Monsters (Bally 1989).ini-arkham.ini	false	16
+Elvis (Stern 2004)	2004	16:9	0,0 412x232	0,0 455x256	fitted	1316,0 412x232	1273,0 455x256	fitted		Elvis (Stern 2004).ini-arkham.ini	false	18
+Embryon (Bally 1981)	1981	16:9	0,0 412x232	0,0 419x235	fitted	1316,0 412x232	1309,0 419x236	fitted		Embryon (Bally 1981).ini-arkham.ini	false	14
+Escape from Monkey Island (Original 2021)	2021	16:9	0,0 412x232	0,0 523x294	fitted	1316,0 412x232	1202,0 526x296	fitted		Escape from Monkey Island (Original 2021).ini-arkham.ini	false	24
+Escape from the Lost World (Bally 1988)	1988	16:9	0,0 412x232	0,0 526x296	fitted	1316,0 412x232	1206,0 522x293	fitted		Escape from the Lost World (Bally 1988).ini-arkham.ini	false	13
+Evel Knievel (Bally 1977)	1977	4:3	0,0 412x232	0,0 473x354	fitted	1316,0 412x232	1232,0 496x279	fitted		Evel Knievel (Bally 1977).ini-arkham.ini	false	11
+Excalibur (Gottlieb 1988)	1988	16:9	0,0 412x232	0,0 466x262	fitted	1316,0 412x232	1227,0 501x281	fitted		Excalibur (Gottlieb 1988).ini-arkham.ini	false	9
+Expressway (Bally 1971)	1971	4:3	0,0 412x232	0,0 442x331	fitted	1316,0 412x232	1260,0 468x263	fitted		Expressway (Bally 1971).ini-arkham.ini	false	8
+Eye Of The Tiger (Gottlieb 1978)	1978	4:3	0,0 412x232	0,0 438x329	fitted	1288,8 432x279	-	skipped-no-content		Eye Of The Tiger (Gottlieb 1978).ini-arkham.ini	false	36
+F-14 Tomcat (Williams 1987)	1987	16:9	0,0 412x232	0,0 511x287	fitted	1316,0 412x232	1218,0 510x287	fitted		F-14 Tomcat (Williams 1987).ini-arkham.ini	false	22
+Family Guy (Stern 2007)	2007	16:9	0,0 412x232	0,0 479x269	fitted	1316,0 412x232	1248,0 480x270	fitted		Family Guy (Stern 2007).ini-arkham.ini	false	20
+Fan-Tas-Tic (Williams 1972)	1972	4:3	0,0 412x232	0,0 417x312	fitted	1316,0 412x232	1287,0 441x248	fitted		Fan-Tas-Tic (Williams 1972).ini-arkham.ini	false	7
+Farfalla (Zaccaria 1983)	1983	16:9	0,0 412x232	0,0 457x257	fitted	1316,0 412x232	1270,0 458x257	fitted		Farfalla (Zaccaria 1983).ini-arkham.ini	false	11
+Fathom (Bally 1981)	1981	16:9	0,0 412x232	0,0 520x292	fitted	1316,0 412x232	1210,0 518x291	fitted		Fathom (Bally 1981).ini-arkham.ini	false	31
+Fire! (Williams 1987)	1987	16:9	0,0 412x232	0,0 525x295	fitted	1316,0 412x232	1205,0 523x294	fitted		Fire! (Williams 1987).ini-arkham.ini	false	18
+Fireball (Bally 1972)	1972	4:3	0,0 412x232	0,0 430x323	fitted	1316,0 412x232	1273,0 455x256	fitted		Fireball (Bally 1972).ini-arkham.ini	false	6
+Fireball Classic (Bally 1985)	1985	16:9	0,0 412x232	0,0 500x281	fitted	1316,0 412x232	1254,0 474x266	fitted		Fireball Classic (Bally 1985).ini-arkham.ini	false	7
+Fireball II (Bally 1981)	1981	16:9	0,0 412x232	0,0 510x286	fitted	1316,0 412x232	1216,0 512x288	fitted		Fireball II (Bally 1981).ini-arkham.ini	false	15
+Firecracker (Bally 1971)	1971	4:3	0,0 412x232	0,0 502x376	fitted	1316,0 412x232	1211,0 517x290	fitted		Firecracker (Bally 1971).ini-arkham.ini	false	8
+Firepower (Williams 1980)	1980	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	13
+Firepower II (Williams 1983)	1983	16:9	0,0 412x232	0,0 463x260	fitted	-	-	skipped-not-embedded		Firepower II (Williams 1983).ini-arkham.ini	false	10
+Fish Tales (Williams 1992)	1992	16:9	0,0 480x270	0,0 488x274	fitted	1248,0 480x270	1217,0 511x287	fitted		Fish Tales (Williams 1992).ini-arkham.ini	false	17
+Flash (Williams 1979)	1979	4:3	0,0 412x232	0,0 537x402	fitted	1316,0 412x232	1187,0 541x304	fitted		Flash (Williams 1979).ini-arkham.ini	false	12
+Flash Gordon (Bally 1981)	1981	16:9	0,0 412x232	0,0 528x297	fitted	1316,0 412x232	1199,0 529x297	fitted		Flash Gordon (Bally 1981).ini-arkham.ini	false	23
+Fleet Jr. (Bally 1934)	1934	4:3	0,0 412x232	0,0 567x425	fitted	1316,0 412x232	1141,0 587x330	fitted		Fleet Jr. (Bally 1934).ini-arkham.ini	false	13
+Flicker (Bally 1975)	1975	4:3	0,0 412x232	0,0 532x399	fitted	1316,0 412x232	1175,0 553x311	fitted		Flicker (Bally 1975).ini-arkham.ini	false	15
+Flight 2000 (Stern 1980)	1980	16:9	0,0 412x232	0,0 472x265	fitted	1316,0 412x232	1263,0 465x261	fitted		Flight 2000 (Stern 1980).ini-arkham.ini	false	13
+Flip a Card (Gottlieb 1970)	1970	4:3	0,0 412x232	0,0 448x336	fitted	1288,8 432x279	-	skipped-no-content		Flip a Card (Gottlieb 1970).ini-arkham.ini	false	27
+Flip Flop (Bally 1976)	1976	4:3	0,0 412x232	0,0 442x331	fitted	1316,0 412x232	1262,0 466x262	fitted		Flip Flop (Bally 1976).ini-arkham.ini	false	7
+Flipper Football (Capcom 1996)	1996	16:9	0,0 412x232	0,0 502x282	fitted	1316,0 412x232	1228,0 500x281	fitted		Flipper Football (Capcom 1996).ini-arkham.ini	false	8
+Force II (Gottlieb 1981)	1981	16:9	0,0 412x232	0,0 478x269	fitted	1316,0 412x232	1248,0 480x270	fitted		Force II (Gottlieb 1981).ini-arkham.ini	false	9
+Four Million B.C. (Bally 1971)	1971	4:3	0,0 412x232	0,0 528x396	fitted	1316,0 412x232	1176,0 552x310	fitted		Four Million B.C. (Bally 1971).ini-arkham.ini	false	15
+Frank Thomas' Big Hurt (Gottlieb 1995)	1995	16:9	0,0 412x232	0,0 480x270	fitted	1316,0 412x232	1250,0 478x269	fitted		Frank Thomas' Big Hurt (Gottlieb 1995).ini-arkham.ini	false	10
+Freddy - A Nightmare on Elm Street (Gottlieb 1994)	1994	16:9	0,0 412x232	0,0 530x298	fitted	1316,0 412x232	1199,0 529x297	fitted		Freddy - A Nightmare on Elm Street (Gottlieb 1994).ini-arkham.ini	false	34
+Freedom (EM) (Bally 1976)	1976	4:3	0,0 412x232	0,0 403x302	fitted	1288,8 432x279	-	skipped-no-content		Freedom (EM) (Bally 1976).ini-arkham.ini	false	27
+Freefall (Stern 1981)	1981	16:9	0,0 412x232	0,0 478x269	fitted	1316,0 412x232	1249,0 479x269	fitted		Freefall (Stern 1981).ini-arkham.ini	false	11
+Frontier (Bally 1980)	1980	16:9	0,0 412x232	0,0 488x274	fitted	1316,0 412x232	1238,0 490x275	fitted		Frontier (Bally 1980).ini-arkham.ini	false	25
+Full House (Williams 1966)	1966	4:3	0,0 412x232	0,0 526x394	fitted	1288,8 432x279	-	skipped-no-content		Full House (Williams 1966).ini-arkham.ini	false	27
+Fun-Fest (Williams 1972)	1972	4:3	0,0 412x232	0,0 438x328	fitted	1288,8 432x279	1262,0 466x262	fitted		Fun-Fest (Williams 1972).ini-arkham.ini	false	9
+Funhouse (Williams 1990)	1990	16:9	0,0 412x232	0,0 427x240	fitted	1316,0 412x232	1299,0 429x241	fitted		Funhouse (Williams 1990).ini-arkham.ini	false	20
+Futurama (Original 2024)	2024	16:9	0,0 412x232	0,0 560x315	fitted	1316,0 412x232	1169,0 559x314	fitted		Futurama (Original 2024).ini-arkham.ini	false	23
+Future Spa (Bally 1979)	1979	4:3	0,0 412x232	0,0 367x275	fitted	1316,0 412x232	1338,0 390x219	fitted		Future Spa (Bally 1979).ini-arkham.ini	false	8
+Future World (Zaccaria 1978)	1978	4:3	0,0 412x232	0,0 466x349	fitted	1316,0 412x232	1242,0 486x273	fitted		Future World (Zaccaria 1978).ini-arkham.ini	false	8
+Galaxy (Sega 1973)	1973	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Galaxy (Sega 1973).ini-arkham.ini	false	24
+Galaxy (Stern 1980)	1980	16:9	0,0 412x232	0,0 554x311	fitted	1316,0 412x232	1174,0 554x311	fitted		Galaxy (Stern 1980).ini-arkham.ini	false	12
+Game of Thrones (Limited Edition) (Stern 2015)	2015	16:9	0,0 412x232	0,0 573x322	fitted	1316,0 412x232	1158,0 570x320	fitted		Game of Thrones (Limited Edition) (Stern 2015).ini-arkham.ini	false	30
+Gay 90's (Williams 1970)	1970	4:3	0,0 412x232	0,0 477x358	fitted	1316,0 412x232	1226,0 502x282	fitted		Gay 90's (Williams 1970).ini-arkham.ini	false	8
+Genesis (Gottlieb 1986)	1986	16:9	0,0 412x232	0,0 514x289	fitted	1316,0 412x232	1215,0 513x288	fitted		Genesis (Gottlieb 1986).ini-arkham.ini	false	26
+Genie (Gottlieb 1979)	1979	4:3	0,0 412x232	0,0 487x365	fitted	1316,0 412x232	1227,0 501x282	fitted		Genie (Gottlieb 1979).ini-arkham.ini	false	20
+Gilligan's Island (Bally 1991)	1991	16:9	0,0 412x232	0,0 464x261	fitted	1316,0 412x232	1264,0 464x261	fitted		Gilligan's Island (Bally 1991).ini-arkham.ini	false	19
+Gladiators (Gottlieb 1993)	1993	16:9	0,0 412x232	0,0 431x242	fitted	1316,0 412x232	1297,0 431x242	fitted		Gladiators (Gottlieb 1993).ini-arkham.ini	false	11
+Godzilla (Sega 1998)	1998	16:9	0,0 412x232	0,0 501x282	fitted	1316,0 412x232	1225,0 503x283	fitted		Godzilla (Sega 1998).ini-arkham.ini	false	25
+Goin' Nuts (Gottlieb 1983)	1983	16:9	0,0 412x232	0,0 538x302	fitted	1316,0 412x232	1184,0 544x306	fitted		Goin' Nuts (Gottlieb 1983).ini-arkham.ini	false	16
+Gold Ball (Bally 1983)	1983	16:9	0,0 412x232	0,0 500x281	fitted	1316,0 412x232	1227,0 501x281	fitted		Gold Ball (Bally 1983).ini-arkham.ini	false	17
+Gold Rush (Williams 1971)	1971	4:3	0,0 412x232	0,0 469x352	fitted	1316,0 412x232	1198,0 530x298	fitted		Gold Rush (Williams 1971).ini-arkham.ini	false	7
+Gold Wings (Gottlieb 1986)	1986	16:9	0,0 412x232	0,0 454x255	fitted	1316,0 412x232	1273,0 455x256	fitted		Gold Wings (Gottlieb 1986).ini-arkham.ini	false	11
+Golden Cue (Sega 1998)	1998	16:9	0,0 412x232	0,0 522x293	fitted	1316,0 412x232	1206,0 522x294	fitted		Golden Cue (Sega 1998).ini-arkham.ini	false	9
+Goldeneye (Sega 1996)	1996	16:9	0,0 412x232	0,0 547x307	fitted	1316,0 412x232	1194,0 534x300	fitted		Goldeneye (Sega 1996).ini-arkham.ini	false	27
+Gorgar (Williams 1979)	1979	4:3	0,0 412x232	0,0 465x349	fitted	1316,0 412x232	1236,0 492x276	fitted		Gorgar (Williams 1979).ini-arkham.ini	false	26
+Grand Lizard (Williams 1986)	1986	16:9	0,0 412x232	0,0 652x366	fitted	1316,0 412x232	1075,0 653x367	fitted		Grand Lizard (Williams 1986).ini-arkham.ini	false	12
+Grand Prix (Williams 1976)	1976	4:3	0,0 412x232	0,0 417x312	fitted	1316,0 412x232	1291,0 437x245	fitted		Grand Prix (Williams 1976).ini-arkham.ini	false	7
+Grand Slam (Bally 1983)	1983	16:9	0,0 412x232	0,0 499x281	fitted	1288,8 432x279	1228,0 500x281	fitted		Grand Slam (Bally 1983).ini-arkham.ini	false	8
+Grand Tour (Bally 1964)	1964	4:3	0,0 412x232	0,0 487x365	fitted	1316,0 412x232	1196,0 532x299	fitted		Grand Tour (Bally 1964).ini-arkham.ini	false	14
+Granny and the Gators (Bally 1984)	1984	16:9	0,0 412x232	-	skipped-no-content	0,0 412x232	1187,0 541x304	fitted		Granny and the Gators (Bally 1984).ini-arkham.ini	false	24
+Grease (Original 2020)	2020	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	18
+Guardians of the Galaxy (Pro) (Stern 2017)	2017	16:9	0,0 412x232	0,0 506x284	fitted	1316,0 412x232	1222,0 506x285	fitted		Guardians of the Galaxy (Pro) (Stern 2017).ini-arkham.ini	false	22
+Gulfstream (Williams 1973)	1973	4:3	0,0 412x232	0,0 512x384	fitted	1316,0 412x232	1205,0 523x294	fitted		Gulfstream (Williams 1973).ini-arkham.ini	false	12
+Guns N' Roses (Data East 1994)	1994	16:9	0,0 412x232	0,0 469x264	fitted	1316,0 412x232	1257,0 471x265	fitted		Guns N' Roses (Data East 1994).ini-arkham.ini	false	24
+Halloween 1978-1981 (Original 2022)	2022	16:9	0,0 412x232	0,0 593x333	fitted	1316,0 412x232	1135,0 593x334	fitted		Halloween 1978-1981 (Original 2022).ini-arkham.ini	false	15
+Hang Glider (Bally 1976)	1976	4:3	0,0 412x232	0,0 453x340	fitted	1316,0 412x232	1256,0 472x265	fitted		Hang Glider (Bally 1976).ini-arkham.ini	false	14
+Hardbody (Bally 1987)	1987	16:9	0,0 412x232	0,0 504x283	fitted	1316,0 412x232	1224,0 504x283	fitted		Hardbody (Bally 1987).ini-arkham.ini	false	16
+Harlem Globetrotters on Tour (Bally 1979)	1979	4:3	0,0 412x232	0,0 464x348	fitted	1316,0 412x232	1240,0 488x274	fitted		Harlem Globetrotters on Tour (Bally 1979).ini-arkham.ini	false	25
+Harley-Davidson (Bally 1991)	1991	16:9	0,0 412x232	0,0 486x273	fitted	1316,0 412x232	1242,0 486x273	fitted		Harley-Davidson (Bally 1991).ini-arkham.ini	false	8
+Harley-Davidson (Sega 1999)	1999	16:9	0,0 412x232	0,0 573x322	fitted	1316,0 412x232	1202,0 526x296	fitted		Harley-Davidson (Sega 1999).ini-arkham.ini	false	16
+Harry Potter and the Goblet of Fire (Original 2020)	2020	16:9	0,0 412x232	0,0 546x307	fitted	1316,0 412x232	1182,0 546x307	fitted		Harry Potter and the Goblet of Fire (Original 2020).ini-arkham.ini	false	17
+Haunted House (Gottlieb 1982)	1982	16:9	0,0 412x232	0,0 498x280	fitted	1316,0 412x232	1258,0 470x264	fitted		Haunted House (Gottlieb 1982).ini-arkham.ini	false	25
+Heat Wave (Williams 1964)	1964	4:3	0,0 412x232	0,0 557x418	fitted	1316,0 412x232	1157,0 571x321	fitted		Heat Wave (Williams 1964).ini-arkham.ini	false	11
+Heavy Metal (Rowamet 1981)	1981	16:9	0,0 412x232	0,0 408x229	fitted	1316,0 412x232	1320,0 408x229	fitted		Heavy Metal (Rowamet 1981).ini-arkham.ini	false	9
+Heavy Metal Meltdown (Bally 1987)	1987	16:9	0,0 412x232	0,0 530x298	fitted	1316,0 412x232	1197,0 531x298	fitted		Heavy Metal Meltdown (Bally 1987).ini-arkham.ini	false	11
+Heavy Metal Remastered (Original 2026)	2026	16:9	0,0 412x232	0,0 554x311	fitted	1316,0 412x232	1174,0 554x311	fitted		Heavy Metal Remastered (Original 2026).ini-arkham.ini	false	20
+Hi-Deal (Bally 1975)	1975	4:3	0,0 412x232	0,0 417x313	fitted	1316,0 412x232	1288,0 440x247	fitted		Hi-Deal (Bally 1975).ini-arkham.ini	false	9
+Hi-Lo Ace (Bally 1973)	1973	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Hi-Lo Ace (Bally 1973).ini-arkham.ini	false	26
+High Roller Casino (Stern 2001)	2001	16:9	0,0 412x232	0,0 502x282	fitted	1316,0 412x232	1211,0 517x291	fitted		High Roller Casino (Stern 2001).ini-arkham.ini	false	13
+High Speed (Williams 1986)	1986	16:9	0,0 412x232	0,0 521x293	fitted	1316,0 412x232	1192,0 536x301	fitted		High Speed (Williams 1986).ini-arkham.ini	false	20
+Hokus Pokus (Bally 1976)	1976	4:3	0,0 412x232	0,0 489x367	fitted	1316,0 412x232	1214,0 514x289	fitted		Hokus Pokus (Bally 1976).ini-arkham.ini	false	12
+Hollywood Heat (Gottlieb 1986)	1986	16:9	0,0 412x232	0,0 498x280	fitted	1316,0 412x232	1231,0 497x279	fitted		Hollywood Heat (Gottlieb 1986).ini-arkham.ini	false	20
+Honey (Williams 1971)	1971	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Honey (Williams 1971).ini-arkham.ini	false	25
+Hook (Data East 1992)	1992	16:9	0,0 504x284	0,0 514x289	fitted	1224,0 504x283	1212,0 516x290	fitted		Hook (Data East 1992).ini-arkham.ini	false	18
+Hoops (Gottlieb 1991)	1991	16:9	0,0 412x232	0,0 475x267	fitted	1316,0 412x232	1251,0 477x268	fitted		Hoops (Gottlieb 1991).ini-arkham.ini	false	17
+Horseshoe (A.B.T. 1931)	1931	4:3	0,0 412x232	0,0 574x431	fitted	1316,0 412x232	1158,0 570x320	fitted		Horseshoe (A.B.T. 1931).ini-arkham.ini	false	13
+Hot Hand (Stern 1979)	1979	4:3	0,0 412x232	0,0 466x349	fitted	1316,0 412x232	1235,0 493x277	fitted		Hot Hand (Stern 1979).ini-arkham.ini	false	7
+Hot Line (Williams 1966)	1966	4:3	0,0 412x232	0,0 513x384	fitted	1316,0 412x232	1197,0 531x298	fitted		Hot Line (Williams 1966).ini-arkham.ini	false	22
+Hot Shots (Gottlieb 1989)	1989	16:9	0,0 412x232	0,0 458x257	fitted	1316,0 412x232	1271,0 457x257	fitted		Hot Shots (Gottlieb 1989).ini-arkham.ini	false	8
+Hot Tip (Williams 1977)	1977	4:3	0,0 412x232	0,0 467x350	fitted	1316,0 412x232	1234,0 494x278	fitted		Hot Tip (Williams 1977).ini-arkham.ini	false	9
+Hotdoggin' (Bally 1980)	1980	16:9	0,0 412x232	0,0 386x217	fitted	1316,0 412x232	1338,0 390x219	fitted		Hotdoggin' (Bally 1980).ini-arkham.ini	false	9
+House of Diamonds (Zaccaria 1978)	1978	4:3	0,0 412x232	0,0 408x306	fitted	1316,0 412x232	1292,0 436x245	fitted		House of Diamonds (Zaccaria 1978).ini-arkham.ini	false	8
+Hurricane (Williams 1991)	1991	16:9	0,0 412x232	0,0 530x298	fitted	1316,0 412x232	1192,0 536x301	fitted		Hurricane (Williams 1991).ini-arkham.ini	false	33
+Hyperball (Williams 1981)	1981	16:9	0,0 412x232	0,0 538x303	fitted	1316,0 412x232	1191,0 537x302	fitted		Hyperball (Williams 1981).ini-arkham.ini	false	7
+Ice Fever (Gottlieb 1985)	1985	16:9	0,0 412x232	0,0 538x303	fitted	1288,8 432x279	1190,0 538x303	fitted		Ice Fever (Gottlieb 1985).ini-arkham.ini	false	15
+Independence Day (Sega 1996)	1996	16:9	0,0 412x232	0,0 514x289	fitted	1316,0 412x232	1213,0 515x290	fitted		Independence Day (Sega 1996).ini-arkham.ini	false	16
+Indiana Jones (Stern 2008)	2008	16:9	0,0 412x232	0,0 493x277	fitted	1316,0 412x232	1234,0 494x278	fitted		Indiana Jones (Stern 2008).ini-arkham.ini	false	19
+Indiana Jones - The Pinball Adventure (Williams 1993)	1993	16:9	0,0 412x232	0,0 522x293	fitted	1316,0 412x232	1206,0 522x294	fitted		Indiana Jones - The Pinball Adventure (Williams 1993).ini-arkham.ini	false	22
+Indianapolis 500 (Bally 1995)	1995	16:9	0,0 412x232	0,0 548x308	fitted	1316,0 412x232	1175,0 553x311	fitted		Indianapolis 500 (Bally 1995).ini-arkham.ini	false	18
+Iron Maiden (Stern 1982)	1982	16:9	0,0 412x232	0,0 450x253	fitted	1316,0 412x232	1278,0 450x253	fitted		Iron Maiden (Stern 1982).ini-arkham.ini	false	9
+Iron Maiden Legacy of the Beast (Stern 2018)	2018	16:9	0,0 412x232	0,0 569x320	fitted	1316,0 412x232	1157,0 571x321	fitted		Iron Maiden Legacy of the Beast (Stern 2018).ini-arkham.ini	false	27
+Iron Man (Pro Vault Edition) (Stern 2014)	2014	16:9	0,0 412x232	0,0 558x313	fitted	1316,0 412x232	1170,0 558x314	fitted		Iron Man (Pro Vault Edition) (Stern 2014).ini-arkham.ini	false	20
+Jack-Bot (Williams 1995)	1995	16:9	0,0 412x232	0,0 549x308	fitted	1316,0 412x232	1176,0 552x311	fitted		Jack-Bot (Williams 1995).ini-arkham.ini	false	13
+Jacks to Open (Gottlieb 1984)	1984	16:9	0,0 412x232	0,0 454x255	fitted	1288,8 432x279	1274,0 454x255	fitted		Jacks to Open (Gottlieb 1984).ini-arkham.ini	false	8
+James Bond 007 (Gottlieb 1980)	1980	16:9	0,0 412x232	0,0 501x282	fitted	1316,0 412x232	1226,0 502x282	fitted		James Bond 007 (Gottlieb 1980).ini-arkham.ini	false	11
+James Cameron's Avatar (Stern 2010)	2010	16:9	0,0 412x232	0,0 469x264	fitted	1316,0 412x232	1257,0 471x265	fitted		James Cameron's Avatar (Stern 2010).ini-arkham.ini	false	15
+Jaws (Original 2013)	2013	16:9	0,0 412x232	0,0 536x301	fitted	1316,0 412x232	1191,0 537x302	fitted		Jaws (Original 2013).ini-arkham.ini	false	50
+Jaws (Original 2025)	2025	16:9	0,0 504x283	0,0 512x288	fitted	1224,0 504x283	1216,0 512x288	fitted		Jaws (Original 2025).ini-arkham.ini	false	35
+Jet Spin (Gottlieb 1977)	1977	4:3	0,0 412x232	0,0 441x330	fitted	1288,8 432x279	-	skipped-no-content		Jet Spin (Gottlieb 1977).ini-arkham.ini	false	27
+Jive Time (Williams 1970)	1970	4:3	0,0 412x232	0,0 525x394	fitted	1288,8 432x279	-	skipped-no-content		Jive Time (Williams 1970).ini-arkham.ini	false	34
+Johnny Mnemonic (Williams 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Johnny Mnemonic (Williams 1995).ini-arkham.ini	false	44
+Joker Poker (SS) (Gottlieb 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Joker Poker (SS) (Gottlieb 1978).ini-arkham.ini	false	10
+Jokerz! (Williams 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Jokerz! (Williams 1988).ini-arkham.ini	false	21
+Jolly Roger (Williams 1967)	1967	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Jolly Roger (Williams 1967).ini-arkham.ini	false	11
+Joust (Bally 1969)	1969	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Joust (Bally 1969).ini-arkham.ini	false	24
+Joust (Williams 1983)	1983	16:9	0,0 412x232	0,0 376x211	fitted	1316,0 412x232	1351,0 377x212	fitted		Joust (Williams 1983).ini-arkham.ini	false	13
+JP's Deadpool (Original 2021)	2021	16:9	0,0 412x232	0,0 501x281	fitted	1316,0 412x232	1227,0 501x282	fitted		JP's Deadpool (Original 2021).ini-arkham.ini	false	18
+JP's Ghostbusters Slimer (Original 2017)	2017	16:9	0,0 412x232	0,0 517x290	fitted	1316,0 412x232	1211,0 517x291	fitted		JP's Ghostbusters Slimer (Original 2017).ini-arkham.ini	false	9
+JP's Mephisto (Cirsa 1987)	1987	16:9	0,0 412x232	0,0 477x268	fitted	1316,0 412x232	1250,0 478x268	fitted		JP's Mephisto (Cirsa 1987).ini-arkham.ini	false	14
+JP's Space Cadet (Original 2021)	2021	16:9	0,0 412x232	0,0 476x267	fitted	1316,0 412x232	1189,0 539x303	fitted		JP's Space Cadet (Original 2021).ini-arkham.ini	false	23
+JP's The Lost World Jurassic Park (Original 2020)	2020	16:9	0,0 412x232	0,0 492x276	fitted	1316,0 412x232	1235,0 493x277	fitted		JP's The Lost World Jurassic Park (Original 2020).ini-arkham.ini	false	10
+JP's Whoa Nellie! Big Juicy Melons (Original 2022)	2022	16:9	0,0 412x232	0,0 462x260	fitted	1288,8 432x279	1266,0 462x260	fitted		JP's Whoa Nellie! Big Juicy Melons (Original 2022).ini-arkham.ini	false	8
+JP's World Joker Tour (Original 2024)	2024	16:9	0,0 412x232	0,0 529x297	fitted	1316,0 412x232	1194,0 534x300	fitted		JP's World Joker Tour (Original 2024).ini-arkham.ini	false	21
+JP's Wrath of Olympus (Original 2022)	2022	16:9	0,0 412x232	0,0 482x271	fitted	1316,0 412x232	1245,0 483x271	fitted		JP's Wrath of Olympus (Original 2022).ini-arkham.ini	false	9
+Jubilee (Williams 1973)	1973	4:3	0,0 412x232	0,0 482x361	fitted	1316,0 412x232	1225,0 503x283	fitted		Jubilee (Williams 1973).ini-arkham.ini	false	9
+Judge Dredd (Bally 1993)	1993	16:9	0,0 412x232	0,0 501x281	fitted	1316,0 412x232	1231,0 497x279	fitted		Judge Dredd (Bally 1993).ini-arkham.ini	false	21
+Jumping Jack (Gottlieb 1973)	1973	4:3	0,0 412x232	0,0 476x357	fitted	1316,0 412x232	1231,0 497x279	fitted		Jumping Jack (Gottlieb 1973).ini-arkham.ini	false	11
+Jungle Lord (Williams 1981)	1981	16:9	0,0 412x232	0,0 491x276	fitted	1316,0 412x232	1237,0 491x276	fitted		Jungle Lord (Williams 1981).ini-arkham.ini	false	12
+Jungle Princess (Gottlieb 1977)	1977	4:3	0,0 412x232	0,0 493x370	fitted	1316,0 412x232	1215,0 513x288	fitted		Jungle Princess (Gottlieb 1977).ini-arkham.ini	false	21
+Junk Yard (Williams 1996)	1996	16:9	0,0 412x232	0,0 481x270	fitted	1316,0 412x232	1222,0 506x285	fitted		Junk Yard (Williams 1996).ini-arkham.ini	false	19
+Jurassic Park (Data East 1993)	1993	16:9	0,0 412x232	0,0 493x277	fitted	1316,0 412x232	1231,0 497x280	fitted		Jurassic Park (Data East 1993).ini-arkham.ini	false	32
+Jurassic Park 30th Anniversary (Original 2023)	2023	16:9	0,0 412x232	0,0 523x294	fitted	1316,0 412x232	1205,0 523x294	fitted		Jurassic Park 30th Anniversary (Original 2023).ini-arkham.ini	false	17
+King Kong (Data East 1990)	1990	16:9	0,0 412x232	0,0 520x292	fitted	1316,0 412x232	1207,0 521x293	fitted		King Kong (Data East 1990).ini-arkham.ini	false	19
+King Pin (Williams 1962)	1962	4:3	0,0 412x232	0,0 417x312	fitted	1316,0 412x232	1289,0 439x247	fitted		King Pin (Williams 1962).ini-arkham.ini	false	10
+King Tut (Bally 1969)	1969	4:3	0,0 412x232	0,0 532x399	fitted	1288,8 432x279	-	skipped-no-content		King Tut (Bally 1969).ini-arkham.ini	false	28
+Kingpin (Capcom 1996)	1996	16:9	0,0 412x232	0,0 479x269	fitted	1316,0 412x232	1248,0 480x270	fitted		Kingpin (Capcom 1996).ini-arkham.ini	false	13
+Kings of Steel (Bally 1984)	1984	16:9	0,0 412x232	0,0 512x288	fitted	1316,0 412x232	1215,0 513x289	fitted		Kings of Steel (Bally 1984).ini-arkham.ini	false	23
+KISS (Bally 1979)	1979	4:3	0,0 412x232	0,0 469x352	fitted	1316,0 412x232	1239,0 489x275	fitted		KISS (Bally 1979).ini-arkham.ini	false	26
+KISS (Stern 2015)	2015	16:9	0,0 412x232	0,0 523x294	fitted	1316,0 412x232	1205,0 523x294	fitted		KISS (Stern 2015).ini-arkham.ini	false	26
+Krull (Gottlieb 1983)	1983	16:9	0,0 412x232	0,0 482x271	fitted	1316,0 412x232	1246,0 482x271	fitted		Krull (Gottlieb 1983).ini-arkham.ini	false	11
+L'Hexagone (Christian Automatic 1986)	1986	16:9	0,0 412x232	0,0 481x270	fitted	1288,8 432x279	1247,0 481x270	fitted		L'Hexagone (Christian Automatic 1986).ini-arkham.ini	false	8
+Lady Luck (Bally 1986)	1986	16:9	0,0 412x232	0,0 498x280	fitted	1288,8 432x279	1229,0 499x281	fitted		Lady Luck (Bally 1986).ini-arkham.ini	false	10
+Laser Ball (Williams 1979)	1979	4:3	0,0 412x232	0,0 331x248	fitted	-	-	skipped-not-embedded		Laser Ball (Williams 1979).ini-arkham.ini	false	7
+Laser Cue (Williams 1984)	1984	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	28
+Laser War (Data East 1987)	1987	16:9	0,0 412x232	0,0 536x301	fitted	1316,0 412x232	1186,0 542x305	fitted		Laser War (Data East 1987).ini-arkham.ini	false	15
+Last Action Hero (Data East 1993)	1993	16:9	0,0 412x232	0,0 530x298	fitted	1316,0 412x232	1195,0 533x300	fitted		Last Action Hero (Data East 1993).ini-arkham.ini	false	30
+Lectronamo (Stern 1978)	1978	4:3	0,0 412x232	0,0 433x325	fitted	1316,0 412x232	1271,0 457x257	fitted		Lectronamo (Stern 1978).ini-arkham.ini	false	9
+Led Zeppelin (Original 2020)	2020	16:9	0,0 412x232	0,0 508x286	fitted	1316,0 412x232	1218,0 510x286	fitted		Led Zeppelin (Original 2020).ini-arkham.ini	false	12
+Lethal Weapon 3 (Data East 1992)	1992	16:9	0,0 412x232	0,0 513x288	fitted	1316,0 412x232	1213,0 515x290	fitted		Lethal Weapon 3 (Data East 1992).ini-arkham.ini	false	25
+Lightning (Stern 1981)	1981	16:9	0,0 412x232	0,0 467x262	fitted	1316,0 412x232	1261,0 467x263	fitted		Lightning (Stern 1981).ini-arkham.ini	false	7
+Lights...Camera...Action! (Gottlieb 1989)	1989	16:9	0,0 412x232	0,0 502x282	fitted	1316,0 412x232	1241,0 487x274	fitted		Lights...Camera...Action! (Gottlieb 1989).ini-arkham.ini	false	9
+Little Chief (Williams 1975)	1975	4:3	0,0 412x232	0,0 449x337	fitted	1288,8 432x279	-	skipped-no-content		Little Chief (Williams 1975).ini-arkham.ini	false	24
+Little Joe (Bally 1972)	1972	4:3	0,0 412x232	0,0 446x334	fitted	1316,0 412x232	1264,0 464x261	fitted		Little Joe (Bally 1972).ini-arkham.ini	false	9
+Loch Ness Monster (Game Plan 1985)	1985	16:9	0,0 412x232	0,0 602x339	fitted	1316,0 412x232	1138,0 590x332	fitted		Loch Ness Monster (Game Plan 1985).ini-arkham.ini	false	12
+Lost in Space (Sega 1998)	1998	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	13
+Lost World (Bally 1978)	1978	4:3	0,0 412x232	0,0 512x384	fitted	1316,0 412x232	1212,0 516x290	fitted		Lost World (Bally 1978).ini-arkham.ini	false	15
+Lucky Seven (Williams 1978)	1978	4:3	0,0 412x232	0,0 463x347	fitted	1288,8 432x279	-	skipped-no-content		Lucky Seven (Williams 1978).ini-arkham.ini	false	25
+Magic (Stern 1979)	1979	4:3	0,0 412x232	0,0 445x333	fitted	1288,8 432x279	1257,0 471x264	fitted		Magic (Stern 1979).ini-arkham.ini	false	10
+Magic Castle (Zaccaria 1984)	1984	16:9	0,0 412x232	0,0 478x269	fitted	1316,0 412x232	1250,0 478x269	fitted		Magic Castle (Zaccaria 1984).ini-arkham.ini	false	8
+Magic Circle (Bally 1965)	1965	4:3	0,0 412x232	0,0 499x374	fitted	1288,8 432x279	-	skipped-no-content		Magic Circle (Bally 1965).ini-arkham.ini	false	28
+Magic City (Williams 1967)	1967	4:3	0,0 412x232	0,0 482x361	fitted	1316,0 412x232	1229,0 499x281	fitted		Magic City (Williams 1967).ini-arkham.ini	false	17
+Magic Clock (Williams 1960)	1960	4:3	0,0 412x232	0,0 416x312	fitted	1288,8 432x279	-	skipped-no-content		Magic Clock (Williams 1960).ini-arkham.ini	false	26
+Mariner (Bally 1971)	1971	4:3	0,0 412x232	0,0 519x389	fitted	1316,0 412x232	1189,0 539x303	fitted		Mariner (Bally 1971).ini-arkham.ini	false	12
+Mario Andretti (Gottlieb 1995)	1995	16:9	0,0 412x232	0,0 417x234	fitted	1316,0 412x232	1311,0 417x234	fitted		Mario Andretti (Gottlieb 1995).ini-arkham.ini	false	14
+Mario Kart Pinball (Original 2022)	2022	16:9	0,0 412x232	0,0 499x281	fitted	1316,0 412x232	1228,0 500x281	fitted		Mario Kart Pinball (Original 2022).ini-arkham.ini	false	8
+Mars God of War (Gottlieb 1981)	1981	16:9	0,0 412x232	-	no-edge	1316,0 412x232	-	no-edge		-	true	12
+Mary Shelley's Frankenstein (Sega 1995)	1995	16:9	0,0 412x232	0,0 518x291	fitted	1316,0 412x232	1203,0 525x295	fitted		Mary Shelley's Frankenstein (Sega 1995).ini-arkham.ini	false	19
+Mass Effect (Original 2026)	2026	16:9	0,0 412x232	0,0 561x315	fitted	1316,0 412x232	1166,0 562x316	fitted		Mass Effect (Original 2026).ini-arkham.ini	false	20
+Mata Hari (Bally 1978)	1978	4:3	0,0 412x232	0,0 469x352	fitted	1316,0 412x232	1238,0 490x275	fitted		Mata Hari (Bally 1978).ini-arkham.ini	false	25
+Maverick (Data East 1994)	1994	16:9	0,0 412x232	0,0 378x212	fitted	1316,0 412x232	1346,0 382x215	fitted		Maverick (Data East 1994).ini-arkham.ini	false	13
+Medieval Madness (Williams 1997)	1997	16:9	0,0 412x232	0,0 515x290	fitted	1316,0 412x232	1211,0 517x291	fitted		Medieval Madness (Williams 1997).ini-arkham.ini	false	16
+Medusa (Bally 1981)	1981	16:9	0,0 412x232	0,0 496x279	fitted	1316,0 412x232	1231,0 497x279	fitted		Medusa (Bally 1981).ini-arkham.ini	false	15
+Memory Lane (Stern 1978)	1978	4:3	0,0 412x232	0,0 436x327	fitted	1316,0 412x232	1264,0 464x261	fitted		Memory Lane (Stern 1978).ini-arkham.ini	false	8
+Metallica (Premium Monsters) (Stern 2013)	2013	16:9	0,0 412x232	0,0 538x302	fitted	1316,0 412x232	1192,0 536x301	fitted		Metallica (Premium Monsters) (Stern 2013).ini-arkham.ini	false	24
+Meteor (Stern 1979)	1979	4:3	0,0 412x232	0,0 541x405	fitted	1316,0 412x232	1209,0 519x292	fitted		Meteor (Stern 1979).ini-arkham.ini	false	11
+MF Doom (Original 2024)	2024	16:9	0,0 412x232	0,0 499x280	fitted	1316,0 412x232	1229,0 499x281	fitted		MF Doom (Original 2024).ini-arkham.ini	false	35
+Michael (Original 2026)	2026	16:9	0,0 412x232	0,0 508x285	fitted	1316,0 412x232	1220,0 508x286	fitted		Michael (Original 2026).ini-arkham.ini	false	12
+Michael Jordan (Data East 1992)	1992	16:9	0,0 412x232	0,0 502x282	fitted	1316,0 412x232	1229,0 499x280	fitted		Michael Jordan (Data East 1992).ini-arkham.ini	false	14
+Middle Earth (Atari 1978)	1978	4:3	0,0 412x232	0,0 460x345	fitted	1316,0 412x232	1249,0 479x269	fitted		Middle Earth (Atari 1978).ini-arkham.ini	false	8
+Millionaire (Williams 1987)	1987	16:9	0,0 412x232	0,0 527x296	fitted	1316,0 412x232	1206,0 522x294	fitted		Millionaire (Williams 1987).ini-arkham.ini	false	13
+Miss-O (Williams 1969)	1969	4:3	0,0 412x232	0,0 524x393	fitted	1316,0 412x232	1192,0 536x301	fitted		Miss-O (Williams 1969).ini-arkham.ini	false	8
+Monaco (Segasa 1977)	1977	4:3	0,0 412x232	0,0 468x351	fitted	1316,0 412x232	1236,0 492x277	fitted		Monaco (Segasa 1977).ini-arkham.ini	false	16
+Monday Night Football (Data East 1989)	1989	16:9	0,0 412x232	0,0 478x269	fitted	1316,0 412x232	1249,0 479x269	fitted		Monday Night Football (Data East 1989).ini-arkham.ini	false	15
+Monopoly (Stern 2001)	2001	16:9	0,0 412x232	0,0 504x283	fitted	1316,0 412x232	1224,0 504x283	fitted		Monopoly (Stern 2001).ini-arkham.ini	false	11
+Monster Bash (Williams 1998)	1998	16:9	0,0 412x232	0,0 483x272	fitted	1316,0 412x232	1339,0 389x219	fitted		Monster Bash (Williams 1998).ini-arkham.ini	false	17
+Monte Carlo (Bally 1973)	1973	4:3	0,0 412x232	0,0 437x328	fitted	1288,8 432x279	-	skipped-no-content		Monte Carlo (Bally 1973).ini-arkham.ini	false	24
+Monte Carlo (Gottlieb 1987)	1987	16:9	0,0 412x232	0,0 530x298	fitted	1316,0 412x232	1192,0 536x301	fitted		Monte Carlo (Gottlieb 1987).ini-arkham.ini	false	12
+Motordome (Bally 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Motordome (Bally 1986).ini-arkham.ini	false	9
+Moulin Rouge (Williams 1965)	1965	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Moulin Rouge (Williams 1965).ini-arkham.ini	false	6
+Mousin' Around! (Bally 1989)	1989	16:9	0,0 500x281	-	error	1228,0 500x281	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mousin' Around! (Bally 1989).ini-arkham.ini	false	21
+Mr. & Mrs. Pac-Man Pinball (Bally 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mr. & Mrs. Pac-Man Pinball (Bally 1982).ini-arkham.ini	false	20
+Mustang (Gottlieb 1977)	1977	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mustang (Gottlieb 1977).ini-arkham.ini	false	17
+Mustang (Limited Edition) (Stern 2014)	2014	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mustang (Limited Edition) (Stern 2014).ini-arkham.ini	false	40
+Mystery Castle (Alvin G. 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mystery Castle (Alvin G. 1993).ini-arkham.ini	false	25
+Mystic (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mystic (Bally 1980).ini-arkham.ini	false	9
+Mystical Ninja Goemon (Original 2025)	2025	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Mystical Ninja Goemon (Original 2025).ini-arkham.ini	false	20
+Nags (Williams 1960)	1960	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	-	true	20
+NASCAR (Stern 2005)	2005	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	NASCAR (Stern 2005).ini-arkham.ini	false	16
+Nautilus (Playmatic 1984)	1984	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nautilus (Playmatic 1984).ini-arkham.ini	false	17
+NBA (Stern 2009)	2009	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	NBA (Stern 2009).ini-arkham.ini	false	11
+NBA Fastbreak (Bally 1997)	1997	16:9	0,0 536x302	-	error	1192,0 536x302	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	NBA Fastbreak (Bally 1997).ini-arkham.ini	false	17
+Neptune (Gottlieb 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Neptune (Gottlieb 1978).ini-arkham.ini	false	8
+New Wave (Bell Games 1985)	1985	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	New Wave (Bell Games 1985).ini-arkham.ini	false	21
+NFL (Stern 2001)	2001	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	NFL (Stern 2001).ini-arkham.ini	false	17
+Night of the Living Dead (Pinventions 2014)	2014	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Night of the Living Dead (Pinventions 2014).ini-arkham.ini	false	33
+Night Rider (Bally 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Night Rider (Bally 1976).ini-arkham.ini	false	17
+Nightmare Before Christmas (Original 2024)	2024	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nightmare Before Christmas (Original 2024).ini-arkham.ini	false	43
+Nine Ball (Stern 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nine Ball (Stern 1980).ini-arkham.ini	false	10
+Nip-It (Bally 1973)	1973	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nip-It (Bally 1973).ini-arkham.ini	false	8
+Nitro Ground Shaker (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nitro Ground Shaker (Bally 1980).ini-arkham.ini	false	7
+No Fear - Dangerous Sports (Williams 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	No Fear - Dangerous Sports (Williams 1995).ini-arkham.ini	false	20
+No Good Gofers (Williams 1997)	1997	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	No Good Gofers (Williams 1997).ini-arkham.ini	false	27
+North Star (Gottlieb 1964)	1964	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	North Star (Gottlieb 1964).ini-arkham.ini	false	13
+Nudgy (Bally 1947)	1947	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nudgy (Bally 1947).ini-arkham.ini	false	12
+Nugent (Stern 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Nugent (Stern 1978).ini-arkham.ini	false	8
+Old Chicago (Bally 1976)	1976	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Old Chicago (Bally 1976).ini-arkham.ini	false	27
+On Beam (Bally 1969)	1969	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	On Beam (Bally 1969).ini-arkham.ini	false	25
+Op-Pop-Pop (Bally 1969)	1969	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Op-Pop-Pop (Bally 1969).ini-arkham.ini	false	6
+Operation Thunder (Gottlieb 1992)	1992	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Operation Thunder (Gottlieb 1992).ini-arkham.ini	false	17
+Panthera (Gottlieb 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Panthera (Gottlieb 1980).ini-arkham.ini	false	8
+Paragon (Bally 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Paragon (Bally 1979).ini-arkham.ini	false	18
+Party Animal (Bally 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Party Animal (Bally 1987).ini-arkham.ini	false	14
+Pat Hand (Williams 1975)	1975	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pat Hand (Williams 1975).ini-arkham.ini	false	7
+Phantom of the Opera (Data East 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Phantom of the Opera (Data East 1990).ini-arkham.ini	false	18
+Pharaoh (Williams 1981)	1981	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pharaoh (Williams 1981).ini-arkham.ini	false	12
+Phoenix (Williams 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Phoenix (Williams 1978).ini-arkham.ini	false	8
+PIN-BOT (Williams 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	PIN-BOT (Williams 1986).ini-arkham.ini	false	27
+Pinball (SS) (Stern 1977)	1977	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pinball (SS) (Stern 1977).ini-arkham.ini	false	8
+Pinball Champ '82 (Zaccaria 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pinball Champ '82 (Zaccaria 1982).ini-arkham.ini	false	13
+Pinball Magic (Capcom 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pinball Magic (Capcom 1995).ini-arkham.ini	false	22
+Pinball Pool (Gottlieb 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pinball Pool (Gottlieb 1979).ini-arkham.ini	false	13
+Pink Panther (Gottlieb 1981)	1981	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pink Panther (Gottlieb 1981).ini-arkham.ini	false	16
+Pirate Gold (Chicago Coin 1969)	1969	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pirate Gold (Chicago Coin 1969).ini-arkham.ini	false	15
+Pirates of the Caribbean (Stern 2006)	2006	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pirates of the Caribbean (Stern 2006).ini-arkham.ini	false	10
+Pistol Poker (Alvin G. 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pistol Poker (Alvin G. 1993).ini-arkham.ini	false	21
+Pit Stop (Williams 1968)	1968	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pit Stop (Williams 1968).ini-arkham.ini	false	6
+Playboy (Bally 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Playboy (Bally 1978).ini-arkham.ini	false	10
+Playboy (Stern 2002)	2002	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Playboy (Stern 2002).ini-arkham.ini	false	27
+Playboy 35th Anniversary (Data East 1989)	1989	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Playboy 35th Anniversary (Data East 1989).ini-arkham.ini	false	12
+Pokerino (Williams 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pokerino (Williams 1978).ini-arkham.ini	false	7
+Pole Position (Sonic 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pole Position (Sonic 1987).ini-arkham.ini	false	15
+Police Force (Williams 1989)	1989	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Police Force (Williams 1989).ini-arkham.ini	false	25
+Pool Sharks (Bally 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pool Sharks (Bally 1990).ini-arkham.ini	false	8
+Popeye Saves the Earth (Bally 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Popeye Saves the Earth (Bally 1994).ini-arkham.ini	false	18
+Post Time (Williams 1969)	1969	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Post Time (Williams 1969).ini-arkham.ini	false	10
+Primus (Stern 2018)	2018	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Primus (Stern 2018).ini-arkham.ini	false	9
+Prospector (Sonic 1977)	1977	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Prospector (Sonic 1977).ini-arkham.ini	false	26
+Pulp Fiction (Original 2023)	2023	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Pulp Fiction (Original 2023).ini-arkham.ini	false	15
+Punchy the Clown (Alvin G. 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Punchy the Clown (Alvin G. 1993).ini-arkham.ini	false	8
+Punk! (Gottlieb 1982)	1982	16:9	0,0 412x232	-	error	-	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Punk! (Gottlieb 1982).ini-arkham.ini	false	12
+Q-Bert's Quest (Gottlieb 1983)	1983	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Q-Bert's Quest (Gottlieb 1983).ini-arkham.ini	false	10
+Quicksilver (Stern 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Quicksilver (Stern 1980).ini-arkham.ini	false	21
+Rack 'Em Up! (Gottlieb 1983)	1983	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rack 'Em Up! (Gottlieb 1983).ini-arkham.ini	false	12
+Radical! (Bally 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Radical! (Bally 1990).ini-arkham.ini	false	14
+Ramones (Original 2021)	2021	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Ramones (Original 2021).ini-arkham.ini	false	11
+Rancho (Williams 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rancho (Williams 1976).ini-arkham.ini	false	7
+Rapid Fire (Bally 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rapid Fire (Bally 1982).ini-arkham.ini	false	7
+Raven (Gottlieb 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Raven (Gottlieb 1986).ini-arkham.ini	false	14
+Rawhide (Stern 1977)	1977	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rawhide (Stern 1977).ini-arkham.ini	false	24
+Ready...Aim...Fire! (Gottlieb 1983)	1983	16:9	0,0 412x232	-	error	-	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Ready...Aim...Fire! (Gottlieb 1983).ini-arkham.ini	false	8
+Red & Ted's Road Show (Williams 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Red & Ted's Road Show (Williams 1994).ini-arkham.ini	false	20
+Rescue 911 (Gottlieb 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rescue 911 (Gottlieb 1994).ini-arkham.ini	false	17
+Ripley's Believe it or Not! (Stern 2004)	2004	16:9	0,0 524x295	-	error	1204,0 524x295	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Ripley's Believe it or Not! (Stern 2004).ini-arkham.ini	false	18
+Riverboat Gambler (Williams 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Riverboat Gambler (Williams 1990).ini-arkham.ini	false	9
+Ro Go (Bally 1974)	1974	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Ro Go (Bally 1974).ini-arkham.ini	false	24
+Road Kings (Williams 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Road Kings (Williams 1986).ini-arkham.ini	false	15
+Road Runner (Atari 1979)	1979	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Road Runner (Atari 1979).ini-arkham.ini	false	9
+Robo-War (Gottlieb 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Robo-War (Gottlieb 1988).ini-arkham.ini	false	11
+Robocop (Data East 1989)	1989	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Robocop (Data East 1989).ini-arkham.ini	false	12
+Robot (Zaccaria 1985)	1985	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Robot (Zaccaria 1985).ini-arkham.ini	false	11
+Robots Invasion (Original 2024)	2024	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Robots Invasion (Original 2024).ini-arkham.ini	false	78
+Rock (Gottlieb 1985)	1985	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rock (Gottlieb 1985).ini-arkham.ini	false	9
+Rock Encore (Gottlieb 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rock Encore (Gottlieb 1986).ini-arkham.ini	false	8
+Rocket III (Bally 1967)	1967	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rocket III (Bally 1967).ini-arkham.ini	false	28
+RockMakers (Bally 1968)	1968	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	RockMakers (Bally 1968).ini-arkham.ini	false	17
+Rocky (Gottlieb 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rocky (Gottlieb 1982).ini-arkham.ini	false	13
+Rocky Legends (Original 2026)	2026	16:9	0,0 482x271	-	error	1246,0 482x271	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rocky Legends (Original 2026).ini-arkham.ini	false	16
+Roller Disco (Gottlieb 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Roller Disco (Gottlieb 1980).ini-arkham.ini	false	10
+RollerCoaster Tycoon (Stern 2002)	2002	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	RollerCoaster Tycoon (Stern 2002).ini-arkham.ini	false	32
+Rollergames (Williams 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rollergames (Williams 1990).ini-arkham.ini	false	27
+Rolling Stones (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rolling Stones (Bally 1980).ini-arkham.ini	false	7
+Royal Flush Deluxe (Gottlieb 1983)	1983	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Royal Flush Deluxe (Gottlieb 1983).ini-arkham.ini	false	16
+Rush LE Tribute (Original 2025)	2025	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Rush LE Tribute (Original 2025).ini-arkham.ini	false	15
+Safe Cracker (Bally 1996)	1996	16:9	0,0 412x232	-	error	-	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Safe Cracker (Bally 1996).ini-arkham.ini	false	28
+San Francisco (Williams 1964)	1964	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	San Francisco (Williams 1964).ini-arkham.ini	false	29
+Scared Stiff (Bally 1996)	1996	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Scared Stiff (Bally 1996).ini-arkham.ini	false	27
+Scarface - Balls and Power (Original 2020)	2020	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Scarface - Balls and Power (Original 2020).ini-arkham.ini	false	25
+Scorpion (Williams 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Scorpion (Williams 1980).ini-arkham.ini	false	10
+Seawitch (Stern 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Seawitch (Stern 1980).ini-arkham.ini	false	18
+Secret Agent (Original 2024)	2024	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Secret Agent (Original 2024).ini-arkham.ini	false	16
+Secret Service (Data East 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Secret Service (Data East 1988).ini-arkham.ini	false	10
+See Saw (Bally 1970)	1970	4:3	0,0 442x332	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	See Saw (Bally 1970).ini-arkham.ini	false	8
+Shangri-La (Williams 1967)	1967	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Shangri-La (Williams 1967).ini-arkham.ini	false	25
+Shaq Attaq (Gottlieb 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Shaq Attaq (Gottlieb 1995).ini-arkham.ini	false	11
+Sharkey's Shootout (Stern 2000)	2000	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Sharkey's Shootout (Stern 2000).ini-arkham.ini	false	17
+Shooting the Rapids (Zaccaria 1979)	1979	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Shooting the Rapids (Zaccaria 1979).ini-arkham.ini	false	8
+Shooting The Rapids Deluxe (Original 2026)	2026	16:9	0,0 524x295	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Shooting The Rapids Deluxe (Original 2026).ini-arkham.ini	false	39
+Shovel Knight (Original 2017)	2017	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Shovel Knight (Original 2017).ini-arkham.ini	false	15
+Shrek (Stern 2008)	2008	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Shrek (Stern 2008).ini-arkham.ini	false	17
+Silver Cup (Genco 1933)	1933	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Silver Cup (Genco 1933).ini-arkham.ini	false	13
+Silver Slugger (Gottlieb 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Silver Slugger (Gottlieb 1990).ini-arkham.ini	false	13
+Silverball Mania (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Silverball Mania (Bally 1980).ini-arkham.ini	false	10
+Sinbad (Gottlieb 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Sinbad (Gottlieb 1978).ini-arkham.ini	false	22
+Skateball (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Skateball (Bally 1980).ini-arkham.ini	false	24
+Sky Kings (Bally 1974)	1974	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Sky Kings (Bally 1974).ini-arkham.ini	false	8
+Skylab (Williams 1974)	1974	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Skylab (Williams 1974).ini-arkham.ini	false	7
+Skyrocket (Bally 1971)	1971	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Skyrocket (Bally 1971).ini-arkham.ini	false	26
+Skyscraper (Bally 1934)	1934	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Skyscraper (Bally 1934).ini-arkham.ini	false	16
+Skyway (Williams 1954)	1954	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Skyway (Williams 1954).ini-arkham.ini	false	13
+SlugFest (Williams 1991)	1991	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	SlugFest (Williams 1991).ini-arkham.ini	false	84
+Smart Set (Williams 1969)	1969	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Smart Set (Williams 1969).ini-arkham.ini	false	25
+Soccer (Williams 1964)	1964	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Soccer (Williams 1964).ini-arkham.ini	false	26
+Soccer Kings (Zaccaria 1982)	1982	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Soccer Kings (Zaccaria 1982).ini-arkham.ini	false	29
+Solar Fire (Williams 1981)	1981	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Solar Fire (Williams 1981).ini-arkham.ini	false	25
+Solar Ride (Gottlieb 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Solar Ride (Gottlieb 1979).ini-arkham.ini	false	25
+Solids N Stripes (Williams 1971)	1971	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Solids N Stripes (Williams 1971).ini-arkham.ini	false	8
+Sorcerer (Williams 1985)	1985	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Sorcerer (Williams 1985).ini-arkham.ini	false	24
+South Park (Sega 1999)	1999	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	South Park (Sega 1999).ini-arkham.ini	false	20
+Space Gambler (Playmatic 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Gambler (Playmatic 1978).ini-arkham.ini	false	19
+Space Invaders (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Invaders (Bally 1980).ini-arkham.ini	false	8
+Space Jam (Sega 1996)	1996	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Jam (Sega 1996).ini-arkham.ini	false	21
+Space Mission (Williams 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Mission (Williams 1976).ini-arkham.ini	false	11
+Space Riders (Atari 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Riders (Atari 1978).ini-arkham.ini	false	12
+Space Shuttle (Williams 1984)	1984	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Shuttle (Williams 1984).ini-arkham.ini	false	15
+Space Station (Williams 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Station (Williams 1987).ini-arkham.ini	false	26
+Space Time (Bally 1972)	1972	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Space Time (Bally 1972).ini-arkham.ini	false	12
+Spanish Eyes (Williams 1972)	1972	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spanish Eyes (Williams 1972).ini-arkham.ini	false	14
+Speakeasy 4 (Bally 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Speakeasy 4 (Bally 1982).ini-arkham.ini	false	14
+Special Force (Bally 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Special Force (Bally 1986).ini-arkham.ini	false	25
+Spectrum (Bally 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spectrum (Bally 1982).ini-arkham.ini	false	24
+Spider-Man (Vault Edition) (Stern 2016)	2016	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spider-Man (Vault Edition) (Stern 2016).ini-arkham.ini	false	28
+Spinning Wheel (Automaticos 1970)	1970	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spinning Wheel (Automaticos 1970).ini-arkham.ini	false	25
+Spirit (Gottlieb 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spirit (Gottlieb 1982).ini-arkham.ini	false	15
+Spirit of 76 (Gottlieb 1975)	1975	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spirit of 76 (Gottlieb 1975).ini-arkham.ini	false	10
+Split Second (Stern 1981)	1981	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Split Second (Stern 1981).ini-arkham.ini	false	10
+SpongeBob's Bikini Bottom Pinball (Original 2021)	2021	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	SpongeBob's Bikini Bottom Pinball (Original 2021).ini-arkham.ini	false	22
+Spring Break (Gottlieb 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spring Break (Gottlieb 1987).ini-arkham.ini	false	15
+Spy Hunter (Bally 1984)	1984	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Spy Hunter (Bally 1984).ini-arkham.ini	false	16
+Star Craft Pinball (Original 2026)	2026	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Craft Pinball (Original 2026).ini-arkham.ini	false	36
+Star Fox - Battle For Lylat (Original 2026)	2026	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Fox - Battle For Lylat (Original 2026).ini-arkham.ini	false	43
+Star Gazer (Stern 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Gazer (Stern 1980).ini-arkham.ini	false	25
+Star God (Zaccaria 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star God (Zaccaria 1980).ini-arkham.ini	false	20
+Star Light (Williams 1984)	1984	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Light (Williams 1984).ini-arkham.ini	false	11
+Star Pool (Williams 1974)	1974	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Pool (Williams 1974).ini-arkham.ini	false	26
+Star Race (Gottlieb 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Race (Gottlieb 1980).ini-arkham.ini	false	14
+Star Ship (Bally 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Ship (Bally 1976).ini-arkham.ini	false	7
+Star Trek (Bally 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Trek (Bally 1979).ini-arkham.ini	false	10
+Star Trek (Data East 1991)	1991	16:9	0,0 510x286	-	error	1218,0 510x286	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Trek (Data East 1991).ini-arkham.ini	false	24
+Star Trek (Enterprise Limited Edition) (Stern 2013)	2013	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Trek (Enterprise Limited Edition) (Stern 2013).ini-arkham.ini	false	17
+Star Trek - The Next Generation (Williams 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Trek - The Next Generation (Williams 1993).ini-arkham.ini	false	16
+Star Wars (Data East 1992)	1992	16:9	0,0 536x301	-	error	1192,0 536x301	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Wars (Data East 1992).ini-arkham.ini	false	12
+Star Wars (Sonic 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Wars (Sonic 1987).ini-arkham.ini	false	21
+Star Wars - Bounty Hunter (Original 2021)	2021	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Wars - Bounty Hunter (Original 2021).ini-arkham.ini	false	15
+Star Wars Redux (Original 2021)	2021	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Wars Redux (Original 2021).ini-arkham.ini	false	15
+Star Wars Trilogy Special Edition (Sega 1997)	1997	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star Wars Trilogy Special Edition (Sega 1997).ini-arkham.ini	false	50
+Star-Jet (Bally 1963)	1963	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Star-Jet (Bally 1963).ini-arkham.ini	false	13
+Stardust (Williams 1971)	1971	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Stardust (Williams 1971).ini-arkham.ini	false	6
+Stargate (Gottlieb 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Stargate (Gottlieb 1995).ini-arkham.ini	false	23
+Stars (Stern 1978)	1978	4:3	0,0 504x284	-	error	1224,0 504x283	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Stars (Stern 1978).ini-arkham.ini	false	17
+Starship Troopers (Sega 1997)	1997	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Starship Troopers (Sega 1997).ini-arkham.ini	false	19
+Stellar Wars (Williams 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Stellar Wars (Williams 1979).ini-arkham.ini	false	14
+Stingray (Stern 1977)	1977	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Stingray (Stern 1977).ini-arkham.ini	false	11
+Straight Flush (Williams 1970)	1970	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Straight Flush (Williams 1970).ini-arkham.ini	false	6
+Strange Science (Bally 1986)	1986	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Strange Science (Bally 1986).ini-arkham.ini	false	11
+Stranger Things - Stranger Edition (Original 2018)	2018	16:9	0,0 504x284	-	error	0,285 504x126	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Stranger Things - Stranger Edition (Original 2018).ini-arkham.ini	false	26
+Street Fighter II (Gottlieb 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Street Fighter II (Gottlieb 1993).ini-arkham.ini	false	30
+Strike (Zaccaria 1978)	1978	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Strike (Zaccaria 1978).ini-arkham.ini	false	24
+Striker (Gottlieb 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Striker (Gottlieb 1982).ini-arkham.ini	false	9
+Striker Xtreme (Stern 2000)	2000	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Striker Xtreme (Stern 2000).ini-arkham.ini	false	9
+Strikes and Spares (Bally 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Strikes and Spares (Bally 1978).ini-arkham.ini	false	9
+Student Prince (Williams 1968)	1968	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Student Prince (Williams 1968).ini-arkham.ini	false	26
+Super Bowl (Bell Games 1984)	1984	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Super Bowl (Bell Games 1984).ini-arkham.ini	false	7
+Super Mario Bros. (Gottlieb 1992)	1992	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Super Mario Bros. (Gottlieb 1992).ini-arkham.ini	false	13
+Super Mario Bros. Mushroom World (Gottlieb 1992)	1992	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Super Mario Bros. Mushroom World (Gottlieb 1992).ini-arkham.ini	false	19
+Super Orbit (Gottlieb 1983)	1983	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	-	true	13
+Super Score (Gottlieb 1967)	1967	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Super Score (Gottlieb 1967).ini-arkham.ini	false	24
+Super Star (Williams 1972)	1972	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Super Star (Williams 1972).ini-arkham.ini	false	24
+Super-Flite (Williams 1974)	1974	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Super-Flite (Williams 1974).ini-arkham.ini	false	8
+Superman (Atari 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Superman (Atari 1979).ini-arkham.ini	false	11
+Supersonic (Bally 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Supersonic (Bally 1979).ini-arkham.ini	false	25
+Surf 'n Safari (Gottlieb 1991)	1991	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Surf 'n Safari (Gottlieb 1991).ini-arkham.ini	false	13
+Surf Champ (Gottlieb 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Surf Champ (Gottlieb 1976).ini-arkham.ini	false	18
+Svengoolie (Original 2026)	2026	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Svengoolie (Original 2026).ini-arkham.ini	false	11
+Swords of Fury (Williams 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Swords of Fury (Williams 1988).ini-arkham.ini	false	14
+Tag-Team Pinball (Gottlieb 1985)	1985	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tag-Team Pinball (Gottlieb 1985).ini-arkham.ini	false	11
+Tales from the Crypt (Data East 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tales from the Crypt (Data East 1993).ini-arkham.ini	false	21
+Tales of the Arabian Nights (Williams 1996)	1996	16:9	0,0 514x289	-	error	1214,0 514x289	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tales of the Arabian Nights (Williams 1996).ini-arkham.ini	false	21
+Target Alpha (Gottlieb 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Target Alpha (Gottlieb 1976).ini-arkham.ini	false	10
+Taxi (Williams 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Taxi (Williams 1988).ini-arkham.ini	false	18
+Teacher's Pet (Williams 1965)	1965	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Teacher's Pet (Williams 1965).ini-arkham.ini	false	29
+Team One (Gottlieb 1977)	1977	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Team One (Gottlieb 1977).ini-arkham.ini	false	25
+Tee'd Off (Gottlieb 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tee'd Off (Gottlieb 1993).ini-arkham.ini	false	17
+Teenage Mutant Ninja Turtles (Data East 1991)	1991	16:9	0,0 500x281	-	error	1228,0 500x281	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Teenage Mutant Ninja Turtles (Data East 1991).ini-arkham.ini	false	36
+Terminator 2 - Judgment Day (Williams 1991)	1991	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Terminator 2 - Judgment Day (Williams 1991).ini-arkham.ini	false	16
+Terminator 3 - Rise of the Machines (Stern 2003)	2003	16:9	0,0 528x297	-	error	1200,0 528x297	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Terminator 3 - Rise of the Machines (Stern 2003).ini-arkham.ini	false	23
+The Addams Family (Bally 1992)	1992	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Addams Family (Bally 1992).ini-arkham.ini	false	29
+The Amazing Spider-Man (Gottlieb 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Amazing Spider-Man (Gottlieb 1980).ini-arkham.ini	false	14
+The Atarians (Atari 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Atarians (Atari 1976).ini-arkham.ini	false	6
+The Avengers (Pro) (Stern 2012)	2012	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Avengers (Pro) (Stern 2012).ini-arkham.ini	false	19
+The Bally Game Show (Bally 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Bally Game Show (Bally 1990).ini-arkham.ini	false	18
+The Big Lebowski Pinball (Original 2016)	2016	16:9	0,0 506x285	-	error	1222,0 506x285	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Big Lebowski Pinball (Original 2016).ini-arkham.ini	false	18
+The Blizzard Of Ozz (Original 2025)	2025	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Blizzard Of Ozz (Original 2025).ini-arkham.ini	false	58
+The Champion Pub (Bally 1998)	1998	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Champion Pub (Bally 1998).ini-arkham.ini	false	16
+The Dude (Original 2020)	2020	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Dude (Original 2020).ini-arkham.ini	false	9
+The Flintstones (Williams 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Flintstones (Williams 1994).ini-arkham.ini	false	27
+The Games (Gottlieb 1984)	1984	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Games (Gottlieb 1984).ini-arkham.ini	false	14
+The Getaway - High Speed II (Williams 1992)	1992	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Getaway - High Speed II (Williams 1992).ini-arkham.ini	false	17
+The Godfather (Original 2024)	2024	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Godfather (Original 2024).ini-arkham.ini	false	15
+The Goonies Never Say Die Pinball (Original 2021)	2021	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Goonies Never Say Die Pinball (Original 2021).ini-arkham.ini	false	24
+The Great Gatsby (Original 2026)	2026	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Great Gatsby (Original 2026).ini-arkham.ini	false	15
+The Incredible Hulk (Gottlieb 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Incredible Hulk (Gottlieb 1979).ini-arkham.ini	false	9
+The Lord of the Rings (Stern 2003)	2003	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Lord of the Rings (Stern 2003).ini-arkham.ini	false	28
+The Machine - Bride of Pin-bot (Williams 1991)	1991	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Machine - Bride of Pin-bot (Williams 1991).ini-arkham.ini	false	23
+The Mandalorian (Original 2023)	2023	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Mandalorian (Original 2023).ini-arkham.ini	false	15
+The Matrix (Original 2026)	2026	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Matrix (Original 2026).ini-arkham.ini	false	31
+The Pabst Can Crusher (Stern 2016)	2016	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Pabst Can Crusher (Stern 2016).ini-arkham.ini	false	11
+The Party Zone (Bally 1991)	1991	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Party Zone (Bally 1991).ini-arkham.ini	false	9
+The Rolling Stones (Stern 2011)	2011	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Rolling Stones (Stern 2011).ini-arkham.ini	false	13
+The Shadow (Bally 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Shadow (Bally 1994).ini-arkham.ini	false	16
+The Simpsons (Data East 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Simpsons (Data East 1990).ini-arkham.ini	false	10
+The Simpsons Kooky Carnival (Stern 2006)	2006	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Simpsons Kooky Carnival (Stern 2006).ini-arkham.ini	false	11
+The Simpsons Pinball Party (Stern 2003)	2003	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Simpsons Pinball Party (Stern 2003).ini-arkham.ini	false	13
+The Simpsons Treehouse of Horror (Original 2020)	2020	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Simpsons Treehouse of Horror (Original 2020).ini-arkham.ini	false	23
+The Six Million Dollar Man (Bally 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Six Million Dollar Man (Bally 1978).ini-arkham.ini	false	7
+The Sopranos (Stern 2005)	2005	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Sopranos (Stern 2005).ini-arkham.ini	false	18
+The Walking Dead (Limited Edition) (Stern 2014)	2014	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Walking Dead (Limited Edition) (Stern 2014).ini-arkham.ini	false	20
+The Who's Tommy Pinball Wizard (Data East 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Who's Tommy Pinball Wizard (Data East 1994).ini-arkham.ini	false	28
+The Wiggler (Bally 1967)	1967	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The Wiggler (Bally 1967).ini-arkham.ini	false	8
+The X Files (Sega 1997)	1997	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	The X Files (Sega 1997).ini-arkham.ini	false	18
+Theatre of Magic (Bally 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Theatre of Magic (Bally 1995).ini-arkham.ini	false	14
+Thunder Man (Apple Time 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Thunder Man (Apple Time 1987).ini-arkham.ini	false	31
+Ticket Tac Toe (Williams 1996)	1996	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Ticket Tac Toe (Williams 1996).ini-arkham.ini	false	8
+Tiger (Gottlieb 1975)	1975	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tiger (Gottlieb 1975).ini-arkham.ini	false	12
+Tiki Bob's Atomic Beach Party (Original 2021)	2021	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tiki Bob's Atomic Beach Party (Original 2021).ini-arkham.ini	false	14
+Tiki Bob's Swingin' Holiday Soiree (Original 2022)	2022	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tiki Bob's Swingin' Holiday Soiree (Original 2022).ini-arkham.ini	false	16
+Time Fantasy (Williams 1983)	1983	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Time Fantasy (Williams 1983).ini-arkham.ini	false	17
+Time Line (Gottlieb 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Time Line (Gottlieb 1980).ini-arkham.ini	false	13
+Time Lord (Original 2022)	2022	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Time Lord (Original 2022).ini-arkham.ini	false	24
+Time Machine (Data East 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Time Machine (Data East 1988).ini-arkham.ini	false	27
+Time Machine (Zaccaria 1983)	1983	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Time Machine (Zaccaria 1983).ini-arkham.ini	false	11
+Time Warp (Williams 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Time Warp (Williams 1979).ini-arkham.ini	false	8
+Title Fight (Gottlieb 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Title Fight (Gottlieb 1990).ini-arkham.ini	false	8
+Toledo (Williams 1975)	1975	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Toledo (Williams 1975).ini-arkham.ini	false	6
+Tom & Jerry (Original 2018)	2018	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tom & Jerry (Original 2018).ini-arkham.ini	false	14
+Torch (Gottlieb 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Torch (Gottlieb 1980).ini-arkham.ini	false	8
+Tornado Rally (Original 2024)	2024	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tornado Rally (Original 2024).ini-arkham.ini	false	21
+Torpedo Alley (Data East 1988)	1988	16:9	0,0 412x232	-	error	-	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Torpedo Alley (Data East 1988).ini-arkham.ini	false	16
+Total Nuclear Annihilation (Spooky Pinball 2017)	2017	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Total Nuclear Annihilation (Spooky Pinball 2017).ini-arkham.ini	false	20
+Totem (Gottlieb 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Totem (Gottlieb 1979).ini-arkham.ini	false	8
+Touchdown (Gottlieb 1984)	1984	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Touchdown (Gottlieb 1984).ini-arkham.ini	false	10
+Touchdown (Williams 1967)	1967	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Touchdown (Williams 1967).ini-arkham.ini	false	26
+Trade Winds (Williams 1962)	1962	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Trade Winds (Williams 1962).ini-arkham.ini	false	30
+Transformers (Pro) (Stern 2011)	2011	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Transformers (Pro) (Stern 2011).ini-arkham.ini	false	32
+Transporter the Rescue (Bally 1989)	1989	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Transporter the Rescue (Bally 1989).ini-arkham.ini	false	15
+Travel Time (Williams 1972)	1972	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Travel Time (Williams 1972).ini-arkham.ini	false	6
+Tri Zone (Williams 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Tri Zone (Williams 1979).ini-arkham.ini	false	21
+Trident (Stern 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Trident (Stern 1979).ini-arkham.ini	false	11
+Triple Action (Williams 1973)	1973	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Triple Action (Williams 1973).ini-arkham.ini	false	7
+Triple Strike (Williams 1975)	1975	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Triple Strike (Williams 1975).ini-arkham.ini	false	23
+Triple X (Williams 1973)	1973	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Triple X (Williams 1973).ini-arkham.ini	false	14
+TRON Neon (Original 2024)	2024	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	TRON Neon (Original 2024).ini-arkham.ini	false	12
+Truck Stop (Bally 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Truck Stop (Bally 1988).ini-arkham.ini	false	17
+Twilight Zone (Bally 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Twilight Zone (Bally 1993).ini-arkham.ini	false	25
+Twinky (Chicago Coin 1967)	1967	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Twinky (Chicago Coin 1967).ini-arkham.ini	false	7
+Twister (Sega 1996)	1996	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Twister (Sega 1996).ini-arkham.ini	false	20
+TX-Sector (Gottlieb 1988)	1988	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	TX-Sector (Gottlieb 1988).ini-arkham.ini	false	14
+Universe (Zaccaria 1976)	1976	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Universe (Zaccaria 1976).ini-arkham.ini	false	27
+Vampire (Bally 1971)	1971	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Vampire (Bally 1971).ini-arkham.ini	false	7
+Vector (Bally 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Vector (Bally 1982).ini-arkham.ini	false	13
+Vegas (Gottlieb 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Vegas (Gottlieb 1990).ini-arkham.ini	false	8
+Verne's World (Spinball S.A.L. 1996)	1996	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Verne's World (Spinball S.A.L. 1996).ini-arkham.ini	false	10
+Victory (Gottlieb 1987)	1987	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Victory (Gottlieb 1987).ini-arkham.ini	false	10
+Viking (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Viking (Bally 1980).ini-arkham.ini	false	16
+Viper (Stern 1981)	1981	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Viper (Stern 1981).ini-arkham.ini	false	9
+Viper Night Drivin' (Sega 1998)	1998	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Viper Night Drivin' (Sega 1998).ini-arkham.ini	false	10
+Volcano (Gottlieb 1981)	1981	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Volcano (Gottlieb 1981).ini-arkham.ini	false	12
+Volkan Steel and Metal (Original 2023)	2023	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Volkan Steel and Metal (Original 2023).ini-arkham.ini	false	21
+Volley (Gottlieb 1976)	1976	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Volley (Gottlieb 1976).ini-arkham.ini	false	17
+Voltan Escapes Cosmic Doom (Bally 1979)	1979	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Voltan Escapes Cosmic Doom (Bally 1979).ini-arkham.ini	false	25
+VooDoo's Carnival Pinball (Original 2022)	2022	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	VooDoo's Carnival Pinball (Original 2022).ini-arkham.ini	false	37
+Warlok (Williams 1982)	1982	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Warlok (Williams 1982).ini-arkham.ini	false	18
+Waterworld (Gottlieb 1995)	1995	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Waterworld (Gottlieb 1995).ini-arkham.ini	false	20
+Wheel of Fortune (Stern 2007)	2007	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wheel of Fortune (Stern 2007).ini-arkham.ini	false	11
+Whirlwind (Williams 1990)	1990	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Whirlwind (Williams 1990).ini-arkham.ini	false	23
+White Water (Williams 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	White Water (Williams 1993).ini-arkham.ini	false	18
+WHO dunnit (Bally 1995)	1995	16:9	0,0 500x281	-	error	1228,0 500x281	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	WHO dunnit (Bally 1995).ini-arkham.ini	false	31
+Wild Card (Williams 1977)	1977	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wild Card (Williams 1977).ini-arkham.ini	false	10
+Wild Fyre (Stern 1978)	1978	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wild Fyre (Stern 1978).ini-arkham.ini	false	10
+Winner (Williams 1971)	1971	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Winner (Williams 1971).ini-arkham.ini	false	25
+Wipe Out (Gottlieb 1993)	1993	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wipe Out (Gottlieb 1993).ini-arkham.ini	false	14
+Wizard! (Bally 1975)	1975	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wizard! (Bally 1975).ini-arkham.ini	false	11
+Wolf Man (Peyper 1987)	1987	16:9	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wolf Man (Peyper 1987).ini-arkham.ini	false	19
+Wonderland (Williams 1955)	1955	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wonderland (Williams 1955).ini-arkham.ini	false	9
+World Challenge Soccer (Gottlieb 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	World Challenge Soccer (Gottlieb 1994).ini-arkham.ini	false	11
+World Cup (Williams 1978)	1978	4:3	0,0 412x232	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	World Cup (Williams 1978).ini-arkham.ini	false	7
+World Cup Soccer (Bally 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	World Cup Soccer (Bally 1994).ini-arkham.ini	false	25
+World Poker Tour (Stern 2006)	2006	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	World Poker Tour (Stern 2006).ini-arkham.ini	false	27
+Wuthering Waves (Original 2026)	2026	16:9	0,0 532x299	-	error	-	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Wuthering Waves (Original 2026).ini-arkham.ini	false	24
+WWF Royal Rumble (Data East 1994)	1994	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	WWF Royal Rumble (Data East 1994).ini-arkham.ini	false	13
+X's & O's (Bally 1984)	1984	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	X's & O's (Bally 1984).ini-arkham.ini	false	16
+X-Men Magneto LE (Stern 2012)	2012	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	X-Men Magneto LE (Stern 2012).ini-arkham.ini	false	15
+Xenon (Bally 1980)	1980	16:9	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Xenon (Bally 1980).ini-arkham.ini	false	10
+Zip-A-Doo (Bally 1970)	1970	4:3	0,0 412x232	-	error	1316,0 412x232	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Zip-A-Doo (Bally 1970).ini-arkham.ini	false	7
+Zodiac (Williams 1971)	1971	4:3	0,0 422x316	-	error	1288,8 432x279	-	error	bg: window size 1728x1053, expected 1728x1084; sv: window size 1728x1053, expected 1728x1084	Zodiac (Williams 1971).ini-arkham.ini	false	27
