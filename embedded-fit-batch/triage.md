@@ -1,69 +1,61 @@
-# Triage: embedded fit dry run `dry-first100`
+# Triage: embedded fit dry run `dry-first100` (run fit-dry100-v2)
 
-Source: `report-dry-first100.md` and `.tsv`, plus per-table logs in `work/logs/dry-first100/` and results in `work/results/dry-first100/`. Nothing was applied, and no code changed.
+Source: [report-dry-first100.md](report-dry-first100.md) and [report-dry-first100.tsv](report-dry-first100.tsv), plus per-table logs in `work/logs/fit-dry100-v2/` and results in `work/results/fit-dry100-v2/`. Nothing was applied, and no VPX session was run for this triage.
 
 ## Status counts
 
 | Status | Backglass | ScoreView |
 |---|---:|---:|
-| fitted | 99 | 76 |
-| skipped-no-content | 0 | 24 |
-| no-room | 1 | 0 |
-| other | 0 | 0 |
+| fitted | 99 | 75 |
+| skipped-not-embedded | 0 | 1 |
+| skipped-no-content | 0 | 23 |
+| no-edge | 1 | 1 |
 
-The run had no timeouts and no driver crashes. Total play time was 1720 s.
+No table timed out, and no table ended in an error status. Total play time was 1338 s. No ini file changed.
 
 ## Problem groups
 
-### 1. Fitted with a degenerate rectangle (1 table)
+### 1. Atlantis fits moved 6 to 8 px since v1 (2 tables, needs a decision)
 
-- **Big Guns (Williams 1987).** Backglass is `no-room`. ScoreView is reported `fitted`, but its proposed rectangle is 8x4 px at x=1720. That box is useless, and the status is a false success.
-- **Likely cause:** rail detection. The right rail fit is `slope 0.024, offset 1719.7`, which puts the right boundary at the container edge (1728 px). The room search then has no space and falls back to the sliver.
-- **Action:** fix the rail or room detection for this table before any apply run. Also treat a window smaller than some minimum size as a failure, not `fitted`.
+- **Atlantis (Bally 1989).** Fit output is BG 0,0 511x287 and SV 1216,0 512x288. The stored windows are BG 0,0 503x283 and SV 1223,0 505x284, which match the reference. v1 proposed BG 0,0 504x283 and SV 1223,0 505x284.
+- **Atlantis (Gottlieb 1975).** Fit output is BG 0,0 478x358 and SV 1225,0 503x283. The reference is BG 0,0 472x354 and SV 1232,0 496x279. v1 proposed the reference values exactly.
+- **Likely cause:** the v2 build, which includes commit `bef3b8685` (`EmbeddedFit.h`). Not traced.
+- **Decision needed:** keep the v2 numbers, or change the fit back to the v1 values. Changing the fit alters what the user sees, so I did not change it here.
 
-### 2. No ScoreView content (24 tables)
+### 2. Big Guns (Williams 1987) is not fitted (1 table, open)
 
-- 23 tables are 4:3 and dated 1932 to 1979. The 24th is **Blade Runner 2049 (Original 2020)**.
-- **Likely cause:** these tables have no embedded ScoreView layer, so the driver skips them. The log line is `scoreview content after 0.00s, bounds 0,0 1,1` (full frame, no content). This is probably correct for the 1960s and 1970s tables.
-- **Blade Runner 2049 is the exception to check.** It is a modern table, and the run took 66 s, the longest in the batch. The skip may be a detection miss, not a missing layer. Open its log and confirm.
+- v1 gave ScoreView `fitted` at 8x4 px, and Backglass `no-room`.
+- v2 removed the 8x4 box. Both windows are now `no-edge`, with no proposed rectangle.
+- **Likely cause:** rail or room detection on this table. The v1 notes say the right rail sits at the container edge. Not checked again in v2.
+- **Action:** leave this table out of any apply run until the rail or room detection is fixed.
 
-### 3. ScoreView always gets 16:9 (20 fitted 4:3 tables)
-- **Decided:** ScoreView stays 16:9. Blade Runner 2049 (group 2) stays skipped because ScoreView is disabled in its arkham ini.
+### 3. Blade Runner 2049 (Original 2020) stays skipped (correct)
 
-- Every fitted ScoreView in the run has aspect 16:9. That includes the 20 tables with a 4:3 backglass, such as 4 Queens, Aladdin's Castle, and Boomerang.
-- **Likely cause:** the driver sets the ScoreView aspect independently of the year rule.
-- **Decision needed:** does your "< 1980 is 4:3" rule also apply to ScoreView? If yes, the driver needs a change and these 20 need a re-run. If no, the current output is right.
+- ScoreView is `skipped-not-embedded`, because ScoreView is disabled in its arkham ini. This is the expected result.
+- Backglass fits at 0,0 506x284.
 
-### 4. VPX rewrote three ini files (3 tables, restored)
-- **Resolved in the driver:** all arkham inis are now LF, VPX writes LF, and the ini check compares content with CRs removed. CRLF is no longer restored.
+### 4. ScoreView has no content (23 tables, correct)
 
-- Aladdin's Castle (Bally 1976), Black Knight Sword of Rage (Stern 2019), and Blackout (Williams 1980).
-- **Likely cause:** VPX rewrites the `.ini-arkham.ini` on shutdown, changing CRLF to LF. This happened even in dry-run mode. The driver's `ini_unchanged` check flagged these three correctly, but the content is the same once CR is stripped.
-- The files were restored from backup, and all 301 match their pre-run sha256.
-- **Effect on apply:** the same rewrite will happen on the apply run. Expect these three to change line endings, and keep the backups.
+- 23 ScoreView windows are `skipped-no-content`. The driver found no embedded ScoreView layer. These are expected skips.
 
-### 5. Shell warning during the run (4 tables, statuses look normal)
-- **Resolved in the driver:** `set -m` is gone. VPX now starts in its own session via `perl POSIX::setsid` with SIGINT reset to default, and the driver stops it with SIGINT to its pid.
+### 5. ScoreView is always 16:9 (decided, no change)
 
-- `fit-batch.sh: child setpgid ... Operation not permitted` printed for **Andromeda (Game Plan 1985)**, **Ballyhoo (Bally 1932)**, **Beat the Clock (Bally 1985)**, and **Blood Machines (Original 2022)**.
-- **Likely cause:** job-control or process-group handling in `fit-batch.sh`. Each of these four still has a normal result in its JSON, so the impact is probably nil. Confirm before the apply run.
+- All 100 fitted ScoreViews are 16:9, including tables with a 4:3 backglass. Per your decision, ScoreView stays 16:9.
 
-### 6. Table-data errors not caused by the fit (log noise)
-- **Now ignored by the driver:** texture and PUP log errors never reach the report. A script error is noted only when the table produced no result (did not run).
+### 6. Driver and log noise (ignored, no table stopped)
 
-- **Texture dimension mismatch** (`Corrupted file: image ... does not match ... datablock`): 28 tables. Examples are 4 Queens, Apollo 13, and Batman Forever. These come from the VPX texture data, not from the fit.
-- **Script runtime error** (`Type mismatch`, `OnScriptError`): American Graffiti (Original 2024), Ballyhoo (Bally 1932), and Boomerang (Bally 1974). This may affect gameplay, but the dry run does not play the table.
-- **Duplicate PUP playlist** `PupBonus`: Aerosmith (Pro), Batman 66 Premium, Big Trouble in Little China, and Blood Machines.
-- Also, Ballyhoo logs a missing backdrop `ssw_backdrop`, which renders black.
+- **Texture errors** (`does not match ... datablock`) appear in 10 table logs. Ignored, per your instruction.
+- **Script errors** (`OnScriptError`) appear in 4 table logs. Every one of those tables still wrote a result, so none stopped from running. Not reported as failures.
+- **setpgid warnings:** none in this run. The v1 run had 4.
+
+### 7. Checks that passed
+
+- No pre-1980 table has a non-4:3 fitted backglass.
+- No fitted rectangle is smaller than 300x150 px.
+- All 100 ini sets are unchanged, ignoring line endings.
 
 ## Tables needing attention
 
-1. **Big Guns (Williams 1987).** False `fitted` on ScoreView, and backglass `no-room`. Do not apply until the rail detection is fixed.
-2. **Blade Runner 2049 (Original 2020).** ScoreView skipped after 66 s. Check whether the content is really absent.
-3. **Aladdin's Castle, Black Knight Sword of Rage, Blackout.** Ini line endings change on every VPX shutdown. Restore from backup if you want the originals.
-4. **Andromeda, Ballyhoo, Beat the Clock, Blood Machines.** The `setpgid` warning. Results look normal, but check before apply.
-5. **American Graffiti, Ballyhoo, Boomerang.** Script runtime errors. These are table bugs, not fit bugs.
-
-## Open question for you
-
-- The ScoreView 16:9 rule (group 3) decides whether 20 4:3 tables need a second pass.
+1. **Atlantis (Bally 1989) and Atlantis (Gottlieb 1975).** Fit drifted 6 to 8 px from v1 and no longer matches the reference. Decide whether v2 is correct.
+2. **Big Guns (Williams 1987).** Not fitted. Fix rail or room detection before any apply.
+3. **Zodiac (Williams 1971).** Outside this run (alphabetically after table 100). The earlier check run reproduced it.
